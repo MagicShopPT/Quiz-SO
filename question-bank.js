@@ -5705,240 +5705,260 @@ const QUESTION_BANK = [
     "question": "Completa a condição para que apenas o processo filho execute printf.",
     "code": "pid_t pid = fork();\nif ( /* COMPLETAR */ ) {\n    printf(\"filho\\n\");\n}",
     "solution": "pid == 0",
-    "rubric": "0%: executa no pai ou erro; 50%: identifica devolução 0 no filho; 100%: usa pid == 0 e explica PID positivo no pai e -1 em erro.",
+    "rubric": "0%: outra condição; 50%: usa comparação com zero; 100%: escreve pid == 0 e explica os retornos de fork.",
     "id": "C001",
     "type": "code",
     "difficulty": "facil",
     "priority": false,
-    "source": "10 — Gestão de Processos Unix/Linux"
+    "source": "10 — Gestão de Processos Unix/Linux",
+    "explanation": "fork() devolve 0 no processo filho; no pai devolve o PID do filho e em falha devolve -1. Comparar pid == 0 garante que apenas o filho executa o printf."
   },
   {
     "topic": "PROCESSOS UNIX/LINUX",
     "question": "Indica a chamada POSIX que deve substituir /* ESPERAR */ para o pai aguardar pelo filho.",
     "code": "pid_t pid = fork();\nif (pid == 0) { _exit(0); }\nif (pid > 0) {\n    /* ESPERAR */\n}",
     "solution": "waitpid(pid, NULL, 0);",
-    "rubric": "Aguardar pelo PID específico usando waitpid com opções 0.",
+    "rubric": "0%: não espera pelo filho; 50%: identifica waitpid; 100%: usa PID correto, NULL e opções 0.",
     "id": "C002",
     "type": "code",
     "difficulty": "medio",
     "priority": false,
-    "source": "10 — Gestão de Processos Unix/Linux"
+    "source": "10 — Gestão de Processos Unix/Linux",
+    "explanation": "waitpid(pid, NULL, 0) faz o pai esperar especificamente por esse filho e recolher a sua terminação. A ordem entre a saída do filho e a continuação do pai deixa de depender apenas do escalonador."
   },
   {
     "topic": "PROCESSOS UNIX/LINUX",
     "question": "Qual a saída deste programa e porquê? Assume que fork tem sucesso.",
     "code": "int x = 1;\npid_t p = fork();\nif (p == 0) { ++x; printf(\"%d\", x); fflush(stdout); _exit(0); }\nwaitpid(p, NULL, 0);\nprintf(\"%d\", x);",
     "solution": "Saída: 21 (sem separador). O filho incrementa a sua cópia de x para 2; fflush(stdout) garante que o carácter é enviado antes de _exit(0), que não descarrega buffers stdio; waitpid() faz o pai esperar e só depois imprimir o seu 1.",
-    "rubric": "0%: saída ou raciocínio incorretos; 50%: acerta a saída 21 ou a independência do x; 100%: explica espaços separados, ordem com waitpid e necessidade de fflush antes de _exit.",
+    "rubric": "0%: saída incorreta sem raciocínio; 50%: acerta saída ou independência de x; 100%: explica separação de memória, waitpid e fflush antes de _exit.",
     "id": "C003",
     "type": "code",
     "difficulty": "medio",
     "priority": false,
-    "source": "10 — Gestão de Processos Unix/Linux"
+    "source": "10 — Gestão de Processos Unix/Linux",
+    "explanation": "Depois do fork(), pai e filho têm cópias lógicas separadas de x. O filho imprime 2, descarrega stdout com fflush() e chama _exit(); waitpid() obriga o pai a imprimir 1 depois, resultando em 21. Sem fflush(), _exit() poderia descartar a saída em buffer."
   },
   {
     "topic": "PROCESSOS UNIX/LINUX",
     "question": "Completa a linha para obter o PID do processo que está a executar.",
     "code": "#include <unistd.h>\nint main(void) {\n    pid_t pid = /* COMPLETAR */;\n    return pid < 0;\n}",
     "solution": "getpid()",
-    "rubric": "Usar getpid sem argumentos.",
+    "rubric": "0%: não usa a chamada correta; 50%: identifica getpid; 100%: usa getpid() sem argumentos e distingue do pai.",
     "id": "C004",
     "type": "code",
     "difficulty": "facil",
     "priority": false,
-    "source": "10 — Gestão de Processos Unix/Linux"
+    "source": "10 — Gestão de Processos Unix/Linux",
+    "explanation": "getpid() consulta o identificador do próprio processo. getppid() obteria o PID do pai; não são a mesma informação."
   },
   {
     "topic": "THREADS",
     "question": "Completa a criação de uma thread que executa trabalhador e recebe o ponteiro para valor.",
     "code": "pthread_t tid;\nint valor = 5;\n/* COMPLETAR */\npthread_join(tid, NULL);",
     "solution": "pthread_create(&tid, NULL, trabalhador, &valor);",
-    "rubric": "Passar endereço do identificador, atributos NULL, função e argumento.",
+    "rubric": "0%: parâmetros errados; 50%: usa pthread_create e função; 100%: indica os quatro argumentos na ordem certa.",
     "id": "C005",
     "type": "code",
     "difficulty": "medio",
     "priority": false,
-    "source": "05 — Threads"
+    "source": "05 — Threads",
+    "explanation": "pthread_create(&tid, NULL, trabalhador, &valor) recebe o endereço do identificador, atributos padrão, a função inicial e o argumento. A thread pode correr antes de a principal fazer join; o valor deve manter-se válido."
   },
   {
     "topic": "THREADS",
     "question": "Completa a instrução que aguarda pela terminação da thread.",
     "code": "pthread_t tid;\npthread_create(&tid, NULL, tarefa, NULL);\n/* COMPLETAR */",
     "solution": "pthread_join(tid, NULL);",
-    "rubric": "Usar pthread_join sobre tid.",
+    "rubric": "0%: não sincroniza; 50%: usa pthread_join; 100%: indica tid e NULL na chamada correta.",
     "id": "C006",
     "type": "code",
     "difficulty": "medio",
     "priority": false,
-    "source": "05 — Threads"
+    "source": "05 — Threads",
+    "explanation": "pthread_join(tid, NULL) bloqueia a thread chamadora até tid terminar. É uma operação sobre threads, enquanto waitpid aguarda processos filhos."
   },
   {
     "topic": "THREADS",
     "question": "Duas threads incrementam contador. Acrescenta as duas operações de mutex nos locais indicados.",
     "code": "pthread_mutex_t m = PTHREAD_MUTEX_INITIALIZER;\n/* LOCK */\ncontador++;\n/* UNLOCK */",
     "solution": "pthread_mutex_lock(&m);\ncontador++;\npthread_mutex_unlock(&m);",
-    "rubric": "Bloquear antes do acesso e desbloquear depois; usar o mesmo mutex.",
+    "rubric": "0%: não usa mutex; 50%: identifica lock e unlock; 100%: coloca ambos na ordem e locais corretos, com &m.",
     "id": "C007",
     "type": "code",
     "difficulty": "facil",
     "priority": false,
-    "source": "05 — Threads"
+    "source": "05 — Threads",
+    "explanation": "pthread_mutex_lock(&m) entra na região protegida; após contador++, pthread_mutex_unlock(&m) liberta o mutex. Todas as threads têm de usar o mesmo mutex para evitar perda de incrementos."
   },
   {
     "topic": "THREADS",
     "question": "Que declaração permite iniciar um mutex POSIX estático, sem chamar pthread_mutex_init?",
     "code": "pthread_mutex_t mutex = /* COMPLETAR */;",
     "solution": "PTHREAD_MUTEX_INITIALIZER",
-    "rubric": "Usar a macro de inicialização estática.",
+    "rubric": "0%: macro incorreta; 50%: identifica inicialização estática; 100%: usa PTHREAD_MUTEX_INITIALIZER corretamente.",
     "id": "C008",
     "type": "code",
     "difficulty": "medio",
     "priority": false,
-    "source": "05 — Threads"
+    "source": "05 — Threads",
+    "explanation": "PTHREAD_MUTEX_INITIALIZER permite a inicialização estática de um pthread_mutex_t. Como alternativa existe pthread_mutex_init(), mas a pergunta pede especificamente a macro."
   },
   {
     "topic": "SINCRONIZAÇÃO",
     "question": "Completa a operação que faz o consumidor esperar até haver pelo menos um item.",
     "code": "sem_t itens;\nsem_init(&itens, 0, 0);\n/* CONSUMIDOR: COMPLETAR */\nretirar_item();",
     "solution": "sem_wait(&itens);",
-    "rubric": "0%: retira sem esperar; 50%: usa sem_wait; 100%: espera no semáforo itens antes de retirar e explica inicialização zero.",
+    "rubric": "0%: retirar sem esperar; 50%: identifica sem_wait; 100%: usa sem_wait(&itens) antes da retirada e explica porquê.",
     "id": "C009",
     "type": "code",
     "difficulty": "medio",
     "priority": true,
-    "source": "07 — Sincronização"
+    "source": "07 — Sincronização",
+    "explanation": "O semáforo itens começa a zero, impedindo que o consumidor retire dados até um produtor executar sem_post(&itens). O wait deve preceder a retirada para evitar aceder a um buffer vazio."
   },
   {
     "topic": "SINCRONIZAÇÃO",
     "question": "O produtor colocou um elemento num buffer. Que instrução assinala a disponibilidade ao consumidor?",
     "code": "adicionar_item();\n/* COMPLETAR */",
     "solution": "sem_post(&itens);",
-    "rubric": "Assinalar o semáforo que contabiliza itens disponíveis.",
+    "rubric": "0%: chamada errada; 50%: identifica sem_post; 100%: usa sem_post(&itens) após adicionar e explica a ordem.",
     "id": "C010",
     "type": "code",
     "difficulty": "facil",
     "priority": true,
-    "source": "07 — Sincronização"
+    "source": "07 — Sincronização",
+    "explanation": "Depois de colocar um item no buffer, sem_post(&itens) assinala uma nova unidade disponível, podendo desbloquear um consumidor. O sinal deve ocorrer depois da inserção efetiva."
   },
   {
     "topic": "SINCRONIZAÇÃO",
     "question": "Completa o valor inicial de semáforo para o padrão de sinalização A antes de B.",
     "code": "sem_t pronto;\nsem_init(&pronto, 0, /* VALOR */);\n/* B: sem_wait(&pronto); */\n/* A: sem_post(&pronto); */",
     "solution": "0",
-    "rubric": "O valor 0 faz B aguardar pelo sinal de A.",
+    "rubric": "0%: valor que permite entrada imediata; 50%: indica zero; 100%: justifica o bloqueio até A sinalizar.",
     "id": "C011",
     "type": "code",
     "difficulty": "medio",
     "priority": true,
-    "source": "07 — Sincronização"
+    "source": "07 — Sincronização",
+    "explanation": "O valor inicial zero mantém a tarefa B bloqueada em sem_wait(&pronto) enquanto A não fizer sem_post(&pronto). É uma técnica de sincronização por evento, não de exclusão mútua."
   },
   {
     "topic": "SINCRONIZAÇÃO",
     "question": "Duas tarefas precisam dos mutexes A e B. Que alteração impede a espera circular básica?",
     "code": "/* T1 */ lock(A); lock(B); ...\n/* T2 */ lock(B); lock(A); ...",
     "solution": "Fazer ambas adquirir na mesma ordem, por exemplo lock(A) e depois lock(B). Libertar no fim.",
-    "rubric": "Identificar a inversão de ordem como causa do deadlock e impor ordem global.",
+    "rubric": "0%: mantém ordem inversa; 50%: reconhece causa; 100%: propõe ordem global idêntica para ambas.",
     "id": "C012",
     "type": "code",
     "difficulty": "medio",
     "priority": true,
-    "source": "07 — Sincronização"
+    "source": "07 — Sincronização",
+    "explanation": "Se T1 espera por B enquanto T2 espera por A, cada uma pode deter um recurso de que a outra precisa. Obrigar ambas a adquirir A antes de B remove a espera circular básica."
   },
   {
     "topic": "TRINCOS DE FICHEIROS",
     "question": "Completa a chamada para obter um trinco partilhado no descritor fd.",
     "code": "int fd = open(\"dados.txt\", O_RDONLY);\n/* COMPLETAR */\nread(fd, buf, sizeof buf);",
     "solution": "flock(fd, LOCK_SH);",
-    "rubric": "Obter LOCK_SH antes de ler; tratar erros numa solução completa.",
+    "rubric": "0%: lock incorreto; 50%: identifica LOCK_SH; 100%: usa flock(fd, LOCK_SH) e explica leitores cooperantes.",
     "id": "C013",
     "type": "code",
     "difficulty": "facil",
     "priority": false,
-    "source": "13.1 — File Locks"
+    "source": "13.1 — File Locks",
+    "explanation": "flock(fd, LOCK_SH) solicita trinco partilhado e permite vários leitores, mas é incompatível com escritores que detenham LOCK_EX. O leitor deve adquiri-lo antes de ler e libertá-lo ao terminar."
   },
   {
     "topic": "TRINCOS DE FICHEIROS",
     "question": "Completa o trinco necessário para escrever de forma exclusiva.",
     "code": "int fd = open(\"dados.txt\", O_WRONLY);\nflock(fd, /* COMPLETAR */);\nwrite(fd, buf, n);",
     "solution": "LOCK_EX",
-    "rubric": "É necessário LOCK_EX para impedir trincos partilhados simultâneos.",
+    "rubric": "0%: lock partilhado; 50%: escolhe LOCK_EX; 100%: explica exclusividade e duração do trinco.",
     "id": "C014",
     "type": "code",
     "difficulty": "medio",
     "priority": false,
-    "source": "13.1 — File Locks"
+    "source": "13.1 — File Locks",
+    "explanation": "LOCK_EX exige exclusividade relativamente a outros trincos flock incompatíveis. A escrita deve manter o lock até terminar, e a truncagem não pode acontecer antes de o adquirir."
   },
   {
     "topic": "TRINCOS DE FICHEIROS",
     "question": "Que chamada liberta o trinco do descritor antes de close?",
     "code": "flock(fd, LOCK_SH);\n/* leitura */\n/* COMPLETAR */\nclose(fd);",
     "solution": "flock(fd, LOCK_UN);",
-    "rubric": "Usar LOCK_UN para libertar o trinco.",
+    "rubric": "0%: não liberta; 50%: indica LOCK_UN; 100%: usa flock(fd, LOCK_UN) antes de close.",
     "id": "C015",
     "type": "code",
     "difficulty": "medio",
     "priority": false,
-    "source": "13.1 — File Locks"
+    "source": "13.1 — File Locks",
+    "explanation": "LOCK_UN liberta um trinco obtido com flock(), permitindo que outros processos avancem. A chamada usa o mesmo descritor protegido."
   },
   {
     "topic": "SISTEMAS DE FICHEIROS",
     "question": "Completa a chamada que abre ficheiro.txt apenas para leitura.",
     "code": "int fd = open(\"ficheiro.txt\", /* COMPLETAR */);",
     "solution": "O_RDONLY",
-    "rubric": "O_RDONLY especifica abertura só para leitura.",
+    "rubric": "0%: usa modo de escrita; 50%: identifica O_RDONLY; 100%: coloca a constante no segundo argumento de open.",
     "id": "C016",
     "type": "code",
     "difficulty": "facil",
     "priority": true,
-    "source": "15 — Sistemas de Ficheiros"
+    "source": "15 — Sistemas de Ficheiros",
+    "explanation": "O_RDONLY pede acesso apenas para leitura. Em caso de sucesso, open devolve um descritor a usar em read() e depois close(); em falha devolve -1."
   },
   {
     "topic": "SISTEMAS DE FICHEIROS",
     "question": "Completa lseek para posicionar o descritor no byte 16 a partir do início.",
     "code": "off_t pos = lseek(fd, /* offset */, /* whence */);",
     "solution": "16, SEEK_SET. A chamada completa é lseek(fd, 16, SEEK_SET);, posicionando o descritor 16 bytes após o início do ficheiro.",
-    "rubric": "0%: offset ou whence errados; 50%: indica 16 ou SEEK_SET; 100%: coloca 16, SEEK_SET nos dois parâmetros, distinguindo posição absoluta.",
+    "rubric": "0%: offset e origem errados; 50%: indica 16 ou SEEK_SET; 100%: preenche 16, SEEK_SET na chamada.",
     "id": "C017",
     "type": "code",
     "difficulty": "medio",
     "priority": true,
-    "source": "15 — Sistemas de Ficheiros"
+    "source": "15 — Sistemas de Ficheiros",
+    "explanation": "SEEK_SET define o início do ficheiro como origem do offset. O valor 16 posiciona a descrição de ficheiro aberta no byte de índice 16; lseek devolve o offset resultante ou -1 em erro."
   },
   {
     "topic": "SISTEMAS DE FICHEIROS",
     "question": "Um read devolve zero. Explica o significado e corrige a condição de paragem.",
     "code": "ssize_t n = read(fd, buf, 8);\nif (/* COMPLETAR */) break;",
     "solution": "if (n == 0) break; // EOF. Para n < 0, tratar erro separadamente.",
-    "rubric": "Distinguir EOF de erro (n < 0).",
+    "rubric": "0%: condição de paragem errada; 50%: testa n == 0; 100%: reconhece EOF e tratamento de n < 0.",
     "id": "C018",
     "type": "code",
     "difficulty": "medio",
     "priority": true,
-    "source": "15 — Sistemas de Ficheiros"
+    "source": "15 — Sistemas de Ficheiros",
+    "explanation": "read() devolve 0 quando atinge o fim do fluxo sem dados adicionais. Um retorno -1 indica erro e deve ser tratado separadamente, não confundido com EOF."
   },
   {
     "topic": "INTRODUÇÃO A C/POSIX",
     "question": "Completa a expressão que testa se o utilizador passou exatamente um argumento além do nome do programa.",
     "code": "int main(int argc, char **argv) {\n  if (/* COMPLETAR */) return 2;\n  return 0;\n}",
     "solution": "argc != 2",
-    "rubric": "O nome do programa conta como argumento em argc.",
+    "rubric": "0%: confunde argumentos; 50%: diz argc 2; 100%: escreve argc != 2 e explica argv[0].",
     "id": "C019",
     "type": "code",
     "difficulty": "facil",
     "priority": false,
-    "source": "05.1 — Introdução à programação em C"
+    "source": "05.1 — Introdução à programação em C",
+    "explanation": "argc inclui normalmente o nome do programa em argv[0]. Para receber exatamente um argumento adicional, o total tem de ser 2; por isso, o ramo de erro deve usar argc != 2."
   },
   {
     "topic": "MEMÓRIA VIRTUAL",
     "question": "Uma página tem 4096 bytes. Calcula o número da página e o deslocamento do endereço virtual 8197.",
     "code": "/* página = endereco / 4096; deslocamento = endereco % 4096 */",
     "solution": "Página 2; deslocamento 5 bytes, porque 8197 = 2 × 4096 + 5.",
-    "rubric": "0%: divisão incorreta; 50%: página 2 ou deslocamento 5; 100%: justifica por quociente inteiro e resto de 8197 / 4096.",
+    "rubric": "0%: quociente/resto errados; 50%: acerta um resultado; 100%: página 2, deslocamento 5 e cálculo correto.",
     "id": "C020",
     "type": "code",
     "difficulty": "medio",
     "priority": true,
-    "source": "12 — Memória Virtual"
+    "source": "12 — Memória Virtual",
+    "explanation": "O tamanho da página é 4096 bytes; 8197 dividido por 4096 dá quociente inteiro 2 e resto 5. A página tem índice 2, contando de zero, e deslocamento 5 bytes."
   }
 ];
 const TOPIC_SUMMARIES = {

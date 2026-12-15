@@ -5,3 +5,6 @@
 
 /* Etiquetas de correção durante a simulação */
 .answer-badge{margin-left:auto;font-size:12px;font-weight:800;white-space:nowrap}.option.correct .answer-badge{color:#70edb0}.option.wrong .answer-badge{color:#ff97a3}.option:has(input:disabled){cursor:default}@media(max-width:600px){.answer-badge{white-space:normal}}
+
+/* Autoavaliação obrigatória antes de avançar */
+.grade-warning{margin:16px 0 0;padding:12px 14px;border:1px solid #a87a31;border-left:4px solid #efb95d;background:#3a2f20;color:#ffdda0;border-radius:9px;font-size:13px;font-weight:650}.question-foot button:disabled{opacity:.42;cursor:not-allowed}

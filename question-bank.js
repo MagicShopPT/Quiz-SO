@@ -5750,7 +5750,7 @@ const QUESTION_BANK = [
     "difficulty": "facil",
     "priority": false,
     "source": "10 — Gestão de Processos Unix/Linux",
-    "explanation": "getpid() consulta o identificador do próprio processo. getppid() obteria o PID do pai; não são a mesma informação."
+    "explanation": "getpid() consulta o PID do processo que executa esta instrução, enquanto getppid() consulta o PID do pai. A função é declarada em unistd.h e não recebe argumentos; pode ser útil para identificar mensagens de processos criados por fork()."
   },
   {
     "topic": "THREADS",

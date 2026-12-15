@@ -30,3 +30,17 @@
 .exam-analysis-note{margin:14px 0 0;padding-top:12px;border-top:1px solid var(--border);font-size:12px;line-height:1.65;color:var(--muted)}
 .exam-analysis-note strong{color:var(--text)}
 @media(max-width:760px){.exam-trend{text-align:left}.exam-chart-header{gap:10px}.exam-chart-legend{gap:8px 13px}}
+
+/* Filtro reversível e remoção confirmada de frequências incompletas */
+.exam-filter-bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:13px 15px;border:1px solid var(--border);border-radius:12px;background:var(--panel)}
+.exam-filter-help{font-size:11px;color:var(--muted);line-height:1.55;margin:9px 0 15px}
+.exam-switch{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:13px;cursor:pointer;min-height:32px}
+.exam-switch input{position:absolute;width:1px;height:1px;opacity:0}
+.exam-switch-track{display:block;position:relative;width:42px;height:24px;border-radius:20px;background:#364b61;box-shadow:inset 0 0 0 1px #526980;transition:background .15s}
+.exam-switch-track:before{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#c9d6e0;transition:transform .15s}
+.exam-switch input:checked + .exam-switch-track{background:#1d866b}
+.exam-switch input:checked + .exam-switch-track:before{transform:translateX(18px);background:#fff}
+.exam-switch input:focus-visible + .exam-switch-track{outline:2px solid var(--accent);outline-offset:3px}
+.exam-filter-bar #exam-delete-incomplete{border-color:#85515a;color:#ffb1b8}
+.exam-filter-bar #exam-delete-incomplete:disabled{opacity:.42}
+@media(max-width:620px){.exam-filter-bar{align-items:stretch}.exam-switch{flex:1 1 100%}}

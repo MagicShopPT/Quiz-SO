@@ -14,7 +14,7 @@ const QUESTION_BANK = [
       "Representação lógica uniforme que oculta detalhes físicos dos dispositivos."
     ],
     "correct": 2,
-    "explanation": "«Sistema operativo»: Software que gere os recursos do computador e disponibiliza serviços às aplicações. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Um sistema operativo coordena CPU, memória, armazenamento e dispositivos, oferecendo aos programas interfaces estáveis. Ao abrir um ficheiro, por exemplo, a aplicação pede um serviço sem ter de controlar diretamente o hardware.",
     "source": "01 — Introdução aos Sistemas Operativos"
   },
   {
@@ -31,7 +31,7 @@ const QUESTION_BANK = [
       "Software que gere os recursos do computador e disponibiliza serviços às aplicações."
     ],
     "correct": 0,
-    "explanation": "«Kernel»: Componente central do sistema operativo que executa operações privilegiadas. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "O kernel executa a parte privilegiada da gestão de processos, memória e dispositivos. Uma shell é uma aplicação que pede serviços ao kernel, não uma alternativa ao núcleo.",
     "source": "01 — Introdução aos Sistemas Operativos"
   },
   {
@@ -48,7 +48,7 @@ const QUESTION_BANK = [
       "Representação lógica uniforme que oculta detalhes físicos dos dispositivos."
     ],
     "correct": 1,
-    "explanation": "«Modo utilizador»: Modo de execução com privilégios limitados para as aplicações. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Uma aplicação comum não pode executar diretamente certas instruções de hardware nem aceder a toda a memória. Quando precisa de uma operação privilegiada, utiliza uma chamada ao sistema.",
     "source": "01 — Introdução aos Sistemas Operativos"
   },
   {
@@ -65,7 +65,7 @@ const QUESTION_BANK = [
       "Software que gere os recursos do computador e disponibiliza serviços às aplicações."
     ],
     "correct": 0,
-    "explanation": "«Modo núcleo»: Modo em que se podem executar instruções privilegiadas e controlar o hardware. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "O modo núcleo permite operações reservadas, como configurar a gestão da memória ou dispositivos. A transição entre modos é controlada pelo processador, impedindo que qualquer aplicação obtenha privilégios arbitrários.",
     "source": "01 — Introdução aos Sistemas Operativos"
   },
   {
@@ -82,7 +82,7 @@ const QUESTION_BANK = [
       "Mecanismo controlado pelo qual uma aplicação solicita um serviço ao sistema operativo."
     ],
     "correct": 3,
-    "explanation": "«System call»: Mecanismo controlado pelo qual uma aplicação solicita um serviço ao sistema operativo. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Uma system call é um pedido de serviço do programa ao kernel, por exemplo read() ou fork(). É distinta do mecanismo de trap, que transfere o controlo para o núcleo para tratar o pedido.",
     "source": "01 — Introdução aos Sistemas Operativos"
   },
   {
@@ -99,7 +99,7 @@ const QUESTION_BANK = [
       "Componente central do sistema operativo que executa operações privilegiadas."
     ],
     "correct": 0,
-    "explanation": "«Shell»: Interpretador de comandos que permite ao utilizador interagir com o sistema operativo. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "A shell interpreta comandos como ls ou cd e pode lançar programas, combinar comandos e configurar redirecionamentos. Não é o kernel nem o hardware.",
     "source": "01 — Introdução aos Sistemas Operativos"
   },
   {
@@ -116,7 +116,7 @@ const QUESTION_BANK = [
       "Software que gere os recursos do computador e disponibiliza serviços às aplicações."
     ],
     "correct": 2,
-    "explanation": "«Abstração de hardware»: Representação lógica uniforme que oculta detalhes físicos dos dispositivos. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "O SO expõe abstrações como ficheiros, processos e dispositivos lógicos. A mesma aplicação pode usar read() sem conhecer os registos de um controlador de disco específico.",
     "source": "01 — Introdução aos Sistemas Operativos"
   },
   {
@@ -133,7 +133,7 @@ const QUESTION_BANK = [
       "Manutenção de vários programas em memória para aproveitar o CPU quando algum bloqueia."
     ],
     "correct": 3,
-    "explanation": "«Multiprogramação»: Manutenção de vários programas em memória para aproveitar o CPU quando algum bloqueia. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Se um processo aguarda uma operação de disco, outro programa residente pode aproveitar o CPU. A multiprogramação melhora a utilização do processador, mas por si só não implica vários núcleos.",
     "source": "01 — Introdução aos Sistemas Operativos"
   },
   {
@@ -150,7 +150,7 @@ const QUESTION_BANK = [
       "Transferência síncrona de controlo para o núcleo, frequentemente causada por uma chamada ao sistema."
     ],
     "correct": 1,
-    "explanation": "«Time sharing»: Distribuição do tempo de CPU entre várias tarefas para permitir uso interativo. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "O escalonador alterna o CPU entre tarefas com fatias de tempo, permitindo utilização interativa por várias pessoas ou aplicações. Difere da simples multiprogramação, que se concentra em ocupar o CPU quando uma tarefa bloqueia.",
     "source": "01 — Introdução aos Sistemas Operativos"
   },
   {
@@ -167,7 +167,7 @@ const QUESTION_BANK = [
       "Evento que desvia o fluxo de execução para uma rotina de tratamento apropriada."
     ],
     "correct": 3,
-    "explanation": "«Interrupção»: Evento que desvia o fluxo de execução para uma rotina de tratamento apropriada. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Uma interrupção pode ser originada por um dispositivo ou temporizador e desvia temporariamente a execução para um tratador. Não é o mesmo que uma chamada ao sistema solicitada pela aplicação.",
     "source": "01 — Introdução aos Sistemas Operativos"
   },
   {
@@ -184,7 +184,7 @@ const QUESTION_BANK = [
       "Transferência síncrona de controlo para o núcleo, frequentemente causada por uma chamada ao sistema."
     ],
     "correct": 3,
-    "explanation": "«Trap»: Transferência síncrona de controlo para o núcleo, frequentemente causada por uma chamada ao sistema. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Uma trap resulta de uma condição síncrona da execução, frequentemente uma instrução de chamada ao sistema. Contrasta com uma interrupção externa assíncrona, por exemplo de um teclado.",
     "source": "01 — Introdução aos Sistemas Operativos"
   },
   {
@@ -201,7 +201,7 @@ const QUESTION_BANK = [
       "Componente central do sistema operativo que executa operações privilegiadas."
     ],
     "correct": 0,
-    "explanation": "«Virtualização de recursos»: Apresentação de recursos lógicos, como processos e ficheiros, sobre recursos físicos. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Um processo vê um espaço de endereçamento próprio e uma aplicação vê ficheiros identificados por nomes. O SO organiza recursos físicos para apresentar estas abstrações isoladas e convenientes.",
     "source": "01 — Introdução aos Sistemas Operativos"
   },
   {
@@ -218,7 +218,7 @@ const QUESTION_BANK = [
       "Software que gere os recursos do computador e disponibiliza serviços às aplicações."
     ],
     "correct": 2,
-    "explanation": "«Fiabilidade do SO»: Capacidade de manter o funcionamento correto apesar de erros ou falhas. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "A fiabilidade envolve detetar, conter ou recuperar de falhas para manter os serviços corretos. Não equivale simplesmente a executar mais depressa ou a disponibilizar o código-fonte.",
     "source": "01 — Introdução aos Sistemas Operativos"
   },
   {
@@ -235,7 +235,7 @@ const QUESTION_BANK = [
       "Transferência direta entre dispositivo e memória sem o CPU copiar cada unidade de dados."
     ],
     "correct": 1,
-    "explanation": "«Barramento»: Canal de comunicação através do qual componentes do sistema trocam dados e sinais. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Um barramento transporta endereços, dados e sinais de controlo entre componentes. Não deve ser confundido com o driver, que é software, nem com o controlador, que gere um periférico.",
     "source": "02 — Sistema Computacional"
   },
   {
@@ -252,7 +252,7 @@ const QUESTION_BANK = [
       "Registo que aponta para a posição atual do topo da pilha."
     ],
     "correct": 2,
-    "explanation": "«Controlador de dispositivo»: Hardware que comanda um periférico e fornece uma interface ao computador. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "O controlador é o circuito eletrónico que recebe comandos e comunica com o dispositivo. O driver do SO programa esse controlador e interpreta os seus estados.",
     "source": "02 — Sistema Computacional"
   },
   {
@@ -269,7 +269,7 @@ const QUESTION_BANK = [
       "Registo que aponta para a posição atual do topo da pilha."
     ],
     "correct": 0,
-    "explanation": "«Device driver»: Software que comunica com o controlador e apresenta uma interface ao sistema operativo. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "O driver traduz operações genéricas, como ler um bloco, para comandos específicos do controlador do dispositivo. O controlador é hardware; o driver é software.",
     "source": "02 — Sistema Computacional"
   },
   {
@@ -286,7 +286,7 @@ const QUESTION_BANK = [
       "Organização de armazenamento por níveis de velocidade, capacidade e custo."
     ],
     "correct": 0,
-    "explanation": "«Program counter»: Registo que identifica a próxima instrução a executar. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "O contador de programa guarda o endereço da próxima instrução, sendo atualizado em sequências e desvios. Numa mudança de contexto, o SO preserva-o para retomar a thread no ponto certo.",
     "source": "02 — Sistema Computacional"
   },
   {
@@ -303,7 +303,7 @@ const QUESTION_BANK = [
       "Registo que aponta para a posição atual do topo da pilha."
     ],
     "correct": 3,
-    "explanation": "«Stack pointer»: Registo que aponta para a posição atual do topo da pilha. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "O stack pointer assinala a posição atual da pilha usada em chamadas de funções, endereços de retorno e variáveis locais. Não é o program counter, que identifica a instrução seguinte.",
     "source": "02 — Sistema Computacional"
   },
   {
@@ -320,7 +320,7 @@ const QUESTION_BANK = [
       "Transferência direta entre dispositivo e memória sem o CPU copiar cada unidade de dados."
     ],
     "correct": 0,
-    "explanation": "«Ciclo de instrução»: Sequência de busca, descodificação e execução de instruções pelo processador. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "O processador procura a instrução na memória, descodifica a operação e executa-a. Saltos, exceções e interrupções alteram a progressão normal desse ciclo.",
     "source": "02 — Sistema Computacional"
   },
   {
@@ -337,7 +337,7 @@ const QUESTION_BANK = [
       "Organização de armazenamento por níveis de velocidade, capacidade e custo."
     ],
     "correct": 1,
-    "explanation": "«Cache L1»: Nível de cache normalmente mais próximo do núcleo e com acesso mais rápido. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "A cache L1 costuma ser pequena e muito rápida por estar próxima do núcleo. A hierarquia sacrifica capacidade para diminuir a latência de acesso a dados usados frequentemente.",
     "source": "02 — Sistema Computacional"
   },
   {
@@ -354,7 +354,7 @@ const QUESTION_BANK = [
       "Transferência direta entre dispositivo e memória sem o CPU copiar cada unidade de dados."
     ],
     "correct": 2,
-    "explanation": "«Localidade temporal»: Tendência para voltar a aceder a dados utilizados recentemente. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Um ciclo que reutiliza a mesma variável tende a voltar a tocar em dados recentes. As caches tiram partido dessa localidade mantendo temporariamente esses dados em níveis rápidos.",
     "source": "02 — Sistema Computacional"
   },
   {
@@ -371,7 +371,7 @@ const QUESTION_BANK = [
       "Organização de armazenamento por níveis de velocidade, capacidade e custo."
     ],
     "correct": 0,
-    "explanation": "«Localidade espacial»: Tendência para aceder a endereços próximos dos utilizados recentemente. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Ao percorrer sequencialmente um array, os endereços seguintes estão próximos dos anteriores. A cache aproveita essa localidade carregando blocos contíguos, não apenas o byte pedido.",
     "source": "02 — Sistema Computacional"
   },
   {
@@ -388,7 +388,7 @@ const QUESTION_BANK = [
       "Hardware que comanda um periférico e fornece uma interface ao computador."
     ],
     "correct": 1,
-    "explanation": "«DMA»: Transferência direta entre dispositivo e memória sem o CPU copiar cada unidade de dados. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Em DMA, o CPU configura a transferência e o controlador movimenta o bloco entre memória e dispositivo. Isto reduz a intervenção do processador em cada byte, especialmente em E/S volumosa.",
     "source": "02 — Sistema Computacional"
   },
   {
@@ -405,7 +405,7 @@ const QUESTION_BANK = [
       "Software que comunica com o controlador e apresenta uma interface ao sistema operativo."
     ],
     "correct": 1,
-    "explanation": "«Interrupção de hardware»: Notificação originada por um dispositivo ou controlador para chamar a atenção do CPU. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Um controlador pode avisar o CPU de uma operação concluída através de uma interrupção. Isso evita consultar continuamente o estado do dispositivo por polling.",
     "source": "02 — Sistema Computacional"
   },
   {
@@ -422,7 +422,7 @@ const QUESTION_BANK = [
       "Hardware que comanda um periférico e fornece uma interface ao computador."
     ],
     "correct": 2,
-    "explanation": "«Hierarquia de memória»: Organização de armazenamento por níveis de velocidade, capacidade e custo. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Registos e caches são rápidos mas pequenos; a RAM é maior e mais lenta; SSD e disco oferecem persistência com latência superior. Esta hierarquia equilibra custo, capacidade e desempenho.",
     "source": "02 — Sistema Computacional"
   },
   {
@@ -439,7 +439,7 @@ const QUESTION_BANK = [
       "Transferência direta entre dispositivo e memória sem o CPU copiar cada unidade de dados."
     ],
     "correct": 2,
-    "explanation": "«Memória não volátil»: Armazenamento que conserva os dados mesmo depois de deixar de receber energia. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Um SSD conserva ficheiros desligado, enquanto a RAM comum perde o conteúdo sem alimentação. Não volátil não significa necessariamente mais rápida que a memória volátil.",
     "source": "02 — Sistema Computacional"
   },
   {
@@ -456,7 +456,7 @@ const QUESTION_BANK = [
       "Separação de operações permitidas em função do modo de execução."
     ],
     "correct": 0,
-    "explanation": "«Núcleo monolítico»: Arquitetura em que muitos serviços do sistema operativo executam no espaço privilegiado. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Num núcleo monolítico, vários serviços, como gestão de ficheiros e drivers, executam no espaço privilegiado. Uma falha nesses componentes pode afetar o kernel; é diferente da abordagem de microkernel.",
     "source": "03 — Organização dos SO"
   },
   {
@@ -473,7 +473,7 @@ const QUESTION_BANK = [
       "Ambiente que apresenta hardware virtualizado a um sistema operativo convidado."
     ],
     "correct": 1,
-    "explanation": "«Microkernel»: Arquitetura que mantém no núcleo um conjunto reduzido de mecanismos essenciais. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Um microkernel procura manter no núcleo apenas mecanismos essenciais, deslocando outros serviços para processos externos. Isso pode melhorar o isolamento, mas acrescentar custos de comunicação.",
     "source": "03 — Organização dos SO"
   },
   {
@@ -490,7 +490,7 @@ const QUESTION_BANK = [
       "Arquitetura em que muitos serviços do sistema operativo executam no espaço privilegiado."
     ],
     "correct": 2,
-    "explanation": "«SO em camadas»: Organização de componentes em níveis com interfaces e responsabilidades distintas. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Separar o sistema em camadas torna explícitas as interfaces entre componentes e facilita a organização. Cada nível usa serviços dos níveis inferiores, em vez de aceder arbitrariamente a todos.",
     "source": "03 — Organização dos SO"
   },
   {
@@ -507,7 +507,7 @@ const QUESTION_BANK = [
       "Modelo em que falhar um prazo temporal constitui falha do sistema."
     ],
     "correct": 2,
-    "explanation": "«Módulo de kernel»: Componente que pode acrescentar funcionalidades ao núcleo sem recompilar todo o sistema. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Um módulo carregável pode acrescentar um driver ou outra funcionalidade sem reconstruir o kernel inteiro. Continua a executar com privilégios elevados e exige cuidados de segurança.",
     "source": "03 — Organização dos SO"
   },
   {
@@ -524,7 +524,7 @@ const QUESTION_BANK = [
       "Modelo em que falhar um prazo temporal constitui falha do sistema."
     ],
     "correct": 1,
-    "explanation": "«Máquina virtual»: Ambiente que apresenta hardware virtualizado a um sistema operativo convidado. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Uma máquina virtual apresenta hardware virtualizado a um sistema convidado, permitindo executar outro SO isoladamente. Não é apenas uma aplicação com interface gráfica.",
     "source": "03 — Organização dos SO"
   },
   {
@@ -541,7 +541,7 @@ const QUESTION_BANK = [
       "Componente que pode acrescentar funcionalidades ao núcleo sem recompilar todo o sistema."
     ],
     "correct": 2,
-    "explanation": "«Hipervisor»: Software responsável por criar e gerir máquinas virtuais. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "O hipervisor reparte e controla recursos físicos para várias máquinas virtuais. É diferente de uma shell, que interpreta comandos, e de um sistema operativo convidado.",
     "source": "03 — Organização dos SO"
   },
   {
@@ -558,7 +558,7 @@ const QUESTION_BANK = [
       "Sistema cujo funcionamento correto depende também do cumprimento de prazos."
     ],
     "correct": 3,
-    "explanation": "«Sistema de tempo real»: Sistema cujo funcionamento correto depende também do cumprimento de prazos. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Em tempo real, o instante de entrega do resultado conta para a correção. Não basta obter o valor certo: um prazo ultrapassado pode inviabilizar o serviço.",
     "source": "03 — Organização dos SO"
   },
   {
@@ -575,7 +575,7 @@ const QUESTION_BANK = [
       "Modelo em que falhar um prazo temporal constitui falha do sistema."
     ],
     "correct": 3,
-    "explanation": "«Hard real-time»: Modelo em que falhar um prazo temporal constitui falha do sistema. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Num controlo de segurança hard real-time, responder depois do limite pode ser considerado falha mesmo que o cálculo esteja correto. O pior tempo de resposta é particularmente importante.",
     "source": "03 — Organização dos SO"
   },
   {
@@ -592,7 +592,7 @@ const QUESTION_BANK = [
       "Modelo em que atrasos ocasionais são toleráveis, embora indesejáveis."
     ],
     "correct": 3,
-    "explanation": "«Soft real-time»: Modelo em que atrasos ocasionais são toleráveis, embora indesejáveis. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Em soft real-time, atrasos ocasionais degradam o serviço, por exemplo numa reprodução multimédia, mas não significam necessariamente falha funcional absoluta.",
     "source": "03 — Organização dos SO"
   },
   {
@@ -609,7 +609,7 @@ const QUESTION_BANK = [
       "Ambiente que apresenta hardware virtualizado a um sistema operativo convidado."
     ],
     "correct": 1,
-    "explanation": "«Sistema embebido»: Sistema computacional integrado num equipamento para executar funções específicas. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Um SO embebido pode gerir o controlador de um equipamento industrial ou doméstico, com recursos e funções definidos. Nem todos são sistemas de tempo real, embora muitos tenham requisitos temporais.",
     "source": "03 — Organização dos SO"
   },
   {
@@ -626,7 +626,7 @@ const QUESTION_BANK = [
       "Organização de componentes em níveis com interfaces e responsabilidades distintas."
     ],
     "correct": 2,
-    "explanation": "«Sistema aberto»: Sistema que disponibiliza o código-fonte sob condições de licença próprias. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "«Sistema aberto» é ambíguo: abertura de código-fonte (open source) não é o mesmo que arquitetura aberta ou conformidade com normas. No sentido de código aberto, importa a licença e as permissões de acesso, uso, alteração e distribuição.",
     "source": "03 — Organização dos SO"
   },
   {
@@ -643,7 +643,7 @@ const QUESTION_BANK = [
       "Modelo em que atrasos ocasionais são toleráveis, embora indesejáveis."
     ],
     "correct": 1,
-    "explanation": "«Biblioteca de sistema»: Conjunto de funções que oferece às aplicações uma interface para serviços do sistema. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Bibliotecas como a libc oferecem funções que facilitam o acesso a serviços do SO. Algumas funções fazem system calls, mas uma biblioteca não é o kernel nem implica que toda a função execute em modo núcleo.",
     "source": "03 — Organização dos SO"
   },
   {
@@ -660,7 +660,7 @@ const QUESTION_BANK = [
       "Software responsável por criar e gerir máquinas virtuais."
     ],
     "correct": 1,
-    "explanation": "«Proteção por privilégios»: Separação de operações permitidas em função do modo de execução. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "O SO restringe operações de hardware e acesso à memória segundo os privilégios do código. As transições controladas entre modos evitam que aplicações alterem livremente recursos críticos.",
     "source": "03 — Organização dos SO"
   },
   {
@@ -677,7 +677,7 @@ const QUESTION_BANK = [
       "Estado de processo que pode executar mas aguarda atribuição do CPU."
     ],
     "correct": 2,
-    "explanation": "«Programa»: Entidade passiva que contém instruções, normalmente guardada num ficheiro. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Um programa é código e dados armazenados de forma passiva. Só ao ser executado passa a existir uma instância com estado e recursos, isto é, um processo.",
     "source": "04 — Processos"
   },
   {
@@ -694,7 +694,7 @@ const QUESTION_BANK = [
       "Processo criado por outro processo, designado processo pai."
     ],
     "correct": 0,
-    "explanation": "«Processo»: Instância ativa de um programa, com estado e recursos de execução. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Dois processos podem executar o mesmo programa e possuir PIDs, endereçamentos e estados diferentes. Um processo não é apenas o ficheiro executável.",
     "source": "04 — Processos"
   },
   {
@@ -711,7 +711,7 @@ const QUESTION_BANK = [
       "Conjunto de endereços de memória que um processo pode referenciar."
     ],
     "correct": 1,
-    "explanation": "«PCB»: Estrutura do SO com informação sobre o estado e o contexto de um processo. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "O PCB conserva identificador, estado e contexto necessários para gerir e retomar a execução de um processo. É usado pelo kernel durante o escalonamento e mudanças de contexto.",
     "source": "04 — Processos"
   },
   {
@@ -728,7 +728,7 @@ const QUESTION_BANK = [
       "Estado de processo que aguarda a ocorrência de um evento."
     ],
     "correct": 2,
-    "explanation": "«Estado ready»: Estado de processo que pode executar mas aguarda atribuição do CPU. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Ready significa que o processo pode executar assim que receber CPU. Não está bloqueado por E/S: simplesmente aguarda a decisão do escalonador.",
     "source": "04 — Processos"
   },
   {
@@ -745,7 +745,7 @@ const QUESTION_BANK = [
       "Estado de processo que aguarda a ocorrência de um evento."
     ],
     "correct": 0,
-    "explanation": "«Estado running»: Estado de processo cujas instruções estão a ser executadas pelo CPU. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Running indica que o processador está efetivamente a executar instruções da tarefa. Estar na fila dos prontos não equivale a estar em execução.",
     "source": "04 — Processos"
   },
   {
@@ -762,7 +762,7 @@ const QUESTION_BANK = [
       "Estado de processo que aguarda a ocorrência de um evento."
     ],
     "correct": 3,
-    "explanation": "«Estado blocked»: Estado de processo que aguarda a ocorrência de um evento. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Blocked significa que a tarefa aguarda um evento, por exemplo conclusão de leitura. Enquanto a condição não se verificar, não pode utilizar o CPU normalmente.",
     "source": "04 — Processos"
   },
   {
@@ -779,7 +779,7 @@ const QUESTION_BANK = [
       "Estado de processo que pode executar mas aguarda atribuição do CPU."
     ],
     "correct": 0,
-    "explanation": "«Estado terminated»: Estado de processo cuja execução já terminou. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Terminated indica que o programa já terminou a execução; no Unix pode ainda existir informação de estado a recolher pelo processo pai, dando origem ao estado zombie.",
     "source": "04 — Processos"
   },
   {
@@ -796,7 +796,7 @@ const QUESTION_BANK = [
       "Operação de guardar o estado de uma tarefa e restaurar o estado de outra."
     ],
     "correct": 3,
-    "explanation": "«Mudança de contexto»: Operação de guardar o estado de uma tarefa e restaurar o estado de outra. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Numa mudança de contexto, guardam-se registos e posição de execução da tarefa anterior e restauram-se os da seguinte. A operação tem custo e não executa trabalho útil da aplicação.",
     "source": "04 — Processos"
   },
   {
@@ -813,7 +813,7 @@ const QUESTION_BANK = [
       "Estado de processo cuja execução já terminou."
     ],
     "correct": 2,
-    "explanation": "«Escalonador»: Componente que decide qual a tarefa pronta que deve executar a seguir. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "O escalonador escolhe entre as tarefas prontas, segundo uma política como Round Robin ou prioridades. O dispatcher efetiva a entrega do CPU à tarefa escolhida.",
     "source": "04 — Processos"
   },
   {
@@ -830,7 +830,7 @@ const QUESTION_BANK = [
       "Alternância rápida entre tarefas que dá aparência de simultaneidade num único núcleo."
     ],
     "correct": 3,
-    "explanation": "«Pseudoconcorrência»: Alternância rápida entre tarefas que dá aparência de simultaneidade num único núcleo. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Num único núcleo, várias tarefas podem progredir por alternância rápida, sem executarem ao mesmo instante. Isso é concorrência aparente, diferente de paralelismo em núcleos distintos.",
     "source": "04 — Processos"
   },
   {
@@ -847,7 +847,7 @@ const QUESTION_BANK = [
       "Estado de processo cujas instruções estão a ser executadas pelo CPU."
     ],
     "correct": 2,
-    "explanation": "«Processo filho»: Processo criado por outro processo, designado processo pai. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Um processo pai pode criar um filho, por exemplo com fork(), e ambos prosseguem com contextos de execução distintos. O filho não é uma thread do pai.",
     "source": "04 — Processos"
   },
   {
@@ -864,7 +864,7 @@ const QUESTION_BANK = [
       "Processo criado por outro processo, designado processo pai."
     ],
     "correct": 1,
-    "explanation": "«PID»: Número que identifica uma tarefa ou processo no sistema. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "O PID identifica um processo num dado contexto do sistema. Não corresponde ao seu tempo de CPU nem é um endereço de memória.",
     "source": "04 — Processos"
   },
   {
@@ -881,7 +881,7 @@ const QUESTION_BANK = [
       "Entidade passiva que contém instruções, normalmente guardada num ficheiro."
     ],
     "correct": 1,
-    "explanation": "«Espaço de endereçamento»: Conjunto de endereços de memória que um processo pode referenciar. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "O espaço de endereçamento contém as posições virtuais que o processo consegue referenciar. O SO e a MMU traduzem e protegem os acessos à memória física.",
     "source": "04 — Processos"
   },
   {

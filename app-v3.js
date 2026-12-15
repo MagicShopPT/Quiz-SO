@@ -109,7 +109,7 @@ function isCompleteExam(h){
     if(!q)return false;
     if(q.type==='mcq')return typeof answer==='number';
     if(q.type==='tf')return (answer?.choice==='V'||answer?.choice==='F')&&typeof h.grades?.[id]==='number';
-    return typeof h.grades?.[id]==='number'&&!!answer?.text?.trim();
+    return typeof h.grades?.[id]==='number';
   });
 }
 function examAttempts(includeIncomplete=!profile.excludeIncompleteExams){

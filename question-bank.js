@@ -898,7 +898,7 @@ const QUESTION_BANK = [
       "Variável ou macro de acesso ao código de erro de operações do sistema."
     ],
     "correct": 0,
-    "explanation": "«main()»: Ponto de entrada convencional da execução de um programa C. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "main() é o ponto habitual de início da lógica de uma aplicação C, recebendo opcionalmente argumentos. Não é uma chamada POSIX para criar processos ou ler ficheiros.",
     "source": "05.1 — Introdução à programação em C"
   },
   {
@@ -915,7 +915,7 @@ const QUESTION_BANK = [
       "Variável ou macro de acesso ao código de erro de operações do sistema."
     ],
     "correct": 0,
-    "explanation": "«argc»: Número de argumentos recebidos por main, incluindo o nome do programa. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "argc conta as entradas do vetor argv, incluindo normalmente argv[0], que corresponde ao nome ou caminho usado para invocar o programa. Permite validar o número de argumentos antes de os utilizar.",
     "source": "05.1 — Introdução à programação em C"
   },
   {
@@ -932,7 +932,7 @@ const QUESTION_BANK = [
       "Ficheiro que agrupa declarações, macros e interfaces reutilizáveis em C."
     ],
     "correct": 1,
-    "explanation": "«argv»: Vetor de strings com os argumentos da linha de comandos. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "argv é um vetor de ponteiros para strings recebidas na linha de comandos. Por exemplo, ao executar ./leitor 2, argv[1] contém \"2\", que deve ser validado antes de converter para inteiro.",
     "source": "05.1 — Introdução à programação em C"
   },
   {
@@ -949,7 +949,7 @@ const QUESTION_BANK = [
       "Inteiro usado por um processo para identificar uma entrada da sua tabela de ficheiros abertos."
     ],
     "correct": 2,
-    "explanation": "«printf()»: Função de saída formatada para a saída padrão. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "printf() formata texto para stdout; isso não garante que os dados sejam logo escritos num ficheiro físico, pois a biblioteca pode usar buffering.",
     "source": "05.1 — Introdução à programação em C"
   },
   {
@@ -966,7 +966,7 @@ const QUESTION_BANK = [
       "Função que apresenta uma mensagem associada ao erro indicado por errno."
     ],
     "correct": 3,
-    "explanation": "«perror()»: Função que apresenta uma mensagem associada ao erro indicado por errno. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Após uma chamada falhar e definir errno, perror() permite apresentar uma mensagem relacionada com a causa. Convém consultá-lo imediatamente, antes de outras operações alterarem o código de erro.",
     "source": "05.1 — Introdução à programação em C"
   },
   {
@@ -983,7 +983,7 @@ const QUESTION_BANK = [
       "Ficheiro que agrupa declarações, macros e interfaces reutilizáveis em C."
     ],
     "correct": 1,
-    "explanation": "«errno»: Variável ou macro de acesso ao código de erro de operações do sistema. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "errno transporta informação sobre o motivo de uma operação ter falhado, por exemplo EWOULDBLOCK numa tentativa não bloqueante. Não se deve presumir erro apenas por errno ter valor não nulo se a função devolveu sucesso.",
     "source": "05.1 — Introdução à programação em C"
   },
   {
@@ -1000,7 +1000,7 @@ const QUESTION_BANK = [
       "Tipo inteiro com sinal usado frequentemente para valores devolvidos por read e write."
     ],
     "correct": 1,
-    "explanation": "«Compilação com gcc»: Processo de transformar código-fonte C num executável usando o compilador. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "gcc transforma código C e dependências num programa executável. O Makefile pode automatizar várias invocações e reconstruir apenas os alvos necessários.",
     "source": "05.1 — Introdução à programação em C"
   },
   {
@@ -1017,7 +1017,7 @@ const QUESTION_BANK = [
       "Processo de transformar código-fonte C num executável usando o compilador."
     ],
     "correct": 0,
-    "explanation": "«-Wall -Wextra»: Opções do compilador que ativam avisos úteis sobre possíveis problemas no código. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "-Wall e -Wextra ativam grupos de diagnósticos de compilação úteis, como variáveis não utilizadas. Não tornam o programa imune a erros de lógica ou condições de corrida.",
     "source": "05.1 — Introdução à programação em C"
   },
   {
@@ -1034,7 +1034,7 @@ const QUESTION_BANK = [
       "Vetor de strings com os argumentos da linha de comandos."
     ],
     "correct": 1,
-    "explanation": "«return 0 em main»: Indicação convencional de que o programa terminou com sucesso. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "O valor devolvido por main() passa a ser o estado de terminação observado pelo ambiente ou pelo pai. Zero convenciona sucesso; números não nulos podem distinguir falhas.",
     "source": "05.1 — Introdução à programação em C"
   },
   {
@@ -1051,7 +1051,7 @@ const QUESTION_BANK = [
       "Tipo inteiro sem sinal adequado à representação de dimensões de objetos."
     ],
     "correct": 0,
-    "explanation": "«Descritor de ficheiro»: Inteiro usado por um processo para identificar uma entrada da sua tabela de ficheiros abertos. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "open() devolve um descritor inteiro, que depois pode ser passado a read(), write() e close(). Um descritor pode também referir um pipe ou socket, não apenas ficheiros regulares.",
     "source": "05.1 — Introdução à programação em C"
   },
   {
@@ -1068,7 +1068,7 @@ const QUESTION_BANK = [
       "Ficheiro que agrupa declarações, macros e interfaces reutilizáveis em C."
     ],
     "correct": 2,
-    "explanation": "«ssize_t»: Tipo inteiro com sinal usado frequentemente para valores devolvidos por read e write. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "read() devolve um ssize_t, capaz de representar números de bytes lidos ou -1 em erro. Um resultado inferior ao pedido pode ser válido e deve ser tratado.",
     "source": "05.1 — Introdução à programação em C"
   },
   {
@@ -1085,7 +1085,7 @@ const QUESTION_BANK = [
       "Processo de transformar código-fonte C num executável usando o compilador."
     ],
     "correct": 2,
-    "explanation": "«size_t»: Tipo inteiro sem sinal adequado à representação de dimensões de objetos. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "sizeof produz um valor size_t, tipo sem sinal próprio para tamanhos de objetos. Não o confundas com ssize_t, que precisa de representar erros negativos.",
     "source": "05.1 — Introdução à programação em C"
   },
   {
@@ -1102,7 +1102,7 @@ const QUESTION_BANK = [
       "Vetor de strings com os argumentos da linha de comandos."
     ],
     "correct": 1,
-    "explanation": "«Cabeçalho .h»: Ficheiro que agrupa declarações, macros e interfaces reutilizáveis em C. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Um cabeçalho declara interfaces partilhadas entre ficheiros C, como macros, tipos e protótipos. As guardas #ifndef evitam problemas de inclusão repetida.",
     "source": "05.1 — Introdução à programação em C"
   },
   {
@@ -1119,7 +1119,7 @@ const QUESTION_BANK = [
       "Função que espera pela terminação de uma thread juntável."
     ],
     "correct": 0,
-    "explanation": "«Thread»: Fluxo de execução dentro de um processo, com contador de programa e pilha próprios. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Uma thread executa instruções com o seu contador de programa, registos e pilha, mas partilha normalmente o espaço de endereçamento do processo com outras threads. Isso facilita comunicar, mas exige sincronização.",
     "source": "05 — Threads"
   },
   {
@@ -1136,7 +1136,7 @@ const QUESTION_BANK = [
       "Interface POSIX para criar e gerir threads."
     ],
     "correct": 3,
-    "explanation": "«Pthreads»: Interface POSIX para criar e gerir threads. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Pthreads é uma API normalizada para trabalho concorrente em C, incluindo criação, junção e primitivas de sincronização. Não se confunde com criar processos através de fork().",
     "source": "05 — Threads"
   },
   {
@@ -1153,7 +1153,7 @@ const QUESTION_BANK = [
       "Thread conhecida e escalonada diretamente pelo núcleo."
     ],
     "correct": 0,
-    "explanation": "«pthread_create()»: Função que inicia a execução de uma nova thread. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "pthread_create() inicia uma nova thread que executa uma função fornecida pelo programador. O chamador pode continuar em paralelo, por isso resultados partilhados devem ser coordenados.",
     "source": "05 — Threads"
   },
   {
@@ -1170,7 +1170,7 @@ const QUESTION_BANK = [
       "Função que espera pela terminação de uma thread juntável."
     ],
     "correct": 3,
-    "explanation": "«pthread_join()»: Função que espera pela terminação de uma thread juntável. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "pthread_join() espera pela conclusão de uma thread joinable, permitindo ao chamador recolher o resultado e garantir que já terminou. Não é equivalente a esperar por um processo filho com waitpid().",
     "source": "05 — Threads"
   },
   {
@@ -1187,7 +1187,7 @@ const QUESTION_BANK = [
       "Execução simultânea de instruções em núcleos ou processadores distintos."
     ],
     "correct": 0,
-    "explanation": "«pthread_exit()»: Função que termina a thread que a invoca. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "pthread_exit() termina apenas a thread que a invoca. Outras threads do mesmo processo podem continuar; em contraste, terminar o processo encerra todas as suas threads.",
     "source": "05 — Threads"
   },
   {
@@ -1204,7 +1204,7 @@ const QUESTION_BANK = [
       "Área de memória própria de cada thread usada nas chamadas e variáveis automáticas."
     ],
     "correct": 1,
-    "explanation": "«Memória partilhada entre threads»: Característica pela qual threads de um processo usam o mesmo espaço de endereços. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Threads do mesmo processo conseguem consultar e alterar variáveis globais comuns. Precisamente por isso, acessos simultâneos incompatíveis podem criar data races.",
     "source": "05 — Threads"
   },
   {
@@ -1221,7 +1221,7 @@ const QUESTION_BANK = [
       "Função que termina a thread que a invoca."
     ],
     "correct": 1,
-    "explanation": "«Pilha por thread»: Área de memória própria de cada thread usada nas chamadas e variáveis automáticas. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Cada thread precisa de uma pilha para chamadas de funções, parâmetros e variáveis automáticas. A memória global é partilhada, mas a pilha e os registos de execução são normalmente próprios.",
     "source": "05 — Threads"
   },
   {
@@ -1238,7 +1238,7 @@ const QUESTION_BANK = [
       "Thread conhecida e escalonada diretamente pelo núcleo."
     ],
     "correct": 3,
-    "explanation": "«Kernel thread»: Thread conhecida e escalonada diretamente pelo núcleo. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Uma thread gerida pelo kernel pode ser escalonada diretamente e executar num núcleo disponível. O custo de gestão difere do de threads inteiramente geridas numa biblioteca em espaço de utilizador.",
     "source": "05 — Threads"
   },
   {
@@ -1255,7 +1255,7 @@ const QUESTION_BANK = [
       "Thread gerida em espaço de utilizador, sem necessariamente ter escalonamento individual pelo núcleo."
     ],
     "correct": 3,
-    "explanation": "«User thread»: Thread gerida em espaço de utilizador, sem necessariamente ter escalonamento individual pelo núcleo. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Na gestão em espaço de utilizador, uma biblioteca pode escalonar threads sem o núcleo conhecer individualmente todas elas. Dependendo do modelo, uma chamada bloqueante pode parar o conjunto de threads associado.",
     "source": "05 — Threads"
   },
   {
@@ -1272,7 +1272,7 @@ const QUESTION_BANK = [
       "Função que inicia a execução de uma nova thread."
     ],
     "correct": 2,
-    "explanation": "«Paralelismo real»: Execução simultânea de instruções em núcleos ou processadores distintos. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Dois núcleos podem executar instruções de threads distintas efetivamente ao mesmo tempo. Num núcleo único existe apenas alternância temporal, ainda que as tarefas pareçam simultâneas.",
     "source": "05 — Threads"
   },
   {
@@ -1289,7 +1289,7 @@ const QUESTION_BANK = [
       "Execução simultânea de instruções em núcleos ou processadores distintos."
     ],
     "correct": 1,
-    "explanation": "«Condição de corrida entre threads»: Erro dependente da ordem de acessos concorrentes a dados comuns. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Se duas threads executarem contador++ sem proteção, podem ler o mesmo valor e escrever resultados que perdem incrementos. Locks ou operações atómicas evitam essa condição de corrida.",
     "source": "05 — Threads"
   },
   {
@@ -1306,7 +1306,7 @@ const QUESTION_BANK = [
       "Thread gerida em espaço de utilizador, sem necessariamente ter escalonamento individual pelo núcleo."
     ],
     "correct": 0,
-    "explanation": "«Thread detached»: Thread cujos recursos são recuperados automaticamente após terminar, sem join. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Uma thread detached liberta automaticamente os recursos de junção quando termina, pelo que não se faz pthread_join() nela. É importante planear como serão comunicados resultados ou erros.",
     "source": "05 — Threads"
   },
   {
@@ -1323,7 +1323,7 @@ const QUESTION_BANK = [
       "Função que termina a thread que a invoca."
     ],
     "correct": 1,
-    "explanation": "«Contexto de thread»: Estado privado que inclui registos, contador de programa e pilha. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "O contexto de uma thread inclui registos, contador de programa e pilha; é esse estado que permite suspender uma thread e depois retomar a instrução correta.",
     "source": "05 — Threads"
   },
   {
@@ -1340,7 +1340,7 @@ const QUESTION_BANK = [
       "Mecanismos que permitem aos processos trocar dados e coordenar ações."
     ],
     "correct": 3,
-    "explanation": "«IPC»: Mecanismos que permitem aos processos trocar dados e coordenar ações. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "IPC inclui pipes, filas de mensagens e memória partilhada, permitindo processos distintos trocar dados. A comunicação não elimina automaticamente a necessidade de coordenação.",
     "source": "06 — Concorrência"
   },
   {
@@ -1357,7 +1357,7 @@ const QUESTION_BANK = [
       "Espera por uma condição através de verificações repetidas que consomem CPU."
     ],
     "correct": 0,
-    "explanation": "«Memória partilhada»: Região acessível por mais de um processo para comunicação de dados. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Uma região de memória partilhada evita copiar tudo através de mensagens, mas os processos podem escrever ao mesmo tempo. Semáforos e mutexes podem ser necessários para preservar a consistência.",
     "source": "06 — Concorrência"
   },
   {
@@ -1374,7 +1374,7 @@ const QUESTION_BANK = [
       "Propriedade de que uma decisão de entrada numa região crítica livre não é adiada indefinidamente."
     ],
     "correct": 0,
-    "explanation": "«Troca de mensagens»: Modelo de comunicação em que os participantes enviam e recebem mensagens. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Na troca de mensagens, o produtor envia informação e o destinatário recebe-a através de um canal ou fila. Os participantes não têm de manipular diretamente as mesmas variáveis.",
     "source": "06 — Concorrência"
   },
   {
@@ -1391,7 +1391,7 @@ const QUESTION_BANK = [
       "Região acessível por mais de um processo para comunicação de dados."
     ],
     "correct": 2,
-    "explanation": "«Race condition»: Situação em que o resultado depende da ordem imprevisível de operações concorrentes. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "O valor final de uma variável partilhada pode depender da interleaving de leituras e escritas. Por exemplo, dois incrementos sem proteção podem produzir apenas um aumento.",
     "source": "06 — Concorrência"
   },
   {
@@ -1408,7 +1408,7 @@ const QUESTION_BANK = [
       "Situação em que o resultado depende da ordem imprevisível de operações concorrentes."
     ],
     "correct": 0,
-    "explanation": "«Secção crítica»: Trecho de código que manipula recursos partilhados e requer coordenação. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Uma secção crítica é a parte do programa que acede a estado partilhado cuja alteração simultânea seria perigosa. A sua delimitação correta é tão importante como o mecanismo de lock.",
     "source": "06 — Concorrência"
   },
   {
@@ -1425,7 +1425,7 @@ const QUESTION_BANK = [
       "Mecanismos que permitem aos processos trocar dados e coordenar ações."
     ],
     "correct": 1,
-    "explanation": "«Exclusão mútua»: Propriedade que impede entradas simultâneas incompatíveis numa secção crítica. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Exclusão mútua impede que duas tarefas executem ao mesmo tempo operações incompatíveis sobre o recurso protegido. Não implica que todos os recursos do sistema sejam exclusivos.",
     "source": "06 — Concorrência"
   },
   {
@@ -1442,7 +1442,7 @@ const QUESTION_BANK = [
       "Espera indefinida de uma tarefa porque outras continuam a ser favorecidas."
     ],
     "correct": 0,
-    "explanation": "«Busy waiting»: Espera por uma condição através de verificações repetidas que consomem CPU. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Busy waiting verifica repetidamente uma condição e consome ciclos do CPU. Uma espera bloqueante permite ao escalonador executar outras tarefas enquanto não há progresso possível.",
     "source": "06 — Concorrência"
   },
   {
@@ -1459,7 +1459,7 @@ const QUESTION_BANK = [
       "Propriedade de que uma decisão de entrada numa região crítica livre não é adiada indefinidamente."
     ],
     "correct": 1,
-    "explanation": "«Starvation»: Espera indefinida de uma tarefa porque outras continuam a ser favorecidas. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Starvation ocorre quando uma tarefa continua sem recursos enquanto outras avançam. Não é necessariamente deadlock, porque as restantes tarefas podem continuar a executar.",
     "source": "06 — Concorrência"
   },
   {
@@ -1476,7 +1476,7 @@ const QUESTION_BANK = [
       "Bloqueio permanente de tarefas que aguardam condições ou recursos uns dos outros."
     ],
     "correct": 3,
-    "explanation": "«Deadlock»: Bloqueio permanente de tarefas que aguardam condições ou recursos uns dos outros. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Deadlock resulta de dependências que impedem o progresso dos participantes, como dois processos que seguram recursos e esperam pelo recurso um do outro. Ordenar as aquisições ajuda a evitar ciclos.",
     "source": "06 — Concorrência"
   },
   {
@@ -1493,7 +1493,7 @@ const QUESTION_BANK = [
       "Espera indefinida de uma tarefa porque outras continuam a ser favorecidas."
     ],
     "correct": 0,
-    "explanation": "«Progresso»: Propriedade de que uma decisão de entrada numa região crítica livre não é adiada indefinidamente. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Se a secção crítica está livre e há tarefas interessadas, o mecanismo de entrada deve permitir uma decisão sem adiamento indefinido. Esta propriedade é independente da exclusão mútua.",
     "source": "06 — Concorrência"
   },
   {
@@ -1510,7 +1510,7 @@ const QUESTION_BANK = [
       "Propriedade de existir um limite para as ultrapassagens antes de uma tarefa entrar na região crítica."
     ],
     "correct": 3,
-    "explanation": "«Espera limitada»: Propriedade de existir um limite para as ultrapassagens antes de uma tarefa entrar na região crítica. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Espera limitada significa que, depois do pedido de entrada, existe um limite para o número de vezes que outras tarefas o ultrapassam. Evita fome em soluções de exclusão mútua.",
     "source": "06 — Concorrência"
   },
   {
@@ -1527,7 +1527,7 @@ const QUESTION_BANK = [
       "Bloqueio permanente de tarefas que aguardam condições ou recursos uns dos outros."
     ],
     "correct": 2,
-    "explanation": "«Atomicidade»: Propriedade de uma operação ser observada como indivisível perante concorrência. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Uma operação atómica comporta-se como uma unidade indivisível perante concorrência. Um incremento escrito numa linha C não é automaticamente atómico.",
     "source": "06 — Concorrência"
   },
   {
@@ -1544,7 +1544,7 @@ const QUESTION_BANK = [
       "Instrução atómica que pode ser usada na implementação de exclusão mútua."
     ],
     "correct": 3,
-    "explanation": "«Operação test-and-set»: Instrução atómica que pode ser usada na implementação de exclusão mútua. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Test-and-set combina leitura e alteração numa única operação atómica e pode construir spinlocks. Usá-lo incorretamente pode provocar espera ativa excessiva ou starvation.",
     "source": "06 — Concorrência"
   },
   {
@@ -1561,7 +1561,7 @@ const QUESTION_BANK = [
       "Objeto de sincronização com contador e operações atómicas de espera e sinalização."
     ],
     "correct": 3,
-    "explanation": "«Semáforo»: Objeto de sincronização com contador e operações atómicas de espera e sinalização. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Um semáforo mantém um contador de disponibilidade e operações de espera/sinalização. Serve tanto para limitar recursos como para impor ordem entre tarefas; não é simplesmente um mutex.",
     "source": "07 — Sincronização"
   },
   {
@@ -1578,7 +1578,7 @@ const QUESTION_BANK = [
       "Semáforo que permite representar várias unidades disponíveis de um recurso."
     ],
     "correct": 2,
-    "explanation": "«sem_wait()»: Operação que decrementa o semáforo quando possível ou bloqueia à espera de disponibilidade. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "sem_wait() consome uma unidade quando disponível; quando o valor não permite avançar, a thread pode bloquear. Numa sequência de sincronização, a ordem de aquisição evita corridas.",
     "source": "07 — Sincronização"
   },
   {
@@ -1595,7 +1595,7 @@ const QUESTION_BANK = [
       "Problema de coordenação entre leituras simultâneas e modificações exclusivas."
     ],
     "correct": 1,
-    "explanation": "«sem_post()»: Operação que incrementa ou assinala o semáforo, podendo desbloquear uma tarefa. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "sem_post() sinaliza disponibilidade e pode desbloquear uma thread que aguarda. Usar posts a mais altera o contador e pode violar o protocolo concebido.",
     "source": "07 — Sincronização"
   },
   {
@@ -1612,7 +1612,7 @@ const QUESTION_BANK = [
       "Configuração útil para sinalização quando uma tarefa deve esperar por um evento futuro."
     ],
     "correct": 0,
-    "explanation": "«Semáforo binário»: Semáforo cujo estado útil se limita habitualmente a zero ou um. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Um semáforo binário representa tipicamente disponibilidade 0 ou 1. É útil em sinalização e exclusão, mas a semântica de propriedade pode diferir de um mutex.",
     "source": "07 — Sincronização"
   },
   {
@@ -1629,7 +1629,7 @@ const QUESTION_BANK = [
       "Ponto de sincronização onde todas as tarefas do grupo devem chegar antes de avançarem."
     ],
     "correct": 1,
-    "explanation": "«Semáforo contador»: Semáforo que permite representar várias unidades disponíveis de um recurso. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Um semáforo contador pode começar, por exemplo, em três para limitar a três as tarefas que entram numa zona. Cada wait consome uma vaga e cada post devolve-a.",
     "source": "07 — Sincronização"
   },
   {
@@ -1646,7 +1646,7 @@ const QUESTION_BANK = [
       "Operação que decrementa o semáforo quando possível ou bloqueia à espera de disponibilidade."
     ],
     "correct": 1,
-    "explanation": "«Mutex»: Mecanismo de exclusão mútua para proteger uma região crítica. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Um mutex protege a secção crítica impondo acesso exclusivo. O programa deve adquiri-lo antes de alterar dados partilhados e libertá-lo ao sair, inclusive em caminhos de erro.",
     "source": "07 — Sincronização"
   },
   {
@@ -1663,7 +1663,7 @@ const QUESTION_BANK = [
       "Mecanismo de exclusão mútua para proteger uma região crítica."
     ],
     "correct": 2,
-    "explanation": "«Rendezvous»: Padrão em que duas tarefas se sincronizam antes de prosseguirem além de certos pontos. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Um rendezvous usa sinais cruzados para duas tarefas chegarem a pontos de sincronização antes de prosseguirem. É diferente de proteger apenas um contador partilhado.",
     "source": "07 — Sincronização"
   },
   {
@@ -1680,7 +1680,7 @@ const QUESTION_BANK = [
       "Ponto de sincronização onde todas as tarefas do grupo devem chegar antes de avançarem."
     ],
     "correct": 3,
-    "explanation": "«Barreira»: Ponto de sincronização onde todas as tarefas do grupo devem chegar antes de avançarem. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Numa barreira, cada thread aguarda até que todas as threads do grupo cheguem ao mesmo ponto. É útil quando uma fase de cálculo só pode iniciar depois de todas terminarem a fase anterior.",
     "source": "07 — Sincronização"
   },
   {
@@ -1697,7 +1697,7 @@ const QUESTION_BANK = [
       "Problema de sincronização entre quem acrescenta dados a um buffer e quem os retira."
     ],
     "correct": 3,
-    "explanation": "«Produtor-consumidor»: Problema de sincronização entre quem acrescenta dados a um buffer e quem os retira. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "No produtor-consumidor, os produtores não devem exceder a capacidade do buffer e os consumidores não podem retirar itens inexistentes. Podem ser usados contadores de vagas livres e itens disponíveis.",
     "source": "07 — Sincronização"
   },
   {
@@ -1714,7 +1714,7 @@ const QUESTION_BANK = [
       "Problema de sincronização entre quem acrescenta dados a um buffer e quem os retira."
     ],
     "correct": 2,
-    "explanation": "«Leitores-escritores»: Problema de coordenação entre leituras simultâneas e modificações exclusivas. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Leitores simultâneos podem usar o mesmo recurso quando não há escrita, enquanto escritores necessitam de acesso exclusivo. Uma política correta deve considerar também starvation.",
     "source": "07 — Sincronização"
   },
   {
@@ -1731,7 +1731,7 @@ const QUESTION_BANK = [
       "Padrão em que duas tarefas se sincronizam antes de prosseguirem além de certos pontos."
     ],
     "correct": 0,
-    "explanation": "«Inversão de prioridades»: Situação em que uma tarefa prioritária espera por recurso detido por outra menos prioritária. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Uma tarefa prioritária pode ficar bloqueada num mutex detido por uma tarefa menos prioritária, eventualmente atrasada por tarefas intermédias. Herança de prioridade é uma solução comum.",
     "source": "07 — Sincronização"
   },
   {
@@ -1748,7 +1748,7 @@ const QUESTION_BANK = [
       "Operação que incrementa ou assinala o semáforo, podendo desbloquear uma tarefa."
     ],
     "correct": 0,
-    "explanation": "«Espera circular»: Condição de deadlock em que tarefas formam um ciclo de dependências por recursos. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Na espera circular, A aguarda um recurso de B, B outro de C e assim sucessivamente até fechar um ciclo. Quebrar a ordem circular de pedidos ajuda a prevenir deadlock.",
     "source": "07 — Sincronização"
   },
   {
@@ -1765,7 +1765,7 @@ const QUESTION_BANK = [
       "Condição de deadlock em que tarefas formam um ciclo de dependências por recursos."
     ],
     "correct": 1,
-    "explanation": "«Inicialização de semáforo a zero»: Configuração útil para sinalização quando uma tarefa deve esperar por um evento futuro. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Inicializar o semáforo em zero força quem faz wait a aguardar até outra tarefa fazer post. É útil para garantir que uma etapa começa apenas após a conclusão de outra.",
     "source": "07 — Sincronização"
   },
   {

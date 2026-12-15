@@ -5048,7 +5048,7 @@ const QUESTION_BANK = [
     "priority": true,
     "question": "Distingue modo utilizador de modo núcleo e explica a vantagem desta separação.",
     "solution": "No modo utilizador, aplicações executam com privilégios limitados; no modo núcleo, o SO pode realizar instruções privilegiadas. A separação protege o hardware e os recursos contra acessos indevidos.",
-    "rubric": "Identificar os dois modos e justificar a proteção.",
+    "rubric": "0%: não distingue os modos; 50%: identifica corretamente os privilégios de ambos; 100%: explica também a proteção de hardware e recursos.",
     "source": "01 — Introdução aos Sistemas Operativos"
   },
   {
@@ -5059,7 +5059,7 @@ const QUESTION_BANK = [
     "priority": true,
     "question": "Explica por que motivo as chamadas ao sistema são necessárias mesmo quando existe uma biblioteca de funções.",
     "solution": "As aplicações não podem executar diretamente operações privilegiadas. Uma biblioteca pode expor uma API, mas o pedido ao núcleo é feito através de uma chamada ao sistema, sob controlo de permissões e argumentos.",
-    "rubric": "Distinguir API de system call e referir proteção.",
+    "rubric": "0%: confunde biblioteca e kernel; 50%: refere que a biblioteca fornece uma API; 100%: explica a transição controlada para uma operação privilegiada.",
     "source": "01 — Introdução aos Sistemas Operativos"
   },
   {
@@ -5070,7 +5070,7 @@ const QUESTION_BANK = [
     "priority": true,
     "question": "Explica a diferença entre multiprogramação e time sharing.",
     "solution": "A multiprogramação mantém vários programas disponíveis para ocupar o CPU quando um fica bloqueado. O time sharing reparte o tempo do CPU por tarefas, promovendo interatividade e resposta rápida.",
-    "rubric": "Definir ambos e explicitar a finalidade.",
+    "rubric": "0%: confunde os objetivos; 50%: distingue gestão do CPU em bloqueios e partilha temporal; 100%: relaciona a partilha de quantum com interatividade.",
     "source": "01 — Introdução aos Sistemas Operativos"
   },
   {
@@ -5081,7 +5081,7 @@ const QUESTION_BANK = [
     "priority": true,
     "question": "Compara polling e interrupções na comunicação com um periférico.",
     "solution": "No polling o CPU consulta repetidamente o estado do dispositivo; com interrupções o controlador avisa quando ocorre um evento. Polling pode ser eficiente para esperas muito curtas; interrupções evitam consultas contínuas.",
-    "rubric": "Definições, diferença e pelo menos uma vantagem/limitação.",
+    "rubric": "0%: não distingue os mecanismos; 50%: define polling e interrupções; 100%: compara custos de CPU e dá uma consequência prática.",
     "source": "02 — Sistema Computacional"
   },
   {
@@ -5092,7 +5092,7 @@ const QUESTION_BANK = [
     "priority": true,
     "question": "Explica como o DMA reduz o trabalho do CPU numa transferência de E/S.",
     "solution": "O CPU prepara a operação, indicando origem, destino e dimensão, e o controlador DMA transfere os dados entre dispositivo e memória. O CPU não precisa copiar cada byte, sendo informado da conclusão.",
-    "rubric": "Descrever preparação, transferência e conclusão.",
+    "rubric": "0%: não explica DMA; 50%: indica que o controlador transfere dados sem cópia byte a byte; 100%: descreve configuração, transferência e notificação.",
     "source": "02 — Sistema Computacional"
   },
   {
@@ -5103,7 +5103,7 @@ const QUESTION_BANK = [
     "priority": true,
     "question": "Distingue localidade temporal de localidade espacial e relaciona-as com a cache.",
     "solution": "Localidade temporal: dados usados recentemente tendem a voltar a ser usados. Localidade espacial: endereços próximos tendem a ser acedidos. A cache explora ambas para reduzir acessos à RAM.",
-    "rubric": "Definir ambas e explicar a cache.",
+    "rubric": "0%: não define localidades; 50%: distingue temporal de espacial; 100%: inclui um exemplo de cada e explica o papel dos blocos de cache.",
     "source": "02 — Sistema Computacional"
   },
   {
@@ -5114,7 +5114,7 @@ const QUESTION_BANK = [
     "priority": true,
     "question": "Compara uma arquitetura monolítica com um microkernel.",
     "solution": "Núcleo monolítico: muitos serviços executam no espaço privilegiado. Microkernel: mantém mecanismos essenciais no núcleo e desloca mais serviços para processos externos. Há diferenças de isolamento, desempenho e complexidade de comunicação.",
-    "rubric": "Identificar localização dos serviços e uma consequência.",
+    "rubric": "0%: confunde arquiteturas; 50%: identifica onde correm os serviços; 100%: compara isolamento, comunicação e uma consequência de desempenho.",
     "source": "03 — Organização dos SO"
   },
   {
@@ -5125,7 +5125,7 @@ const QUESTION_BANK = [
     "priority": true,
     "question": "Distingue hard real-time e soft real-time e dá um exemplo de impacto de falha de prazo.",
     "solution": "Em hard real-time, falhar um prazo constitui falha do sistema; em soft real-time, atrasos ocasionais degradam o serviço mas podem ser tolerados. Ex.: controlo industrial versus multimédia.",
-    "rubric": "Definição e consequência do prazo.",
+    "rubric": "0%: confunde prazos; 50%: distingue rigidez dos prazos; 100%: fornece exemplo apropriado de falha num sistema de cada tipo.",
     "source": "03 — Organização dos SO"
   },
   {
@@ -5136,7 +5136,7 @@ const QUESTION_BANK = [
     "priority": true,
     "question": "Explica a função de um hipervisor e distingue anfitrião e convidado.",
     "solution": "O hipervisor virtualiza recursos para executar máquinas virtuais. O sistema anfitrião fornece a infraestrutura e o convidado é o sistema operativo que corre no ambiente virtualizado.",
-    "rubric": "Explicar virtualização e papéis.",
+    "rubric": "0%: não caracteriza virtualização; 50%: identifica hipervisor e convidado; 100%: explica também os recursos virtuais e o papel do anfitrião.",
     "source": "03 — Organização dos SO"
   },
   {
@@ -5147,7 +5147,7 @@ const QUESTION_BANK = [
     "priority": false,
     "question": "Explica os estados ready, running e blocked de um processo e exemplifica transições.",
     "solution": "Ready: pronto para receber CPU; running: a executar; blocked: à espera de evento. O escalonador passa de ready para running; uma E/S pode levar de running para blocked; concluída a E/S, regressa a ready.",
-    "rubric": "Três estados e duas transições corretas.",
+    "rubric": "0%: não distingue estados; 50%: descreve os três estados; 100%: explica pelo menos duas transições corretas.",
     "source": "04 — Processos"
   },
   {
@@ -5158,7 +5158,7 @@ const QUESTION_BANK = [
     "priority": false,
     "question": "Explica o que guarda um PCB e porque é necessário durante uma mudança de contexto.",
     "solution": "O PCB guarda identificador, estado, registos e contexto do processo. O SO salva o estado da tarefa que sai do CPU e recupera o de outra, permitindo retomar a execução corretamente.",
-    "rubric": "PCB, guardar e restaurar.",
+    "rubric": "0%: não define PCB; 50%: enumera elementos de estado/registos; 100%: liga guardar/restaurar à mudança de contexto.",
     "source": "04 — Processos"
   },
   {
@@ -5169,7 +5169,7 @@ const QUESTION_BANK = [
     "priority": false,
     "question": "Distingue processo e programa e explica a razão de poder haver vários processos do mesmo programa.",
     "solution": "Programa é ficheiro/instruções passivas; processo é instância em execução com estado e recursos. Várias instâncias podem correr o mesmo código, tendo PIDs e estados próprios.",
-    "rubric": "Definições e instâncias.",
+    "rubric": "0%: equipara processo ao ficheiro; 50%: distingue programa e instância ativa; 100%: explica PIDs, memória e várias instâncias.",
     "source": "04 — Processos"
   },
   {
@@ -5180,7 +5180,7 @@ const QUESTION_BANK = [
     "priority": false,
     "question": "Compara processos e threads quanto à memória, robustez e custo de criação.",
     "solution": "Processos têm espaços de endereçamento isolados; threads do mesmo processo partilham memória e recursos, mas têm pilhas e registos próprios. Threads tendem a ser mais leves; uma falha fatal numa thread pode terminar o processo.",
-    "rubric": "Memória, custo e robustez.",
+    "rubric": "0%: confunde threads e processos; 50%: compara partilha de memória; 100%: inclui custo de criação, contexto privado e propagação de falhas.",
     "source": "05 — Threads"
   },
   {
@@ -5191,7 +5191,7 @@ const QUESTION_BANK = [
     "priority": false,
     "question": "Qual é a função de pthread_create e pthread_join numa aplicação com duas threads?",
     "solution": "pthread_create inicia a nova thread com função de entrada e argumento; pthread_join espera pela sua terminação e pode recolher o resultado. O join evita que a thread principal prossiga antes da conclusão exigida.",
-    "rubric": "Indicar criação e sincronização.",
+    "rubric": "0%: troca criação e espera; 50%: identifica as duas chamadas; 100%: explica o sincronismo e quando os resultados ficam disponíveis.",
     "source": "05 — Threads"
   },
   {
@@ -5202,7 +5202,7 @@ const QUESTION_BANK = [
     "priority": false,
     "question": "Explica a diferença entre concorrência e paralelismo, considerando um computador com um e dois núcleos.",
     "solution": "Concorrência permite progresso de várias tarefas por alternância; paralelismo executa tarefas simultaneamente em núcleos diferentes. Um único núcleo pode oferecer concorrência sem paralelismo real.",
-    "rubric": "Definições e exemplo de núcleos.",
+    "rubric": "0%: trata concorrência como simultaneidade obrigatória; 50%: distingue conceitos; 100%: exemplifica 1 núcleo vs vários núcleos.",
     "source": "05 — Threads"
   },
   {
@@ -5213,7 +5213,7 @@ const QUESTION_BANK = [
     "priority": false,
     "question": "Define race condition e apresenta uma situação em que pode ocorrer.",
     "solution": "Uma race condition surge quando o resultado depende da ordem de acessos concorrentes a dados partilhados. Ex.: duas threads incrementam o mesmo contador sem sincronização e perdem atualizações.",
-    "rubric": "Definição e exemplo.",
+    "rubric": "0%: não identifica race condition; 50%: descreve dependência de interleaving; 100%: apresenta contador e perda de atualização.",
     "source": "06 — Concorrência"
   },
   {
@@ -5224,7 +5224,7 @@ const QUESTION_BANK = [
     "priority": false,
     "question": "Indica as três propriedades clássicas de uma solução de secção crítica e explica cada uma.",
     "solution": "Exclusão mútua: só um fluxo incompatível entra; progresso: não se adia indevidamente a decisão de entrada quando está livre; espera limitada: não ocorre ultrapassagem sem limite para quem espera.",
-    "rubric": "Mencionar e explicar as três.",
+    "rubric": "0%: omite propriedades; 50%: define exclusão e progresso; 100%: inclui espera limitada com explicação adequada.",
     "source": "06 — Concorrência"
   },
   {
@@ -5235,7 +5235,7 @@ const QUESTION_BANK = [
     "priority": false,
     "question": "Distingue deadlock de starvation e indica uma medida de mitigação.",
     "solution": "Deadlock: conjunto de tarefas bloqueado por dependências de espera; starvation: uma tarefa permanece indefinidamente preterida. Ordenar a aquisição de recursos reduz deadlocks; aging pode atenuar starvation.",
-    "rubric": "Definições e mitigação adequada.",
+    "rubric": "0%: não distingue os problemas; 50%: identifica deadlock e starvation; 100%: apresenta solução de ordenação/aging apropriada.",
     "source": "06 — Concorrência"
   },
   {
@@ -5246,7 +5246,7 @@ const QUESTION_BANK = [
     "priority": true,
     "question": "Explica as operações sem_wait e sem_post num semáforo inicializado a zero.",
     "solution": "sem_wait aguarda até existir unidade disponível e decrementa atomicamente; sem_post acrescenta disponibilidade e pode desbloquear quem espera. Inicialização a zero permite sinalizar a ocorrência futura de um evento.",
-    "rubric": "Operações e efeito do zero.",
+    "rubric": "0%: inverte operações; 50%: explica wait e post; 100%: relaciona o valor inicial zero com bloqueio até sinalização.",
     "source": "07 — Sincronização"
   },
   {
@@ -5257,7 +5257,7 @@ const QUESTION_BANK = [
     "priority": true,
     "question": "Descreve uma solução com semáforos para evitar que um consumidor retire dados de um buffer vazio.",
     "solution": "Usa semáforo itens iniciado a zero: produtor coloca dados e faz sem_post(itens); consumidor executa sem_wait(itens) antes de retirar. É necessário proteger separadamente o acesso concorrente ao buffer.",
-    "rubric": "Ordem de operações e referência ao mutex.",
+    "rubric": "0%: deixa o consumidor retirar de buffer vazio; 50%: utiliza contador itens com wait/post; 100%: descreve também proteção do acesso ao buffer.",
     "source": "07 — Sincronização"
   },
   {
@@ -5268,7 +5268,7 @@ const QUESTION_BANK = [
     "priority": true,
     "question": "Explica como uma ordem fixa de aquisição de dois mutexes ajuda a prevenir deadlock.",
     "solution": "Se todas as threads pedem os mutexes sempre pela mesma ordem, evita-se uma espera circular em que cada uma detém um mutex e espera pelo outro.",
-    "rubric": "Ordem fixa e ausência de espera circular.",
+    "rubric": "0%: não identifica espera circular; 50%: impõe mesma ordem de aquisição; 100%: justifica por que essa ordem quebra o ciclo.",
     "source": "07 — Sincronização"
   },
   {
@@ -5279,7 +5279,7 @@ const QUESTION_BANK = [
     "priority": true,
     "question": "Distingue semáforo contador, semáforo binário e mutex.",
     "solution": "Semáforo contador gere várias unidades; binário representa disponibilidade 0/1; mutex expressa posse exclusiva com disciplina de bloquear/desbloquear pelo detentor.",
-    "rubric": "Três mecanismos e casos de uso.",
+    "rubric": "0%: confunde os mecanismos; 50%: distingue binário e contador; 100%: explica a propriedade de posse do mutex e dá exemplos.",
     "source": "07 — Sincronização"
   },
   {
@@ -5290,7 +5290,7 @@ const QUESTION_BANK = [
     "priority": true,
     "question": "O que é rendezvous entre duas threads e como se implementa sem criar deadlock?",
     "solution": "Cada thread assinala a sua chegada num semáforo próprio e depois espera no semáforo da outra. Sinalizar antes de esperar evita que ambas bloqueiem sem produzir sinalização.",
-    "rubric": "Coordenação e ordem signal antes de wait.",
+    "rubric": "0%: bloqueia ambas antes de sinalizar; 50%: descreve dois semáforos de chegada; 100%: explica a ordem de sinalização antes da espera.",
     "source": "07 — Sincronização"
   },
   {
@@ -5301,7 +5301,7 @@ const QUESTION_BANK = [
     "priority": false,
     "question": "Define monitor e explica o papel das variáveis de condição.",
     "solution": "Monitor encapsula dados e operações com exclusão mútua. Variáveis de condição permitem suspender uma thread até haver alteração relevante do estado, evitando espera ocupada.",
-    "rubric": "Definição e condição.",
+    "rubric": "0%: não define monitor; 50%: explica exclusão mútua; 100%: descreve espera/sinalização por condição e libertação do monitor.",
     "source": "08 — Monitores"
   },
   {
@@ -5312,7 +5312,7 @@ const QUESTION_BANK = [
     "priority": false,
     "question": "Por que deve uma condition.wait aparecer num ciclo while e não apenas num if?",
     "solution": "Ao acordar, uma thread pode não encontrar a condição verdadeira: outra thread pode ter alterado o estado ou pode ocorrer despertar espúrio. O while volta a verificar a condição antes de prosseguir.",
-    "rubric": "Condição alterada e reverificação.",
+    "rubric": "0%: sugere verificar só uma vez; 50%: explica que estado pode mudar; 100%: menciona competição após wake-up e/ou despertares espúrios.",
     "source": "08 — Monitores"
   },
   {
@@ -5323,7 +5323,7 @@ const QUESTION_BANK = [
     "priority": false,
     "question": "Explica o problema dos leitores-escritores e qual o acesso que pode ocorrer em simultâneo.",
     "solution": "Vários leitores podem ler dados coerentes simultaneamente; um escritor necessita de acesso exclusivo para atualizar os dados. A coordenação impede a leitura de estados parciais.",
-    "rubric": "Leitores simultâneos e escritor exclusivo.",
+    "rubric": "0%: exige exclusividade para todos; 50%: permite vários leitores; 100%: explica escritor exclusivo e prevenção de leituras parciais.",
     "source": "08 — Monitores"
   },
   {
@@ -5334,7 +5334,7 @@ const QUESTION_BANK = [
     "priority": false,
     "question": "Compara FCFS com Round Robin, referindo o quantum.",
     "solution": "FCFS atende por ordem de chegada e pode atrasar tarefas curtas atrás de uma longa. Round Robin dá a cada tarefa uma fatia de tempo e preempta ao esgotar o quantum, melhorando a resposta interativa.",
-    "rubric": "Definições e quantum.",
+    "rubric": "0%: não distingue políticas; 50%: define FCFS e Round Robin; 100%: explica quantum e consequência na resposta.",
     "source": "09 — Escalonamento"
   },
   {
@@ -5345,7 +5345,7 @@ const QUESTION_BANK = [
     "priority": false,
     "question": "Distingue tempo de resposta, turnaround time e tempo de espera.",
     "solution": "Resposta: intervalo até ao primeiro atendimento; turnaround: intervalo desde a chegada até terminar; espera: tempo acumulado na fila de prontos sem CPU.",
-    "rubric": "Definir as três métricas.",
+    "rubric": "0%: confunde métricas; 50%: define duas corretamente; 100%: define resposta, turnaround e espera sem trocas.",
     "source": "09 — Escalonamento"
   },
   {
@@ -5356,7 +5356,7 @@ const QUESTION_BANK = [
     "priority": false,
     "question": "Explica como o escalonamento preemptivo difere do não preemptivo.",
     "solution": "No preemptivo o SO pode retirar o CPU a uma tarefa executável, por exemplo no fim do quantum. No não preemptivo a tarefa só larga o CPU ao terminar ou bloquear voluntariamente.",
-    "rubric": "Distinção e exemplo.",
+    "rubric": "0%: não distingue preempção; 50%: define as duas abordagens; 100%: exemplifica retirada por quantum vs bloqueio voluntário.",
     "source": "09 — Escalonamento"
   },
   {
@@ -5367,7 +5367,7 @@ const QUESTION_BANK = [
     "priority": false,
     "question": "Descreve o que acontece depois de fork e antes de exec num esquema pai-filho.",
     "solution": "fork cria o filho com espaço de endereçamento lógico separado (normalmente por copy-on-write); os dois seguem caminhos distintos segundo o retorno. exec substitui a imagem do processo que a invoca sem criar outro processo.",
-    "rubric": "fork, retorno e exec.",
+    "rubric": "0%: confunde fork com exec; 50%: explica criação e retornos de fork; 100%: acrescenta substituição da imagem por exec sem novo PID.",
     "source": "10 — Gestão de Processos Unix/Linux"
   },
   {
@@ -5378,7 +5378,7 @@ const QUESTION_BANK = [
     "priority": false,
     "question": "Para que serve waitpid e o que acontece se um pai nunca recolher o estado de um filho terminado?",
     "solution": "waitpid permite aguardar e recolher o estado de terminação de um filho. Antes da recolha, um filho terminado pode permanecer como zombie.",
-    "rubric": "Definição e zombie.",
+    "rubric": "0%: atribui função errada a waitpid; 50%: explica recolha do estado do filho; 100%: relaciona falta de recolha com zombie.",
     "source": "10 — Gestão de Processos Unix/Linux"
   },
   {
@@ -5389,7 +5389,7 @@ const QUESTION_BANK = [
     "priority": false,
     "question": "Por que é enganador o nome da chamada kill e que restrições tem um utilizador comum?",
     "solution": "kill envia sinais, não significando necessariamente terminar o processo. Um utilizador comum normalmente só pode enviar sinais a processos para os quais tem permissão, em geral com o mesmo UID.",
-    "rubric": "Sinais e permissões.",
+    "rubric": "0%: afirma que kill mata sempre; 50%: diz que envia sinais; 100%: diferencia tipos de sinais e refere permissões.",
     "source": "10 — Gestão de Processos Unix/Linux"
   },
   {
@@ -5400,7 +5400,7 @@ const QUESTION_BANK = [
     "priority": false,
     "question": "Distingue fragmentação interna e externa com exemplos.",
     "solution": "Interna: espaço desperdiçado dentro de bloco atribuído maior do que o pedido. Externa: blocos livres dispersos que impedem uma alocação contígua apesar de espaço total suficiente.",
-    "rubric": "Definições e exemplos.",
+    "rubric": "0%: confunde fragmentações; 50%: define interna e externa; 100%: apresenta um exemplo correto de cada.",
     "source": "11 — Introdução à Gestão de Memória"
   },
   {
@@ -5409,9 +5409,9 @@ const QUESTION_BANK = [
     "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
     "difficulty": "medio",
     "priority": false,
-    "question": "Compara first fit e best fit para alocar 15 KB numa lista de blocos livres.",
-    "solution": "First fit escolhe o primeiro bloco livre suficientemente grande; best fit escolhe o menor bloco livre que ainda comporte 15 KB. A escolha depende da ordem e dos tamanhos reais dos blocos.",
-    "rubric": "Definir a regra de cada algoritmo.",
+    "question": "Existem blocos livres, nesta ordem: 12 KB, 18 KB, 30 KB e 16 KB. Para um pedido de 15 KB, que bloco escolhem first fit e best fit? Justifica.",
+    "solution": "First fit escolhe o primeiro bloco suficiente, 18 KB, porque 12 KB não chega. Best fit escolhe o menor bloco que acomoda o pedido, 16 KB. A ordem importa para first fit, enquanto best fit compara os tamanhos disponíveis.",
+    "rubric": "0%: escolhe blocos insuficientes; 50%: aplica corretamente um dos algoritmos; 100%: indica a escolha de ambos e justifica pela ordem/tamanho.",
     "source": "11 — Introdução à Gestão de Memória"
   },
   {
@@ -5422,7 +5422,7 @@ const QUESTION_BANK = [
     "priority": false,
     "question": "Por que é necessária proteção de memória num sistema multiprogramado?",
     "solution": "Vários processos coexistem na RAM, mas não devem poder alterar livremente dados uns dos outros. A proteção por espaços de endereços e permissões evita interferências e melhora isolamento.",
-    "rubric": "Coexistência e proteção.",
+    "rubric": "0%: ignora isolamento; 50%: menciona processos a coexistir; 100%: explica proteção de endereços e permissões.",
     "source": "11 — Introdução à Gestão de Memória"
   },
   {
@@ -5433,7 +5433,7 @@ const QUESTION_BANK = [
     "priority": true,
     "question": "Distingue página e frame numa arquitetura com paginação.",
     "solution": "Página é bloco do endereço virtual; frame (moldura) é bloco físico na RAM. A tabela de páginas e a MMU associam páginas a frames.",
-    "rubric": "Definições e tradução.",
+    "rubric": "0%: confunde páginas com frames; 50%: distingue virtual e físico; 100%: relaciona tamanhos, tabela de páginas e tradução.",
     "source": "12 — Memória Virtual"
   },
   {
@@ -5444,7 +5444,7 @@ const QUESTION_BANK = [
     "priority": true,
     "question": "Explica passo a passo como pode ser tratada uma page fault legítima.",
     "solution": "O CPU referencia página ausente, ocorre exceção, o SO valida acesso, obtém frame (eventualmente substitui outra página), carrega a página, atualiza tabela e retoma instrução.",
-    "rubric": "Exceção, carregar e retomar.",
+    "rubric": "0%: não descreve a falta de página; 50%: refere exceção e carregamento; 100%: inclui validação, eventual substituição, atualização e retoma.",
     "source": "12 — Memória Virtual"
   },
   {
@@ -5455,7 +5455,7 @@ const QUESTION_BANK = [
     "priority": true,
     "question": "Explica copy-on-write e as suas vantagens na criação de processos com fork.",
     "solution": "Pai e filho partilham inicialmente páginas de leitura. Só quando um escreve numa página surge uma cópia privada. Poupa memória e evita copiar todas as páginas no momento do fork.",
-    "rubric": "Partilha, cópia após escrita, vantagem.",
+    "rubric": "0%: diz que memória é sempre copiada imediatamente; 50%: explica partilha inicial; 100%: explica cópia na escrita e vantagem.",
     "source": "12 — Memória Virtual"
   },
   {
@@ -5466,7 +5466,7 @@ const QUESTION_BANK = [
     "priority": true,
     "question": "Qual é a função da TLB e o que acontece num TLB miss?",
     "solution": "TLB guarda traduções recentes de páginas virtuais para frames, acelerando referências. Num miss procura-se tradução nas tabelas de páginas; miss na TLB não significa necessariamente page fault.",
-    "rubric": "Função, miss e distinção de page fault.",
+    "rubric": "0%: confunde TLB miss com page fault; 50%: identifica cache de traduções; 100%: explica consulta à tabela e possibilidade de página residente.",
     "source": "12 — Memória Virtual"
   },
   {
@@ -5477,7 +5477,7 @@ const QUESTION_BANK = [
     "priority": true,
     "question": "O que é thrashing e como se relaciona com o working set?",
     "solution": "Thrashing é atividade excessiva de faltas de páginas e transferências que prejudica trabalho útil. Se os frames disponíveis são insuficientes para o working set, as páginas necessárias são expulsas e recarregadas repetidamente.",
-    "rubric": "Conceito, causa e efeito.",
+    "rubric": "0%: não explica thrashing; 50%: descreve faltas excessivas; 100%: liga insuficiência de frames ao working set e ao baixo progresso.",
     "source": "12 — Memória Virtual"
   },
   {
@@ -5488,7 +5488,7 @@ const QUESTION_BANK = [
     "priority": false,
     "question": "Compara FIFO, LRU e algoritmo ótimo para substituição de páginas.",
     "solution": "FIFO retira a página mais antiga; LRU a menos recentemente utilizada; ótimo a cujo próximo uso está mais distante no futuro. O ótimo serve de referência teórica, pois requer conhecer o futuro.",
-    "rubric": "Três escolhas e impossibilidade prática do ótimo.",
+    "rubric": "0%: confunde as três políticas; 50%: distingue FIFO de LRU; 100%: caracteriza algoritmo ótimo e por que não é prático.",
     "source": "13 — Algoritmos de Gestão de Memória"
   },
   {
@@ -5499,7 +5499,7 @@ const QUESTION_BANK = [
     "priority": false,
     "question": "Explica a anomalia de Belady e identifica um algoritmo onde pode ocorrer.",
     "solution": "A anomalia ocorre quando adicionar frames faz aumentar o número de faltas de página para a mesma sequência de referências. Pode ocorrer com FIFO.",
-    "rubric": "Conceito e exemplo FIFO.",
+    "rubric": "0%: interpreta ao contrário; 50%: define aumento inesperado de faltas com mais frames; 100%: identifica FIFO e a mesma sequência de referências.",
     "source": "13 — Algoritmos de Gestão de Memória"
   },
   {
@@ -5510,7 +5510,7 @@ const QUESTION_BANK = [
     "priority": false,
     "question": "Como funciona a divisão e reunião de blocos no buddy system?",
     "solution": "Os pedidos são arredondados a potências de dois; um bloco maior divide-se sucessivamente em dois buddies até caber o pedido; ao libertar, buddies livres podem ser reunidos.",
-    "rubric": "Divisão, arredondamento e merge.",
+    "rubric": "0%: não explica buddy; 50%: refere divisão em potências de dois; 100%: descreve arredondamento e coalescência de buddies livres.",
     "source": "13 — Algoritmos de Gestão de Memória"
   },
   {
@@ -5521,7 +5521,7 @@ const QUESTION_BANK = [
     "priority": true,
     "question": "Distingue E/S programada por polling, E/S por interrupções e DMA.",
     "solution": "Polling faz o CPU consultar o estado; interrupções avisam o CPU do evento; DMA transfere blocos de dados entre periférico e memória sem cópia byte a byte pelo CPU.",
-    "rubric": "Diferenciar os três mecanismos.",
+    "rubric": "0%: não distingue métodos; 50%: distingue polling e interrupções; 100%: acrescenta DMA e custos de CPU.",
     "source": "14 — Entradas/Saídas"
   },
   {
@@ -5532,7 +5532,7 @@ const QUESTION_BANK = [
     "priority": true,
     "question": "Compara dispositivos de bloco com dispositivos de carácter.",
     "solution": "Bloco: acesso por unidades endereçáveis, como disco; carácter: fluxo sequencial de dados, como teclado e impressora, tipicamente sem seek.",
-    "rubric": "Unidade de transferência e exemplos.",
+    "rubric": "0%: troca os tipos; 50%: define ambos; 100%: dá exemplos e refere posicionamento por blocos ou fluxo sequencial.",
     "source": "14 — Entradas/Saídas"
   },
   {
@@ -5543,7 +5543,7 @@ const QUESTION_BANK = [
     "priority": true,
     "question": "Para que servem buffers e spooling na gestão de E/S?",
     "solution": "Buffer absorve diferenças de ritmo e permite sobrepor transferências; spooling mantém trabalhos numa fila para processamento posterior por um dispositivo, como uma impressora.",
-    "rubric": "Explicar ambas as técnicas.",
+    "rubric": "0%: confunde técnicas; 50%: explica buffer ou fila de spooling; 100%: distingue ambos e dá exemplo de impressora.",
     "source": "14 — Entradas/Saídas"
   },
   {
@@ -5554,7 +5554,7 @@ const QUESTION_BANK = [
     "priority": true,
     "question": "Por que motivo o SO usa device drivers em vez de controlar todos os dispositivos diretamente da mesma forma?",
     "solution": "Controladores têm características específicas. Os drivers conhecem esse hardware e oferecem ao sistema uma interface relativamente uniforme para operações de E/S.",
-    "rubric": "Hardware específico e abstração.",
+    "rubric": "0%: confunde controlador com driver; 50%: identifica hardware específico; 100%: explica tradução dos pedidos genéricos pelo driver.",
     "source": "14 — Entradas/Saídas"
   },
   {
@@ -5565,7 +5565,7 @@ const QUESTION_BANK = [
     "priority": true,
     "question": "Distingue nome de ficheiro, inode e conteúdo dos blocos de dados num sistema Unix.",
     "solution": "Uma entrada de diretoria associa nome ao inode; o inode guarda metadados e referências aos blocos; os blocos guardam os bytes do ficheiro.",
-    "rubric": "Os três componentes e ligação.",
+    "rubric": "0%: confunde nome e inode; 50%: associa nome a inode; 100%: identifica metadados e referências aos blocos.",
     "source": "15 — Sistemas de Ficheiros"
   },
   {
@@ -5576,7 +5576,7 @@ const QUESTION_BANK = [
     "priority": true,
     "question": "Compara hard link com symbolic link.",
     "solution": "Hard link é outro nome para o mesmo inode; symbolic link é um objeto separado que guarda caminho. Um symbolic link pode ficar pendente se o destino desaparecer; um hard link mantém referência ao inode.",
-    "rubric": "Distinção estrutural e remoção do destino.",
+    "rubric": "0%: afirma que ambos contêm caminho; 50%: distingue inode de caminho; 100%: explica comportamento após remover destino.",
     "source": "15 — Sistemas de Ficheiros"
   },
   {
@@ -5587,7 +5587,7 @@ const QUESTION_BANK = [
     "priority": true,
     "question": "Descreve o ciclo open, read ou write, lseek e close.",
     "solution": "open devolve descritor; read/write transferem bytes; lseek altera a posição para ficheiros que suportam seek; close liberta a referência aberta. É necessário verificar retornos.",
-    "rubric": "Funções e sequência.",
+    "rubric": "0%: não identifica chamadas; 50%: explica open e read/write; 100%: inclui lseek/close e verificação de erros.",
     "source": "15 — Sistemas de Ficheiros"
   },
   {
@@ -5598,7 +5598,7 @@ const QUESTION_BANK = [
     "priority": true,
     "question": "Explica o objetivo do journaling num sistema de ficheiros.",
     "solution": "O journaling regista operações relevantes antes de as aplicar definitivamente, para facilitar recuperação de consistência após falha. Não substitui backups nem garante impedir perda de todos os dados recentes.",
-    "rubric": "Objetivo e limite.",
+    "rubric": "0%: confunde journaling com backup; 50%: identifica diário de operações; 100%: explica recuperação de consistência e limites.",
     "source": "15 — Sistemas de Ficheiros"
   },
   {
@@ -5609,7 +5609,7 @@ const QUESTION_BANK = [
     "priority": false,
     "question": "Compara LOCK_SH, LOCK_EX e LOCK_UN no flock.",
     "solution": "LOCK_SH concede leitura partilhada; LOCK_EX exige exclusividade; LOCK_UN liberta um trinco. Vários leitores partilhados coexistem, escritor exclusivo não.",
-    "rubric": "Significado de cada operação.",
+    "rubric": "0%: confunde locks; 50%: identifica SH e EX; 100%: explica compatibilidade e libertação UN.",
     "source": "13.1 — File Locks"
   },
   {
@@ -5620,7 +5620,7 @@ const QUESTION_BANK = [
     "priority": false,
     "question": "Por que o escritor não deve usar O_TRUNC antes de obter LOCK_EX?",
     "solution": "O_TRUNC pode apagar o conteúdo assim que open termina, antes de o escritor adquirir exclusividade; um leitor pode observar ficheiro vazio ou parcial. Truncar só após o trinco evita essa janela.",
-    "rubric": "Momento do truncamento e race.",
+    "rubric": "0%: ignora o risco de truncagem; 50%: identifica truncagem antes do lock; 100%: explica leitura de estado vazio/parcial e correção da ordem.",
     "source": "13.1 — File Locks"
   },
   {
@@ -5631,7 +5631,7 @@ const QUESTION_BANK = [
     "priority": false,
     "question": "Explica por que flock em Linux é advisory e indica uma consequência.",
     "solution": "O trinco é cooperativo: só protege leitores e escritores que também pedem o trinco. Um programa que ignore flock pode ler/escrever enquanto outro detém um trinco.",
-    "rubric": "Definição e consequência.",
+    "rubric": "0%: trata advisory como obrigatório universal; 50%: explica cooperação entre programas; 100%: dá exemplo de processo que ignora flock.",
     "source": "13.1 — File Locks"
   },
   {
@@ -5642,7 +5642,7 @@ const QUESTION_BANK = [
     "priority": false,
     "question": "O que faz LOCK_NB e como deve um programa reagir a EWOULDBLOCK?",
     "solution": "LOCK_NB evita ficar bloqueado na obtenção de um trinco. EWOULDBLOCK indica que já existe incompatibilidade; o programa pode tratar a espera, tentar depois ou usar chamada bloqueante.",
-    "rubric": "Tentativa não bloqueante e tratamento.",
+    "rubric": "0%: desconhece opção; 50%: explica tentativa não bloqueante; 100%: interpreta EWOULDBLOCK e sugere reação.",
     "source": "13.1 — File Locks"
   },
   {
@@ -5653,7 +5653,7 @@ const QUESTION_BANK = [
     "priority": true,
     "question": "Um processo tem 4 KiB por página. Qual o número da página e deslocamento do endereço virtual 12345? Justifica.",
     "solution": "12345 = 3 × 4096 + 57. O número da página é 3 (indexação a partir de zero) e o deslocamento é 57 bytes.",
-    "rubric": "Divisão inteira, resto e unidade.",
+    "rubric": "0%: não realiza divisão; 50%: acerta página ou deslocamento; 100%: página 3, deslocamento 57 bytes e conta 12345 = 3×4096+57.",
     "source": "12 — Memória Virtual"
   },
   {
@@ -5664,7 +5664,7 @@ const QUESTION_BANK = [
     "priority": true,
     "question": "Explica porque um TLB miss não obriga a consultar o disco.",
     "solution": "Uma tradução ausente da TLB pode estar disponível na tabela de páginas, com a página presente na RAM. É uma consulta de tradução, não necessariamente um page fault nem uma operação de disco.",
-    "rubric": "Distinguir TLB de presença de página.",
+    "rubric": "0%: afirma que TLB miss implica disco; 50%: identifica tabela de páginas; 100%: explica presença em RAM e diferença entre miss e page fault.",
     "source": "12 — Memória Virtual"
   },
   {
@@ -5675,7 +5675,7 @@ const QUESTION_BANK = [
     "priority": true,
     "question": "Um disco transfere grandes blocos de dados. Justifica por que DMA pode ser vantajoso.",
     "solution": "O DMA evita que o CPU copie individualmente as unidades; o CPU configura a transferência e pode executar outras tarefas enquanto o controlador transfere dados.",
-    "rubric": "Explicar papel do controlador e do CPU.",
+    "rubric": "0%: não explica vantagem; 50%: refere transferência controlada pelo DMA; 100%: identifica menor cópia pelo CPU e melhor aproveitamento do processador.",
     "source": "14 — Entradas/Saídas"
   },
   {
@@ -5686,7 +5686,7 @@ const QUESTION_BANK = [
     "priority": true,
     "question": "Porque é que apagar o nome de um ficheiro não implica necessariamente libertar imediatamente os seus dados?",
     "solution": "Um ficheiro pode ter vários hard links ou estar aberto por processos. Só quando deixam de existir referências relevantes é que o sistema pode libertar o inode e os blocos.",
-    "rubric": "Referências do ficheiro e recuperação dos blocos.",
+    "rubric": "0%: ignora referências; 50%: identifica links ou descritores abertos; 100%: explica quando inode/blocos podem ser libertados.",
     "source": "15 — Sistemas de Ficheiros"
   },
   {
@@ -5697,7 +5697,7 @@ const QUESTION_BANK = [
     "priority": true,
     "question": "Explica a diferença entre proteger uma secção crítica com mutex e ordenar tarefas com semáforo inicializado a zero.",
     "solution": "Mutex assegura exclusão mútua no acesso a dados; semáforo a zero permite que uma tarefa espere por uma sinalização de outra, estabelecendo uma ordem de execução.",
-    "rubric": "Distinguir exclusão de sinalização.",
+    "rubric": "0%: confunde exclusão com ordem; 50%: define mutex e sinalização; 100%: explica que semáforo zero bloqueia até post.",
     "source": "07 — Sincronização"
   },
   {
@@ -5705,7 +5705,7 @@ const QUESTION_BANK = [
     "question": "Completa a condição para que apenas o processo filho execute printf.",
     "code": "pid_t pid = fork();\nif ( /* COMPLETAR */ ) {\n    printf(\"filho\\n\");\n}",
     "solution": "pid == 0",
-    "rubric": "No filho fork() devolve 0; no pai devolve o PID do filho; -1 indica erro.",
+    "rubric": "0%: executa no pai ou erro; 50%: identifica devolução 0 no filho; 100%: usa pid == 0 e explica PID positivo no pai e -1 em erro.",
     "id": "C001",
     "type": "code",
     "difficulty": "facil",
@@ -5727,9 +5727,9 @@ const QUESTION_BANK = [
   {
     "topic": "PROCESSOS UNIX/LINUX",
     "question": "Qual a saída deste programa e porquê? Assume que fork tem sucesso.",
-    "code": "int x = 1;\npid_t p = fork();\nif (p == 0) { ++x; printf(\"%d\", x); _exit(0); }\nwaitpid(p, NULL, 0);\nprintf(\"%d\", x);",
-    "solution": "21. O filho altera a sua cópia para 2; o pai continua com x=1. waitpid fixa a ordem.",
-    "rubric": "1 ponto pela saída, 1 pela independência dos espaços de memória, 1 pela espera.",
+    "code": "int x = 1;\npid_t p = fork();\nif (p == 0) { ++x; printf(\"%d\", x); fflush(stdout); _exit(0); }\nwaitpid(p, NULL, 0);\nprintf(\"%d\", x);",
+    "solution": "Saída: 21 (sem separador). O filho incrementa a sua cópia de x para 2; fflush(stdout) garante que o carácter é enviado antes de _exit(0), que não descarrega buffers stdio; waitpid() faz o pai esperar e só depois imprimir o seu 1.",
+    "rubric": "0%: saída ou raciocínio incorretos; 50%: acerta a saída 21 ou a independência do x; 100%: explica espaços separados, ordem com waitpid e necessidade de fflush antes de _exit.",
     "id": "C003",
     "type": "code",
     "difficulty": "medio",
@@ -5801,7 +5801,7 @@ const QUESTION_BANK = [
     "question": "Completa a operação que faz o consumidor esperar até haver pelo menos um item.",
     "code": "sem_t itens;\nsem_init(&itens, 0, 0);\n/* CONSUMIDOR: COMPLETAR */\nretirar_item();",
     "solution": "sem_wait(&itens);",
-    "rubric": "sem_wait deve aparecer antes da retirada de dados.",
+    "rubric": "0%: retira sem esperar; 50%: usa sem_wait; 100%: espera no semáforo itens antes de retirar e explica inicialização zero.",
     "id": "C009",
     "type": "code",
     "difficulty": "medio",
@@ -5896,8 +5896,8 @@ const QUESTION_BANK = [
     "topic": "SISTEMAS DE FICHEIROS",
     "question": "Completa lseek para posicionar o descritor no byte 16 a partir do início.",
     "code": "off_t pos = lseek(fd, /* offset */, /* whence */);",
-    "solution": "lseek(fd, 16, SEEK_SET);",
-    "rubric": "Offset 16, referência SEEK_SET.",
+    "solution": "16, SEEK_SET. A chamada completa é lseek(fd, 16, SEEK_SET);, posicionando o descritor 16 bytes após o início do ficheiro.",
+    "rubric": "0%: offset ou whence errados; 50%: indica 16 ou SEEK_SET; 100%: coloca 16, SEEK_SET nos dois parâmetros, distinguindo posição absoluta.",
     "id": "C017",
     "type": "code",
     "difficulty": "medio",
@@ -5933,7 +5933,7 @@ const QUESTION_BANK = [
     "question": "Uma página tem 4096 bytes. Calcula o número da página e o deslocamento do endereço virtual 8197.",
     "code": "/* página = endereco / 4096; deslocamento = endereco % 4096 */",
     "solution": "Página 2; deslocamento 5 bytes, porque 8197 = 2 × 4096 + 5.",
-    "rubric": "Divisão inteira por 4096 e resto corretos.",
+    "rubric": "0%: divisão incorreta; 50%: página 2 ou deslocamento 5; 100%: justifica por quociente inteiro e resto de 8197 / 4096.",
     "id": "C020",
     "type": "code",
     "difficulty": "medio",

@@ -1782,7 +1782,7 @@ const QUESTION_BANK = [
       "Abstração que encapsula estado partilhado e procedimentos protegidos por exclusão mútua."
     ],
     "correct": 3,
-    "explanation": "«Monitor»: Abstração que encapsula estado partilhado e procedimentos protegidos por exclusão mútua. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Um monitor reúne dados partilhados e procedimentos que os manipulam sob exclusão mútua. Comparado com semáforos dispersos pelo código, ajuda a tornar explícitas as operações protegidas.",
     "source": "08 — Monitores"
   },
   {
@@ -1799,7 +1799,7 @@ const QUESTION_BANK = [
       "Abstração que encapsula estado partilhado e procedimentos protegidos por exclusão mútua."
     ],
     "correct": 2,
-    "explanation": "«Variável de condição»: Mecanismo para esperar até que um estado relevante possa ser satisfeito. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Uma variável de condição permite suspender uma thread até ser razoável voltar a testar um predicado do estado partilhado. Não é um semáforo com sinais acumulados: um signal sem espera pode perder-se.",
     "source": "08 — Monitores"
   },
   {
@@ -1816,7 +1816,7 @@ const QUESTION_BANK = [
       "Construção associada a synchronized e aos mecanismos wait/notify."
     ],
     "correct": 0,
-    "explanation": "«condition.wait()»: Operação que coloca a tarefa em espera e liberta temporariamente o acesso ao monitor. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "condition.wait() liberta temporariamente o monitor ou mutex enquanto a thread espera, permitindo que outra altere o estado. Depois de acordar, é necessário voltar a adquirir o acesso protegido.",
     "source": "08 — Monitores"
   },
   {
@@ -1833,7 +1833,7 @@ const QUESTION_BANK = [
       "Situação que se evita mantendo o estado da condição explicitamente e verificando-o num ciclo."
     ],
     "correct": 0,
-    "explanation": "«condition.signal()»: Operação que avisa uma tarefa que aguarda numa variável de condição. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "condition.signal() avisa uma thread à espera, mas não garante por si só que o predicado já seja verdadeiro quando ela retomar. Por isso, o teste deve estar num ciclo.",
     "source": "08 — Monitores"
   },
   {
@@ -1850,7 +1850,7 @@ const QUESTION_BANK = [
       "Prática necessária porque a condição pode ter mudado quando a tarefa retoma."
     ],
     "correct": 3,
-    "explanation": "«Reverificar condição após wait»: Prática necessária porque a condição pode ter mudado quando a tarefa retoma. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Enquanto a thread esteve suspensa, outra pode ter consumido o recurso ou alterado o estado. O padrão while (!condicao) wait() evita continuar com uma suposição ultrapassada.",
     "source": "08 — Monitores"
   },
   {
@@ -1867,7 +1867,7 @@ const QUESTION_BANK = [
       "Variante em que a tarefa acordada compete novamente pelo monitor antes de continuar."
     ],
     "correct": 2,
-    "explanation": "«Mesa dos filósofos»: Problema clássico de sincronização que ilustra bloqueios na obtenção de recursos. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Os filósofos podem entrar em espera circular se cada um segurar um garfo e exigir o outro. A resolução exige quebrar a dependência, por exemplo com uma ordem global de aquisição.",
     "source": "08 — Monitores"
   },
   {
@@ -1884,7 +1884,7 @@ const QUESTION_BANK = [
       "Problema clássico de sincronização que ilustra bloqueios na obtenção de recursos."
     ],
     "correct": 2,
-    "explanation": "«Barbeiro adormecido»: Problema clássico que modela um prestador de serviço, clientes e espera limitada. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "No barbeiro adormecido há clientes, lugares de espera limitados e um prestador de serviço que dorme sem trabalho. É necessário sincronizar chegadas, disponibilidade e despertar.",
     "source": "08 — Monitores"
   },
   {
@@ -1901,7 +1901,7 @@ const QUESTION_BANK = [
       "Estrutura com capacidade fixa que exige coordenação entre produção e consumo."
     ],
     "correct": 3,
-    "explanation": "«Buffer limitado»: Estrutura com capacidade fixa que exige coordenação entre produção e consumo. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Um buffer limitado impede que o produtor insira quando está cheio e que o consumidor retire quando está vazio. Um monitor pode encapsular o buffer e esperar por condições apropriadas.",
     "source": "08 — Monitores"
   },
   {
@@ -1918,7 +1918,7 @@ const QUESTION_BANK = [
       "Variante em que a tarefa acordada compete novamente pelo monitor antes de continuar."
     ],
     "correct": 3,
-    "explanation": "«Semântica Mesa»: Variante em que a tarefa acordada compete novamente pelo monitor antes de continuar. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Na semântica Mesa, a thread sinalizada volta à disputa pelo monitor. O estado pode ter mudado entretanto, pelo que deve revalidar a condição antes de continuar.",
     "source": "08 — Monitores"
   },
   {
@@ -1935,7 +1935,7 @@ const QUESTION_BANK = [
       "Variante em que uma sinalização transfere imediatamente o controlo para a tarefa acordada."
     ],
     "correct": 3,
-    "explanation": "«Semântica Hoare»: Variante em que uma sinalização transfere imediatamente o controlo para a tarefa acordada. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Na semântica Hoare, a sinalização transfere imediatamente o controlo para a thread que aguardava, preservando a condição no momento de despertar. Distingue-se da semântica Mesa.",
     "source": "08 — Monitores"
   },
   {
@@ -1952,7 +1952,7 @@ const QUESTION_BANK = [
       "Problema clássico de sincronização que ilustra bloqueios na obtenção de recursos."
     ],
     "correct": 1,
-    "explanation": "«Monitor Java»: Construção associada a synchronized e aos mecanismos wait/notify. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Em Java, synchronized controla a entrada no monitor do objeto, e wait/notify coordenam threads nele. A exclusividade é por objeto; não se trata de um mutex global para todos os objetos.",
     "source": "08 — Monitores"
   },
   {
@@ -1969,7 +1969,7 @@ const QUESTION_BANK = [
       "Situação que se evita mantendo o estado da condição explicitamente e verificando-o num ciclo."
     ],
     "correct": 3,
-    "explanation": "«Sinalização perdida»: Situação que se evita mantendo o estado da condição explicitamente e verificando-o num ciclo. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Um signal não é guardado numa fila de créditos se ninguém estiver à espera. Para não depender de sinais perdidos, o programa mantém o estado em variáveis e testa a condição antes e depois do wait.",
     "source": "08 — Monitores"
   },
   {
@@ -1986,7 +1986,7 @@ const QUESTION_BANK = [
       "Problema clássico de sincronização que ilustra bloqueios na obtenção de recursos."
     ],
     "correct": 1,
-    "explanation": "«Exclusividade no monitor»: Garantia de que somente uma thread executa procedimentos protegidos de cada vez. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Se o monitor protege corretamente os seus procedimentos, duas threads não executam simultaneamente a região crítica do mesmo objeto. A espera em variáveis de condição liberta esse acesso temporariamente.",
     "source": "08 — Monitores"
   },
   {
@@ -2003,7 +2003,7 @@ const QUESTION_BANK = [
       "Algoritmo de escalonamento que serve processos pela ordem de chegada."
     ],
     "correct": 3,
-    "explanation": "«FCFS»: Algoritmo de escalonamento que serve processos pela ordem de chegada. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "FCFS atende por ordem de chegada e é simples, mas uma tarefa longa à frente pode atrasar muitas curtas (efeito convoy). Não é uma política baseada na duração estimada.",
     "source": "09 — Escalonamento"
   },
   {
@@ -2020,7 +2020,7 @@ const QUESTION_BANK = [
       "Técnica que aumenta gradualmente a prioridade de tarefas à espera para reduzir starvation."
     ],
     "correct": 1,
-    "explanation": "«SJF»: Algoritmo que escolhe primeiro o trabalho com menor duração estimada. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "SJF privilegia o trabalho com menor duração esperada e pode reduzir a espera média se as estimativas forem boas. Pode, porém, atrasar indefinidamente tarefas longas.",
     "source": "09 — Escalonamento"
   },
   {
@@ -2037,7 +2037,7 @@ const QUESTION_BANK = [
       "Intervalo entre a chegada de um pedido e o primeiro atendimento da CPU."
     ],
     "correct": 1,
-    "explanation": "«SRTF»: Versão preemptiva de menor trabalho restante. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "SRTF interrompe uma tarefa quando surge outra com tempo restante estimado menor. É a variante preemptiva de shortest job first, não uma fila circular de quantum fixo.",
     "source": "09 — Escalonamento"
   },
   {
@@ -2054,7 +2054,7 @@ const QUESTION_BANK = [
       "Algoritmo de escalonamento que serve processos pela ordem de chegada."
     ],
     "correct": 1,
-    "explanation": "«Round Robin»: Algoritmo que atribui um quantum de CPU e roda pelos processos prontos. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Em Round Robin, cada tarefa recebe no máximo um quantum e regressa à fila se ainda estiver pronta. O quantum influencia tempo de resposta e custo de mudança de contexto.",
     "source": "09 — Escalonamento"
   },
   {
@@ -2071,7 +2071,7 @@ const QUESTION_BANK = [
       "Tempo total em que um processo permanece pronto sem executar."
     ],
     "correct": 2,
-    "explanation": "«Quantum»: Intervalo máximo de execução contínua concedido antes de uma preempção por tempo. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Quantum é a fatia de tempo que determina quando uma tarefa pode ser preemptada por tempo. Valores demasiado pequenos aumentam o overhead de contexto; demasiadamente grandes reduzem a interatividade.",
     "source": "09 — Escalonamento"
   },
   {
@@ -2088,7 +2088,7 @@ const QUESTION_BANK = [
       "Modelo em que o sistema pode retirar o CPU a uma tarefa executável."
     ],
     "correct": 3,
-    "explanation": "«Escalonamento preemptivo»: Modelo em que o sistema pode retirar o CPU a uma tarefa executável. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "A preempção permite ao sistema retirar o CPU mesmo sem o processo bloquear ou terminar, por exemplo após interrupção de temporizador. Isso ajuda a partilhar o processador.",
     "source": "09 — Escalonamento"
   },
   {
@@ -2105,7 +2105,7 @@ const QUESTION_BANK = [
       "Tempo total em que um processo permanece pronto sem executar."
     ],
     "correct": 2,
-    "explanation": "«Escalonamento não preemptivo»: Modelo em que a tarefa mantém o CPU até terminar ou bloquear voluntariamente. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "No escalonamento não preemptivo, a tarefa conserva o CPU até terminar, bloquear ou ceder voluntariamente. Uma tarefa longa pode atrasar a resposta de outras prontas.",
     "source": "09 — Escalonamento"
   },
   {
@@ -2122,7 +2122,7 @@ const QUESTION_BANK = [
       "Modelo em que a tarefa mantém o CPU até terminar ou bloquear voluntariamente."
     ],
     "correct": 1,
-    "explanation": "«Throughput»: Número de trabalhos concluídos por unidade de tempo. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Throughput mede trabalhos concluídos por unidade de tempo. Não equivale ao tempo de resposta individual: uma política pode concluir muitos trabalhos e ainda assim atrasar um utilizador específico.",
     "source": "09 — Escalonamento"
   },
   {
@@ -2139,7 +2139,7 @@ const QUESTION_BANK = [
       "Tempo desde a chegada de um trabalho até à sua conclusão."
     ],
     "correct": 3,
-    "explanation": "«Turnaround time»: Tempo desde a chegada de um trabalho até à sua conclusão. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Turnaround é a duração total entre chegada e conclusão, incluindo execução e esperas. Por exemplo, chegada em t=2 e fim em t=10 correspondem a 8 unidades.",
     "source": "09 — Escalonamento"
   },
   {
@@ -2156,7 +2156,7 @@ const QUESTION_BANK = [
       "Intervalo máximo de execução contínua concedido antes de uma preempção por tempo."
     ],
     "correct": 0,
-    "explanation": "«Tempo de espera»: Tempo total em que um processo permanece pronto sem executar. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Tempo de espera soma os intervalos em que o processo está pronto mas não recebe CPU. Não inclui normalmente tempo efetivo de CPU nem espera bloqueada por E/S.",
     "source": "09 — Escalonamento"
   },
   {
@@ -2173,7 +2173,7 @@ const QUESTION_BANK = [
       "Algoritmo que atribui um quantum de CPU e roda pelos processos prontos."
     ],
     "correct": 1,
-    "explanation": "«Tempo de resposta»: Intervalo entre a chegada de um pedido e o primeiro atendimento da CPU. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Tempo de resposta mede quanto demora entre a chegada e o primeiro atendimento do CPU. Distingue-se do turnaround, que só termina quando o processo acaba.",
     "source": "09 — Escalonamento"
   },
   {
@@ -2190,7 +2190,7 @@ const QUESTION_BANK = [
       "Intervalo entre a chegada de um pedido e o primeiro atendimento da CPU."
     ],
     "correct": 1,
-    "explanation": "«Aging»: Técnica que aumenta gradualmente a prioridade de tarefas à espera para reduzir starvation. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Aging aumenta progressivamente a prioridade de tarefas que aguardam, reduzindo a possibilidade de starvation num escalonador por prioridades.",
     "source": "09 — Escalonamento"
   },
   {
@@ -2207,7 +2207,7 @@ const QUESTION_BANK = [
       "Tempo total em que um processo permanece pronto sem executar."
     ],
     "correct": 1,
-    "explanation": "«Dispatcher»: Mecanismo que efetua a passagem do CPU para a tarefa escolhida pelo escalonador. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Depois de o escalonador escolher a tarefa, o dispatcher executa a transição, incluindo mudança de contexto e transferência do CPU. A escolha de política e a execução da troca são funções diferentes.",
     "source": "09 — Escalonamento"
   },
   {
@@ -2224,7 +2224,7 @@ const QUESTION_BANK = [
       "Função que devolve o identificador do processo pai."
     ],
     "correct": 2,
-    "explanation": "«fork()»: Chamada ao sistema que cria um processo filho. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "fork() cria um processo filho e devolve valores diferentes: zero no filho e o PID do filho no pai, ou -1 em erro. Os dois processos podem executar o mesmo código a partir do retorno.",
     "source": "10 — Gestão de Processos Unix/Linux"
   },
   {
@@ -2241,7 +2241,7 @@ const QUESTION_BANK = [
       "Sinal cuja ação é terminar o processo e que não pode ser intercetado ou ignorado."
     ],
     "correct": 1,
-    "explanation": "«execve()»: Chamada que substitui a imagem do processo atual por um novo programa. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "execve() substitui o programa em execução dentro do processo atual. Se tiver sucesso, o código anterior depois de execve() não continua e o PID não precisa de mudar.",
     "source": "10 — Gestão de Processos Unix/Linux"
   },
   {
@@ -2258,7 +2258,7 @@ const QUESTION_BANK = [
       "Operação do pai que espera por uma alteração do estado de um filho e recolhe a sua terminação."
     ],
     "correct": 3,
-    "explanation": "«wait()»: Operação do pai que espera por uma alteração do estado de um filho e recolhe a sua terminação. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "wait() permite ao pai recolher a terminação de um filho e evitar que permaneça zombie. Esperar não cria o filho; isso é trabalho de fork().",
     "source": "10 — Gestão de Processos Unix/Linux"
   },
   {
@@ -2275,7 +2275,7 @@ const QUESTION_BANK = [
       "Valor que comunica ao processo pai o resultado da terminação de um filho."
     ],
     "correct": 2,
-    "explanation": "«waitpid()»: Operação que permite esperar por um processo filho específico e recolher o estado. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "waitpid() permite selecionar um filho específico ou modificar o comportamento com opções. É útil quando vários filhos executam em paralelo e o pai quer recolher estados.",
     "source": "10 — Gestão de Processos Unix/Linux"
   },
   {
@@ -2292,7 +2292,7 @@ const QUESTION_BANK = [
       "Operação que permite esperar por um processo filho específico e recolher o estado."
     ],
     "correct": 0,
-    "explanation": "«getpid()»: Função que devolve o identificador do processo que a invoca. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "getpid() consulta o PID da própria execução, ao contrário de getppid(), que consulta o PID do pai. Após fork(), pai e filho têm PIDs distintos.",
     "source": "10 — Gestão de Processos Unix/Linux"
   },
   {
@@ -2309,7 +2309,7 @@ const QUESTION_BANK = [
       "Técnica que adia a cópia de páginas partilhadas até uma escrita."
     ],
     "correct": 2,
-    "explanation": "«getppid()»: Função que devolve o identificador do processo pai. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "getppid() fornece o PID do processo pai. Se este terminar, o filho pode ser adotado por outro processo e o identificador do pai mudar.",
     "source": "10 — Gestão de Processos Unix/Linux"
   },
   {
@@ -2326,7 +2326,7 @@ const QUESTION_BANK = [
       "Sinal cuja ação é terminar o processo e que não pode ser intercetado ou ignorado."
     ],
     "correct": 2,
-    "explanation": "«kill()»: Chamada ao sistema que envia um sinal a um processo ou grupo de processos. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "kill() envia um sinal, não implica necessariamente matar o processo. Por exemplo, SIGTERM solicita terminação, mas pode ser tratado; também é possível verificar a existência/permissão com sinal zero.",
     "source": "10 — Gestão de Processos Unix/Linux"
   },
   {
@@ -2343,7 +2343,7 @@ const QUESTION_BANK = [
       "Operação do pai que espera por uma alteração do estado de um filho e recolhe a sua terminação."
     ],
     "correct": 0,
-    "explanation": "«SIGKILL»: Sinal cuja ação é terminar o processo e que não pode ser intercetado ou ignorado. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "SIGKILL não pode ser intercetado nem ignorado por handlers normais, ao contrário de SIGTERM. Mesmo assim, o estado de certas tarefas pode impedir que a terminação seja imediata.",
     "source": "10 — Gestão de Processos Unix/Linux"
   },
   {
@@ -2360,7 +2360,7 @@ const QUESTION_BANK = [
       "Sinal que solicita a terminação e que pode ser tratado pela aplicação."
     ],
     "correct": 3,
-    "explanation": "«SIGTERM»: Sinal que solicita a terminação e que pode ser tratado pela aplicação. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "SIGTERM pede terminação cooperativa e pode desencadear tratamento para libertar recursos. Distingue-se de SIGKILL, que não permite handlers normais.",
     "source": "10 — Gestão de Processos Unix/Linux"
   },
   {
@@ -2377,7 +2377,7 @@ const QUESTION_BANK = [
       "Processo terminado cujo estado de saída ainda não foi recolhido pelo pai."
     ],
     "correct": 3,
-    "explanation": "«Zombie»: Processo terminado cujo estado de saída ainda não foi recolhido pelo pai. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Um zombie já terminou, mas o pai ainda não recolheu o seu estado de saída. Não continua a executar instruções; ocupa uma entrada de estado até ser reaped.",
     "source": "10 — Gestão de Processos Unix/Linux"
   },
   {
@@ -2394,7 +2394,7 @@ const QUESTION_BANK = [
       "Chamada ao sistema que envia um sinal a um processo ou grupo de processos."
     ],
     "correct": 0,
-    "explanation": "«Órfão»: Processo cujo pai terminou antes dele, ficando sujeito a adoção por outro processo. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Um órfão continua vivo depois de o pai terminar e fica sob responsabilidade de outro processo, como init ou um subreaper. Não é necessariamente um zombie.",
     "source": "10 — Gestão de Processos Unix/Linux"
   },
   {
@@ -2411,7 +2411,7 @@ const QUESTION_BANK = [
       "Técnica que adia a cópia de páginas partilhadas até uma escrita."
     ],
     "correct": 3,
-    "explanation": "«Copy-on-write no fork»: Técnica que adia a cópia de páginas partilhadas até uma escrita. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Após fork(), pai e filho podem partilhar fisicamente páginas até uma escrita; então uma cópia privada é criada. Assim evitam-se cópias imediatas desnecessárias.",
     "source": "10 — Gestão de Processos Unix/Linux"
   },
   {
@@ -2428,7 +2428,7 @@ const QUESTION_BANK = [
       "Processo cujo pai terminou antes dele, ficando sujeito a adoção por outro processo."
     ],
     "correct": 2,
-    "explanation": "«Exit status»: Valor que comunica ao processo pai o resultado da terminação de um filho. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "O estado de saída comunica sucesso ou erro ao pai, que o pode consultar após wait/waitpid. Não se confunde com o PID nem com um sinal enviado ao processo.",
     "source": "10 — Gestão de Processos Unix/Linux"
   },
   {
@@ -2445,7 +2445,7 @@ const QUESTION_BANK = [
       "Divisão da memória em regiões adaptadas ao tamanho dos pedidos."
     ],
     "correct": 1,
-    "explanation": "«Memória principal»: RAM na qual residem as instruções e os dados em utilização. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "A RAM é usada para instruções e dados ativos por ser relativamente rápida e diretamente acessível pelo processador. Em geral perde os dados sem energia, ao contrário do armazenamento persistente.",
     "source": "11 — Introdução à Gestão de Memória"
   },
   {
@@ -2462,7 +2462,7 @@ const QUESTION_BANK = [
       "Mecanismo que impede acessos não autorizados a regiões de outros processos."
     ],
     "correct": 2,
-    "explanation": "«Memória secundária»: Armazenamento persistente, como SSD ou disco, normalmente acedido por blocos. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "SSD ou disco conserva dados entre execuções e desligamentos, mas tem tempos de acesso diferentes da RAM. O SO transfere dados conforme a necessidade da aplicação.",
     "source": "11 — Introdução à Gestão de Memória"
   },
   {
@@ -2479,7 +2479,7 @@ const QUESTION_BANK = [
       "Divisão da memória em regiões adaptadas ao tamanho dos pedidos."
     ],
     "correct": 2,
-    "explanation": "«Endereço físico»: Localização efetiva na memória principal. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "O endereço físico identifica onde os bytes se encontram na RAM. Em sistemas com tradução, o endereço que o programa gera pode não coincidir com esse valor.",
     "source": "11 — Introdução à Gestão de Memória"
   },
   {
@@ -2496,7 +2496,7 @@ const QUESTION_BANK = [
       "Endereço gerado pelo processo e sujeito a tradução conforme o esquema de memória."
     ],
     "correct": 3,
-    "explanation": "«Endereço lógico»: Endereço gerado pelo processo e sujeito a tradução conforme o esquema de memória. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Um endereço lógico ou virtual é gerado pelo processo. A MMU pode traduzi-lo para um endereço físico e verificar permissões antes de completar o acesso.",
     "source": "11 — Introdução à Gestão de Memória"
   },
   {
@@ -2513,7 +2513,7 @@ const QUESTION_BANK = [
       "Mecanismo que impede acessos não autorizados a regiões de outros processos."
     ],
     "correct": 3,
-    "explanation": "«Proteção de memória»: Mecanismo que impede acessos não autorizados a regiões de outros processos. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "A proteção de memória impede que uma aplicação escreva diretamente em páginas de outro processo ou do kernel. Isso depende de permissões e mecanismos de tradução.",
     "source": "11 — Introdução à Gestão de Memória"
   },
   {
@@ -2530,7 +2530,7 @@ const QUESTION_BANK = [
       "Capacidade de executar um programa em endereços diferentes dos originalmente previstos."
     ],
     "correct": 3,
-    "explanation": "«Relocação»: Capacidade de executar um programa em endereços diferentes dos originalmente previstos. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Relocação permite executar o programa mesmo quando a região física atribuída muda. A tradução de endereços evita fixar o código a uma única posição da RAM.",
     "source": "11 — Introdução à Gestão de Memória"
   },
   {
@@ -2547,7 +2547,7 @@ const QUESTION_BANK = [
       "Transferência de processos ou regiões entre a memória principal e o armazenamento secundário."
     ],
     "correct": 0,
-    "explanation": "«Partição fixa»: Divisão da memória em regiões de dimensão previamente determinada. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Na partição fixa, um pedido recebe uma região predefinida que pode ser maior do que o necessário. A parte sobrante fica desperdiçada dentro da partição (fragmentação interna).",
     "source": "11 — Introdução à Gestão de Memória"
   },
   {
@@ -2564,7 +2564,7 @@ const QUESTION_BANK = [
       "Transferência de processos ou regiões entre a memória principal e o armazenamento secundário."
     ],
     "correct": 0,
-    "explanation": "«Partição variável»: Divisão da memória em regiões adaptadas ao tamanho dos pedidos. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Partições variáveis adaptam-se ao tamanho pedido, mas libertações e novos pedidos podem deixar buracos dispersos. Isso cria risco de fragmentação externa.",
     "source": "11 — Introdução à Gestão de Memória"
   },
   {
@@ -2581,7 +2581,7 @@ const QUESTION_BANK = [
       "Capacidade de executar um programa em endereços diferentes dos originalmente previstos."
     ],
     "correct": 2,
-    "explanation": "«Fragmentação interna»: Espaço desperdiçado dentro de uma região já alocada. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Se forem reservados 8 KB para um objeto de 6 KB, os 2 KB não usados dentro da reserva são fragmentação interna. Não se trata de memória livre dispersa entre reservas.",
     "source": "11 — Introdução à Gestão de Memória"
   },
   {
@@ -2598,7 +2598,7 @@ const QUESTION_BANK = [
       "Espaço desperdiçado dentro de uma região já alocada."
     ],
     "correct": 2,
-    "explanation": "«Fragmentação externa»: Memória livre dispersa em blocos pequenos, potencialmente insuficientes para um pedido contíguo. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Vários buracos livres separados podem totalizar memória suficiente, mas nenhum bloco contíguo comportar um pedido grande. Essa é a fragmentação externa.",
     "source": "11 — Introdução à Gestão de Memória"
   },
   {
@@ -2615,7 +2615,7 @@ const QUESTION_BANK = [
       "Espaço desperdiçado dentro de uma região já alocada."
     ],
     "correct": 1,
-    "explanation": "«Swapping»: Transferência de processos ou regiões entre a memória principal e o armazenamento secundário. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Swapping move dados ou regiões de processos entre RAM e armazenamento secundário. Pode libertar memória, mas as transferências são relativamente lentas.",
     "source": "11 — Introdução à Gestão de Memória"
   },
   {
@@ -2632,7 +2632,7 @@ const QUESTION_BANK = [
       "Transferência de processos ou regiões entre a memória principal e o armazenamento secundário."
     ],
     "correct": 0,
-    "explanation": "«First fit»: Algoritmo que coloca um pedido no primeiro bloco livre suficientemente grande. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "First fit percorre os blocos livres e utiliza o primeiro que caiba. É rápido em muitos casos, mas a ordem e a fragmentação do espaço influenciam o resultado.",
     "source": "11 — Introdução à Gestão de Memória"
   },
   {
@@ -2649,7 +2649,7 @@ const QUESTION_BANK = [
       "Divisão da memória em regiões de dimensão previamente determinada."
     ],
     "correct": 0,
-    "explanation": "«Best fit»: Algoritmo que procura o menor bloco livre onde o pedido caiba. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Best fit escolhe o menor bloco ainda suficientemente grande. Pode reduzir o desperdício imediato, mas também deixar fragmentos pequenos difíceis de reutilizar.",
     "source": "11 — Introdução à Gestão de Memória"
   },
   {

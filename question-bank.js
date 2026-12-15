@@ -2666,7 +2666,7 @@ const QUESTION_BANK = [
       "Técnica que carrega páginas apenas quando são efetivamente necessárias."
     ],
     "correct": 2,
-    "explanation": "«MMU»: Unidade de hardware que traduz endereços virtuais em endereços físicos. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "A MMU participa na tradução de endereços virtuais para físicos e verifica proteções. Não é uma cache de dados nem um programa que substitui por completo a tabela de páginas.",
     "source": "12 — Memória Virtual"
   },
   {
@@ -2683,7 +2683,7 @@ const QUESTION_BANK = [
       "Abstração que separa os endereços usados pelos processos da organização da RAM física."
     ],
     "correct": 3,
-    "explanation": "«Memória virtual»: Abstração que separa os endereços usados pelos processos da organização da RAM física. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Cada processo pode ver um espaço virtual próprio mesmo que as suas páginas estejam distribuídas por frames físicos. Isso facilita isolamento, relocação e utilização eficiente da RAM.",
     "source": "12 — Memória Virtual"
   },
   {
@@ -2700,7 +2700,7 @@ const QUESTION_BANK = [
       "Exceção desencadeada quando uma referência exige intervenção do sistema de memória."
     ],
     "correct": 0,
-    "explanation": "«Página»: Bloco de dimensão fixa do espaço de endereçamento virtual. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Uma página é a unidade de tamanho fixo do espaço virtual. Pode estar associada a um frame da mesma dimensão na RAM, ou não estar presente e provocar uma falta.",
     "source": "12 — Memória Virtual"
   },
   {
@@ -2717,7 +2717,7 @@ const QUESTION_BANK = [
       "Indicador de que uma página foi alterada e pode precisar de escrita antes da substituição."
     ],
     "correct": 2,
-    "explanation": "«Frame»: Bloco de dimensão fixa da memória física destinado a receber uma página. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Os frames são regiões de dimensão fixa na memória física usadas para alojar páginas virtuais. A tradução permite mapear páginas de um processo para frames não contíguos.",
     "source": "12 — Memória Virtual"
   },
   {
@@ -2734,7 +2734,7 @@ const QUESTION_BANK = [
       "Indicador de que uma página foi alterada e pode precisar de escrita antes da substituição."
     ],
     "correct": 2,
-    "explanation": "«Tabela de páginas»: Estrutura que associa páginas virtuais a frames físicos e guarda metadados. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "As entradas da tabela de páginas associam páginas virtuais a frames e registam atributos como presença ou proteção. Sem uma tradução válida, o acesso pode provocar page fault.",
     "source": "12 — Memória Virtual"
   },
   {
@@ -2751,7 +2751,7 @@ const QUESTION_BANK = [
       "Estrutura que associa páginas virtuais a frames físicos e guarda metadados."
     ],
     "correct": 1,
-    "explanation": "«TLB»: Cache de traduções recentes de endereços virtuais para físicos. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "A TLB guarda traduções recentes para acelerar acessos à memória. Um TLB miss não implica automaticamente acesso ao disco: a tabela de páginas pode conter uma entrada válida residente.",
     "source": "12 — Memória Virtual"
   },
   {
@@ -2768,7 +2768,7 @@ const QUESTION_BANK = [
       "Indicador de que uma página foi alterada e pode precisar de escrita antes da substituição."
     ],
     "correct": 1,
-    "explanation": "«Page fault»: Exceção desencadeada quando uma referência exige intervenção do sistema de memória. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Um page fault é uma exceção que obriga o sistema a tratar uma referência não satisfeita pela tradução atual. Pode exigir carregar a página do disco, mas também resultar de proteção inválida ou de copy-on-write.",
     "source": "12 — Memória Virtual"
   },
   {
@@ -2785,7 +2785,7 @@ const QUESTION_BANK = [
       "Bloco de dimensão fixa do espaço de endereçamento virtual."
     ],
     "correct": 1,
-    "explanation": "«Demand paging»: Técnica que carrega páginas apenas quando são efetivamente necessárias. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Demand paging só carrega páginas quando são necessárias, reduzindo ocupação inicial de RAM. A primeira referência a uma página ausente pode causar atraso devido à falta de página.",
     "source": "12 — Memória Virtual"
   },
   {
@@ -2802,7 +2802,7 @@ const QUESTION_BANK = [
       "Degradação em que o sistema gasta demasiado tempo em faltas e transferências de páginas."
     ],
     "correct": 1,
-    "explanation": "«Page replacement»: Escolha de uma página para expulsar quando é preciso libertar um frame. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Quando não há frame disponível, o SO escolhe uma página vítima segundo uma política de substituição. Se estiver dirty, pode ser necessário escrevê-la antes de reutilizar o frame.",
     "source": "12 — Memória Virtual"
   },
   {
@@ -2819,7 +2819,7 @@ const QUESTION_BANK = [
       "Técnica que carrega páginas apenas quando são efetivamente necessárias."
     ],
     "correct": 0,
-    "explanation": "«Copy-on-write»: Partilha de páginas de leitura até que uma escrita exija criar uma cópia privada. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Com copy-on-write, páginas iguais podem permanecer partilhadas até uma escrita; nessa altura cria-se uma cópia privada. É comum depois de fork(), evitando copiar tudo antecipadamente.",
     "source": "12 — Memória Virtual"
   },
   {
@@ -2836,7 +2836,7 @@ const QUESTION_BANK = [
       "Abstração que separa os endereços usados pelos processos da organização da RAM física."
     ],
     "correct": 2,
-    "explanation": "«Thrashing»: Degradação em que o sistema gasta demasiado tempo em faltas e transferências de páginas. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "O thrashing surge quando o sistema passa grande parte do tempo a carregar e expulsar páginas, em vez de executar trabalho útil. É frequente quando o working set não cabe na memória disponível.",
     "source": "12 — Memória Virtual"
   },
   {
@@ -2853,7 +2853,7 @@ const QUESTION_BANK = [
       "Bloco de dimensão fixa do espaço de endereçamento virtual."
     ],
     "correct": 2,
-    "explanation": "«Working set»: Conjunto de páginas utilizadas recentemente por um processo numa janela temporal. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "O working set aproxima o conjunto de páginas recentemente referenciadas por um processo. Mantê-lo residente ajuda a diminuir faltas de página; alterações de fase podem modificar esse conjunto.",
     "source": "12 — Memória Virtual"
   },
   {
@@ -2870,7 +2870,7 @@ const QUESTION_BANK = [
       "Unidade de hardware que traduz endereços virtuais em endereços físicos."
     ],
     "correct": 0,
-    "explanation": "«Bit dirty»: Indicador de que uma página foi alterada e pode precisar de escrita antes da substituição. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Uma página dirty foi modificada desde a última cópia persistida e pode precisar de escrita antes da expulsão. Uma página limpa pode ser descartada sem a mesma operação, se existir cópia recuperável.",
     "source": "12 — Memória Virtual"
   },
   {
@@ -2887,7 +2887,7 @@ const QUESTION_BANK = [
       "Algoritmo que escolhe para substituição a página menos recentemente utilizada."
     ],
     "correct": 1,
-    "explanation": "«FIFO de páginas»: Algoritmo que substitui a página há mais tempo residente segundo a fila de chegada. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "FIFO expulsa a página que entrou há mais tempo, sem atender necessariamente à utilização recente. Isso pode afastar páginas importantes e apresentar a anomalia de Belady.",
     "source": "13 — Algoritmos de Gestão de Memória"
   },
   {
@@ -2904,7 +2904,7 @@ const QUESTION_BANK = [
       "Substituição que escolhe páginas pertencentes ao mesmo processo."
     ],
     "correct": 2,
-    "explanation": "«LRU»: Algoritmo que escolhe para substituição a página menos recentemente utilizada. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "LRU tenta preservar páginas usadas recentemente e substituir a menos recentemente utilizada. Implementar LRU exato pode ter custos, pelo que existem aproximações por bits de referência.",
     "source": "13 — Algoritmos de Gestão de Memória"
   },
   {
@@ -2921,7 +2921,7 @@ const QUESTION_BANK = [
       "Variante de first fit que retoma a procura a partir da posição anterior."
     ],
     "correct": 1,
-    "explanation": "«Ótimo de Belady»: Algoritmo teórico que expulsa a página cujo próximo uso está mais distante no futuro. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "O algoritmo ótimo escolhe a página cujo próximo uso está mais distante no futuro. Serve de limite teórico para comparação, mas um sistema real não conhece perfeitamente as referências futuras.",
     "source": "13 — Algoritmos de Gestão de Memória"
   },
   {
@@ -2938,7 +2938,7 @@ const QUESTION_BANK = [
       "Algoritmo teórico que expulsa a página cujo próximo uso está mais distante no futuro."
     ],
     "correct": 0,
-    "explanation": "«Anomalia de Belady»: Possibilidade de mais frames provocarem mais falhas de página em certos algoritmos como FIFO. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Em certos padrões de referências, FIFO pode produzir mais faltas de página com quatro frames do que com três. Esse fenómeno é a anomalia de Belady, contrariando a intuição de que mais RAM resolve tudo.",
     "source": "13 — Algoritmos de Gestão de Memória"
   },
   {
@@ -2955,7 +2955,7 @@ const QUESTION_BANK = [
       "Variação de FIFO que consulta o bit de referência antes de expulsar uma página."
     ],
     "correct": 3,
-    "explanation": "«Second chance»: Variação de FIFO que consulta o bit de referência antes de expulsar uma página. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Second Chance consulta um bit de referência antes de expulsar a página mais antiga. Se foi usada recentemente, recebe uma oportunidade adicional, ao contrário de FIFO puro.",
     "source": "13 — Algoritmos de Gestão de Memória"
   },
   {
@@ -2972,7 +2972,7 @@ const QUESTION_BANK = [
       "Substituição que escolhe páginas pertencentes ao mesmo processo."
     ],
     "correct": 0,
-    "explanation": "«Clock»: Implementação circular de segunda oportunidade para escolher páginas a substituir. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Clock dispõe os frames numa estrutura circular e percorre-os com um ponteiro, consultando bits de referência. É uma implementação eficiente de segunda oportunidade.",
     "source": "13 — Algoritmos de Gestão de Memória"
   },
   {
@@ -2989,7 +2989,7 @@ const QUESTION_BANK = [
       "Alocador que divide e junta blocos em potências de dois."
     ],
     "correct": 3,
-    "explanation": "«Buddy system»: Alocador que divide e junta blocos em potências de dois. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "O buddy system divide blocos em potências de dois e pode voltar a juntá-los quando ambos os parceiros estão livres. É um alocador de memória, não um algoritmo de page replacement.",
     "source": "13 — Algoritmos de Gestão de Memória"
   },
   {
@@ -3006,7 +3006,7 @@ const QUESTION_BANK = [
       "Desperdício possível quando um pedido é arredondado para uma potência de dois."
     ],
     "correct": 2,
-    "explanation": "«Worst fit»: Algoritmo de alocação que escolhe o maior bloco livre disponível. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Worst fit escolhe o maior bloco livre para satisfazer uma alocação. A estratégia procura deixar um resto ainda grande, mas não garante menor fragmentação.",
     "source": "13 — Algoritmos de Gestão de Memória"
   },
   {
@@ -3023,7 +3023,7 @@ const QUESTION_BANK = [
       "Variante de first fit que retoma a procura a partir da posição anterior."
     ],
     "correct": 3,
-    "explanation": "«Next fit»: Variante de first fit que retoma a procura a partir da posição anterior. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Next fit retoma a procura a partir da posição anterior, em vez de recomeçar sempre no início como first fit. O efeito depende da distribuição dos blocos livres.",
     "source": "13 — Algoritmos de Gestão de Memória"
   },
   {
@@ -3040,7 +3040,7 @@ const QUESTION_BANK = [
       "Substituição que escolhe páginas pertencentes ao mesmo processo."
     ],
     "correct": 2,
-    "explanation": "«Fragmentação no buddy»: Desperdício possível quando um pedido é arredondado para uma potência de dois. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Um pedido de 5 KB num buddy allocator pode consumir um bloco de 8 KB, criando desperdício interno. O arredondamento a potências de dois facilita divisão e reunião.",
     "source": "13 — Algoritmos de Gestão de Memória"
   },
   {
@@ -3057,7 +3057,7 @@ const QUESTION_BANK = [
       "Substituição que escolhe páginas pertencentes ao mesmo processo."
     ],
     "correct": 3,
-    "explanation": "«Page replacement local»: Substituição que escolhe páginas pertencentes ao mesmo processo. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Na substituição local, a vítima pertence ao conjunto de frames do próprio processo. Isso limita a interferência direta de outros processos, mas pode reduzir flexibilidade global.",
     "source": "13 — Algoritmos de Gestão de Memória"
   },
   {
@@ -3074,7 +3074,7 @@ const QUESTION_BANK = [
       "Desperdício possível quando um pedido é arredondado para uma potência de dois."
     ],
     "correct": 0,
-    "explanation": "«Page replacement global»: Substituição que pode escolher páginas de diferentes processos. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Na substituição global, a vítima pode pertencer a outro processo. Permite redistribuir frames dinamicamente, mas o desempenho de um processo pode afetar os restantes.",
     "source": "13 — Algoritmos de Gestão de Memória"
   },
   {
@@ -3091,7 +3091,7 @@ const QUESTION_BANK = [
       "Variante de first fit que retoma a procura a partir da posição anterior."
     ],
     "correct": 1,
-    "explanation": "«Pré-paginação»: Carregamento antecipado de páginas que se prevê virem a ser utilizadas. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "A pré-paginação tenta antecipar páginas que provavelmente serão usadas em breve, reduzindo faltas futuras. Se a previsão for má, provoca leituras e ocupação de memória desnecessárias.",
     "source": "13 — Algoritmos de Gestão de Memória"
   },
   {
@@ -3108,7 +3108,7 @@ const QUESTION_BANK = [
       "Modelo em que o controlador sinaliza ao CPU que um evento ou operação ocorreu."
     ],
     "correct": 2,
-    "explanation": "«Dispositivo de bloco»: Dispositivo que transfere unidades endereçáveis de dados, como um disco. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Dispositivos de bloco oferecem acesso a unidades de dados identificáveis, como setores ou blocos de disco. Não se confundem com fluxos de caracteres ou com a técnica DMA.",
     "source": "14 — Entradas/Saídas"
   },
   {
@@ -3125,7 +3125,7 @@ const QUESTION_BANK = [
       "Modelo em que o controlador sinaliza ao CPU que um evento ou operação ocorreu."
     ],
     "correct": 2,
-    "explanation": "«Dispositivo de carácter»: Dispositivo que comunica um fluxo de caracteres, normalmente sem seek. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Um dispositivo de carácter disponibiliza normalmente um fluxo sequencial, como um terminal. Em contraste com ficheiros de bloco, pode não suportar posicionamento arbitrário com seek.",
     "source": "14 — Entradas/Saídas"
   },
   {
@@ -3142,7 +3142,7 @@ const QUESTION_BANK = [
       "Consulta repetida do estado de um dispositivo para detetar disponibilidade."
     ],
     "correct": 3,
-    "explanation": "«Polling»: Consulta repetida do estado de um dispositivo para detetar disponibilidade. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "O polling consulta repetidamente o estado do controlador à espera de um evento. É simples, mas pode desperdiçar CPU, ao contrário da E/S orientada a interrupções.",
     "source": "14 — Entradas/Saídas"
   },
   {
@@ -3159,7 +3159,7 @@ const QUESTION_BANK = [
       "Modelo em que o controlador sinaliza ao CPU que um evento ou operação ocorreu."
     ],
     "correct": 3,
-    "explanation": "«E/S orientada a interrupções»: Modelo em que o controlador sinaliza ao CPU que um evento ou operação ocorreu. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Em E/S por interrupções, o controlador notifica o CPU quando ocorre um evento, permitindo-lhe realizar outras tarefas durante a espera. A transferência ainda pode exigir participação do processador.",
     "source": "14 — Entradas/Saídas"
   },
   {
@@ -3176,7 +3176,7 @@ const QUESTION_BANK = [
       "Colocação de trabalhos numa fila para processamento posterior por um dispositivo."
     ],
     "correct": 0,
-    "explanation": "«DMA em E/S»: Mecanismo para mover dados entre dispositivo e memória com intervenção reduzida do CPU. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "No DMA, um controlador transfere blocos entre o dispositivo e a RAM depois de o CPU configurar a operação. O CPU deixa de copiar cada byte, o que é vantajoso para discos e dispositivos rápidos.",
     "source": "14 — Entradas/Saídas"
   },
   {
@@ -3193,7 +3193,7 @@ const QUESTION_BANK = [
       "Quantidade de dados transferidos por unidade de tempo."
     ],
     "correct": 2,
-    "explanation": "«Buffer»: Área temporária usada para absorver diferenças de ritmo entre produtor e consumidor de dados. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Um buffer retém temporariamente dados quando produtor e consumidor trabalham a ritmos distintos. Pode reduzir esperas e agrupar operações, mas pode precisar de sincronização.",
     "source": "14 — Entradas/Saídas"
   },
   {
@@ -3210,7 +3210,7 @@ const QUESTION_BANK = [
       "Consulta repetida do estado de um dispositivo para detetar disponibilidade."
     ],
     "correct": 1,
-    "explanation": "«Spooling»: Colocação de trabalhos numa fila para processamento posterior por um dispositivo. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Spooling cria uma fila de trabalhos para um dispositivo partilhado, como a impressora. Não é o mesmo que DMA nem que mapear os registos do dispositivo em memória.",
     "source": "14 — Entradas/Saídas"
   },
   {
@@ -3227,7 +3227,7 @@ const QUESTION_BANK = [
       "Camada de software que apresenta operações uniformes sobre um controlador."
     ],
     "correct": 3,
-    "explanation": "«Device driver de E/S»: Camada de software que apresenta operações uniformes sobre um controlador. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "O driver conhece os registos e comandos do controlador e fornece operações genéricas ao SO. O hardware do controlador e o software do driver desempenham papéis complementares.",
     "source": "14 — Entradas/Saídas"
   },
   {
@@ -3244,7 +3244,7 @@ const QUESTION_BANK = [
       "Operação que permite prosseguir e receber indicação da conclusão mais tarde."
     ],
     "correct": 0,
-    "explanation": "«E/S síncrona»: Operação em que a execução aguarda a conclusão antes de prosseguir no ponto de chamada. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Uma chamada síncrona espera pela conclusão definida pela API antes de devolver o controlo à aplicação. Isso não significa necessariamente busy waiting: o processo pode bloquear e o CPU executar outro.",
     "source": "14 — Entradas/Saídas"
   },
   {
@@ -3261,7 +3261,7 @@ const QUESTION_BANK = [
       "Camada de software que apresenta operações uniformes sobre um controlador."
     ],
     "correct": 2,
-    "explanation": "«E/S assíncrona»: Operação que permite prosseguir e receber indicação da conclusão mais tarde. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Numa operação assíncrona, o chamador pode continuar enquanto a E/S decorre e recebe mais tarde indicação de conclusão. Exige tratar estados pendentes e resultados posteriores.",
     "source": "14 — Entradas/Saídas"
   },
   {
@@ -3278,7 +3278,7 @@ const QUESTION_BANK = [
       "Técnica de acesso aos registos do dispositivo através do espaço de endereços de memória."
     ],
     "correct": 3,
-    "explanation": "«Memory-mapped I/O»: Técnica de acesso aos registos do dispositivo através do espaço de endereços de memória. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Memory-mapped I/O permite aceder a registos de dispositivos através de endereços do espaço de memória. Não é sinónimo de transferir grandes blocos por DMA.",
     "source": "14 — Entradas/Saídas"
   },
   {
@@ -3295,7 +3295,7 @@ const QUESTION_BANK = [
       "Colocação de trabalhos numa fila para processamento posterior por um dispositivo."
     ],
     "correct": 2,
-    "explanation": "«Interrupção de E/S»: Evento que informa o sistema de uma mudança de estado de um periférico. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Uma interrupção de E/S é um aviso do controlador, por exemplo para indicar conclusão de leitura. O tratamento é feito por rotinas do SO, evitando a necessidade de polling contínuo.",
     "source": "14 — Entradas/Saídas"
   },
   {
@@ -3312,7 +3312,7 @@ const QUESTION_BANK = [
       "Colocação de trabalhos numa fila para processamento posterior por um dispositivo."
     ],
     "correct": 0,
-    "explanation": "«Throughput de E/S»: Quantidade de dados transferidos por unidade de tempo. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Throughput de E/S mede o volume transferido por segundo, como MB/s. Distingue-se da latência de uma operação individual, que mede o tempo até o pedido ser atendido.",
     "source": "14 — Entradas/Saídas"
   },
   {
@@ -3329,7 +3329,7 @@ const QUESTION_BANK = [
       "Número usado por um processo para referenciar a sua entrada de ficheiro aberta."
     ],
     "correct": 2,
-    "explanation": "«Ficheiro»: Abstração de dados persistentes identificados por um nome e metadados. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Um ficheiro abstrai dados persistentes com nome, conteúdo e metadados. O SO organiza o acesso através de diretórios, permissões e descritores, em vez de expor diretamente os blocos físicos.",
     "source": "15 — Sistemas de Ficheiros"
   },
   {
@@ -3346,7 +3346,7 @@ const QUESTION_BANK = [
       "Chamada que tenta ler bytes de um descritor para um buffer de memória."
     ],
     "correct": 1,
-    "explanation": "«Diretoria»: Estrutura que associa nomes a entradas de ficheiros e organiza o espaço de nomes. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Uma diretoria associa nomes a objetos do sistema de ficheiros. Não contém necessariamente os bytes de todos os ficheiros; as referências levam a estruturas de metadados.",
     "source": "15 — Sistemas de Ficheiros"
   },
   {
@@ -3363,7 +3363,7 @@ const QUESTION_BANK = [
       "Chamada que tenta enviar bytes de um buffer para um descritor."
     ],
     "correct": 0,
-    "explanation": "«Inode»: Estrutura Unix que guarda metadados do ficheiro e referências aos blocos de dados. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Um inode em Unix guarda atributos, permissões e referências aos blocos de conteúdo. O nome fica numa entrada da diretoria, permitindo que vários hard links referenciem o mesmo inode.",
     "source": "15 — Sistemas de Ficheiros"
   },
   {
@@ -3380,7 +3380,7 @@ const QUESTION_BANK = [
       "Identificação de ficheiro a partir da raiz do sistema de ficheiros."
     ],
     "correct": 3,
-    "explanation": "«Caminho absoluto»: Identificação de ficheiro a partir da raiz do sistema de ficheiros. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Um caminho absoluto começa na raiz (/), permitindo identificar um objeto independentemente do diretório de trabalho atual. É diferente de um caminho relativo, como ./dados.txt.",
     "source": "15 — Sistemas de Ficheiros"
   },
   {
@@ -3397,7 +3397,7 @@ const QUESTION_BANK = [
       "Identificação de ficheiro interpretada a partir da diretoria de trabalho atual."
     ],
     "correct": 3,
-    "explanation": "«Caminho relativo»: Identificação de ficheiro interpretada a partir da diretoria de trabalho atual. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Um caminho relativo é resolvido a partir do diretório atual ou de uma referência fornecida por certas chamadas. Por exemplo, notas.txt pode apontar para ficheiros distintos após mudar de diretoria.",
     "source": "15 — Sistemas de Ficheiros"
   },
   {
@@ -3414,7 +3414,7 @@ const QUESTION_BANK = [
       "Outra entrada de diretoria que referencia o mesmo inode de um ficheiro."
     ],
     "correct": 3,
-    "explanation": "«Hard link»: Outra entrada de diretoria que referencia o mesmo inode de um ficheiro. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Um hard link acrescenta outro nome ao mesmo inode. Remover o nome original não elimina o conteúdo enquanto subsistirem outras ligações e referências relevantes.",
     "source": "15 — Sistemas de Ficheiros"
   },
   {
@@ -3431,7 +3431,7 @@ const QUESTION_BANK = [
       "Outra entrada de diretoria que referencia o mesmo inode de um ficheiro."
     ],
     "correct": 1,
-    "explanation": "«Symbolic link»: Ficheiro especial que contém um caminho para outro objeto. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Um symbolic link guarda um caminho para outro objeto; se o destino desaparecer, pode ficar pendente. Diferentemente do hard link, não cria mais uma entrada diretamente para o mesmo inode.",
     "source": "15 — Sistemas de Ficheiros"
   },
   {
@@ -3448,7 +3448,7 @@ const QUESTION_BANK = [
       "Chamada que altera a posição de leitura ou escrita de um ficheiro com seek."
     ],
     "correct": 2,
-    "explanation": "«Descritor de ficheiro aberto»: Número usado por um processo para referenciar a sua entrada de ficheiro aberta. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "open() atribui ao processo um descritor inteiro para a entrada aberta. Essa referência também pode ser usada por read(), write(), lseek() e close(), conforme o objeto e permissões.",
     "source": "15 — Sistemas de Ficheiros"
   },
   {
@@ -3465,7 +3465,7 @@ const QUESTION_BANK = [
       "Outra entrada de diretoria que referencia o mesmo inode de um ficheiro."
     ],
     "correct": 1,
-    "explanation": "«open()»: Chamada que abre um ficheiro e devolve um descritor ou um erro. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "open() pode devolver um descritor válido ou -1 em erro. As flags indicam o modo de acesso e opções como criação ou truncagem; O_TRUNC exige cuidado quando há sincronização com escritores.",
     "source": "15 — Sistemas de Ficheiros"
   },
   {
@@ -3482,7 +3482,7 @@ const QUESTION_BANK = [
       "Chamada que altera a posição de leitura ou escrita de um ficheiro com seek."
     ],
     "correct": 1,
-    "explanation": "«read()»: Chamada que tenta ler bytes de um descritor para um buffer de memória. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "read() tenta copiar bytes do descritor para um buffer, devolvendo o total efetivamente lido. Pode ler menos do que o pedido, chegar a EOF ou falhar, exigindo tratamento explícito.",
     "source": "15 — Sistemas de Ficheiros"
   },
   {
@@ -3499,7 +3499,7 @@ const QUESTION_BANK = [
       "Identificação de ficheiro interpretada a partir da diretoria de trabalho atual."
     ],
     "correct": 0,
-    "explanation": "«write()»: Chamada que tenta enviar bytes de um buffer para um descritor. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "write() tenta enviar bytes de um buffer para o objeto indicado pelo descritor. Uma escrita parcial é possível, pelo que nem sempre uma chamada garante transferir todos os bytes pedidos.",
     "source": "15 — Sistemas de Ficheiros"
   },
   {
@@ -3516,7 +3516,7 @@ const QUESTION_BANK = [
       "Estrutura Unix que guarda metadados do ficheiro e referências aos blocos de dados."
     ],
     "correct": 0,
-    "explanation": "«lseek()»: Chamada que altera a posição de leitura ou escrita de um ficheiro com seek. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "lseek() altera a posição de leitura/escrita na descrição de ficheiro aberta quando o objeto permite posicionamento. Não se aplica da mesma forma a pipes e a outros fluxos não posicionáveis.",
     "source": "15 — Sistemas de Ficheiros"
   },
   {
@@ -3533,7 +3533,7 @@ const QUESTION_BANK = [
       "Abstração de dados persistentes identificados por um nome e metadados."
     ],
     "correct": 0,
-    "explanation": "«Journaling»: Registo de alterações destinado a facilitar a recuperação de consistência após falhas. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Journaling regista operações relevantes para recuperar a consistência após falha do sistema. Não substitui backups e não garante necessariamente persistência de todos os dados de utilizador sem outras medidas.",
     "source": "15 — Sistemas de Ficheiros"
   },
   {
@@ -3550,7 +3550,7 @@ const QUESTION_BANK = [
       "Trinco que deve abranger toda a atualização para impedir leituras parciais."
     ],
     "correct": 0,
-    "explanation": "«flock()»: Chamada Linux para aplicar e libertar trincos advisory em ficheiros. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "flock() aplica trincos advisory a ficheiros, usados cooperativamente por leitores e escritores. Se um processo ignorar os trincos, o mecanismo por si só não impede todos os acessos.",
     "source": "13.1 — File Locks"
   },
   {
@@ -3567,7 +3567,7 @@ const QUESTION_BANK = [
       "Sequência de acesso protegido que obtém o trinco antes de ler o ficheiro."
     ],
     "correct": 2,
-    "explanation": "«LOCK_SH»: Pedido de trinco partilhado que permite vários leitores simultâneos. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "LOCK_SH permite que vários leitores detenham trincos compatíveis. É incompatível com um LOCK_EX mantido pelo escritor sobre o mesmo objeto protegido.",
     "source": "13.1 — File Locks"
   },
   {
@@ -3584,7 +3584,7 @@ const QUESTION_BANK = [
       "Chamada Linux para aplicar e libertar trincos advisory em ficheiros."
     ],
     "correct": 2,
-    "explanation": "«LOCK_EX»: Pedido de trinco exclusivo que impede outros trincos incompatíveis. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "LOCK_EX pede exclusividade para a operação crítica de escrita. Com todos os participantes a respeitarem flock(), leitores com LOCK_SH não se sobrepõem à escrita exclusiva.",
     "source": "13.1 — File Locks"
   },
   {
@@ -3601,7 +3601,7 @@ const QUESTION_BANK = [
       "Pedido de trinco exclusivo que impede outros trincos incompatíveis."
     ],
     "correct": 1,
-    "explanation": "«LOCK_UN»: Pedido que liberta um trinco anteriormente adquirido. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "LOCK_UN liberta um trinco adquirido anteriormente. A libertação deve ocorrer em todos os caminhos de saída apropriados para não prolongar a espera de outros processos.",
     "source": "13.1 — File Locks"
   },
   {
@@ -3618,7 +3618,7 @@ const QUESTION_BANK = [
       "Descritor que no filho referencia a mesma descrição de ficheiro aberta herdada do pai."
     ],
     "correct": 0,
-    "explanation": "«LOCK_NB»: Modificador que solicita tentativa sem ficar à espera do trinco. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "LOCK_NB pede que a aquisição falhe imediatamente se o trinco não estiver disponível, em vez de aguardar. Permite ao programa registar contendas ou tentar outra operação.",
     "source": "13.1 — File Locks"
   },
   {
@@ -3635,7 +3635,7 @@ const QUESTION_BANK = [
       "Pedido de trinco partilhado que permite vários leitores simultâneos."
     ],
     "correct": 1,
-    "explanation": "«EWOULDBLOCK»: Erro que indica que uma operação não bloqueante teria de aguardar. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "EWOULDBLOCK indica que um pedido não bloqueante teria de esperar por um recurso incompatível. Pode-se escolher voltar a tentar ou efetuar depois uma aquisição bloqueante.",
     "source": "13.1 — File Locks"
   },
   {
@@ -3652,7 +3652,7 @@ const QUESTION_BANK = [
       "Tentativa de obter exclusividade imediatamente, falhando se houver trincos incompatíveis."
     ],
     "correct": 2,
-    "explanation": "«Trinco advisory»: Mecanismo cooperativo que só protege os acessos de programas que respeitam os trincos. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Trincos advisory só funcionam se leitores e escritores respeitarem o mesmo protocolo. Não garantem proteção contra programas que abram e modifiquem o ficheiro sem pedir lock.",
     "source": "13.1 — File Locks"
   },
   {
@@ -3669,7 +3669,7 @@ const QUESTION_BANK = [
       "Pedido de trinco partilhado que permite vários leitores simultâneos."
     ],
     "correct": 1,
-    "explanation": "«Trinco exclusivo de escrita»: Trinco que deve abranger toda a atualização para impedir leituras parciais. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "O escritor deve manter LOCK_EX durante toda a atualização, para que o leitor não veja conteúdo parcialmente modificado. Libertar o trinco a meio da escrita rompe a coerência esperada.",
     "source": "13.1 — File Locks"
   },
   {
@@ -3686,7 +3686,7 @@ const QUESTION_BANK = [
       "Erro que indica que uma operação não bloqueante teria de aguardar."
     ],
     "correct": 0,
-    "explanation": "«Trinco partilhado de leitura»: Trinco que permite verificações concorrentes, mas espera por escritores exclusivos. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "O leitor obtém LOCK_SH antes de verificar o conteúdo e mantém-no até terminar. Assim, pode coexistir com outros leitores, mas não com um escritor que detenha LOCK_EX.",
     "source": "13.1 — File Locks"
   },
   {
@@ -3703,7 +3703,7 @@ const QUESTION_BANK = [
       "Trinco que permite verificações concorrentes, mas espera por escritores exclusivos."
     ],
     "correct": 0,
-    "explanation": "«Ordem open-lock-read-unlock-close»: Sequência de acesso protegido que obtém o trinco antes de ler o ficheiro. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Na sequência segura, o ficheiro é aberto, depois obtém-se o trinco, faz-se a leitura e finalmente libertam-se os recursos. Obter o lock depois de ler não protege a leitura que já ocorreu.",
     "source": "13.1 — File Locks"
   },
   {
@@ -3720,7 +3720,7 @@ const QUESTION_BANK = [
       "Erro de desenho que pode truncar dados antes da aquisição do trinco exclusivo."
     ],
     "correct": 3,
-    "explanation": "«O_TRUNC antes de LOCK_EX»: Erro de desenho que pode truncar dados antes da aquisição do trinco exclusivo. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Abrir um ficheiro com O_TRUNC pode esvaziá-lo imediatamente, antes de se conseguir LOCK_EX. Isso permite a leitores observarem ficheiro truncado; a truncagem deve ocorrer após aquisição do lock.",
     "source": "13.1 — File Locks"
   },
   {
@@ -3737,7 +3737,7 @@ const QUESTION_BANK = [
       "Trinco que permite verificações concorrentes, mas espera por escritores exclusivos."
     ],
     "correct": 1,
-    "explanation": "«Descritor herdado após fork»: Descritor que no filho referencia a mesma descrição de ficheiro aberta herdada do pai. A distinção em relação às restantes opções é importante neste tema.",
+    "explanation": "Depois de fork(), os descritores herdados apontam normalmente para a mesma open file description, partilhando offset e certos estados. Se threads precisarem de posições independentes, podem abrir o ficheiro separadamente.",
     "source": "13.1 — File Locks"
   },
   {

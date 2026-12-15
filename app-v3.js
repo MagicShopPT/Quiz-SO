@@ -31,7 +31,10 @@ function pick(arr,n,adaptive=true){
   const lastSeen=new Map();
   recent.forEach((id,index)=>lastSeen.set(id,index));
   for(let i=0,limit=Math.min(n,pool.length);i<limit;i++){
+    const fresh=pool.filter(q=>!lastSeen.has(q.id));
+    const requireFresh=fresh.length>=limit-i;
     const weights=pool.map(q=>{
+      if(requireFresh&&lastSeen.has(q.id))return 0;
       const last=lastSeen.get(q.id);
       // A recently used question has a small chance, so a tiny topic pool
       // still works, but unseen questions are strongly preferred.

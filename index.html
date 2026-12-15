@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101c2a">
+  <meta name="description" content="Quiz-SO: simulador de frequência de Sistemas Operativos, com perguntas, justificações e revisão adaptativa. ISMT 2026/27.">
+  <title>Quiz-SO · Sistemas Operativos | ISMT</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#inicio" aria-label="Quiz-SO - Início"><span class="brand-symbol">{ SO }</span><span><b>QUIZ<span class="brand-accent">SO</span></b><small>ISMT · 2026/27</small></span></a>
+      <div class="side-label">PREPARAÇÃO</div>
+      <nav class="navigation" aria-label="Navegação principal">
+        <button type="button" data-page="home" class="nav-link active"><span class="nav-icon">⌂</span> Painel inicial</button>
+        <button type="button" data-page="practice" class="nav-link"><span class="nav-icon">▣</span> Estudar por temas</button>
+        <button type="button" data-page="exam" class="nav-link"><span class="nav-icon">◷</span> Simular frequência</button>
+        <button type="button" data-page="review" class="nav-link"><span class="nav-icon">↺</span> Rever erros</button>
+        <button type="button" data-page="summary" class="nav-link"><span class="nav-icon">▥</span> Resumos e progresso</button>
+      </nav>
+      <div class="side-bottom"><div class="mini-label">PRIORIDADES DO PROFESSOR</div><div class="chips"><span>E/S</span><span>Ficheiros</span><span>Memória virtual</span><span>Semáforos</span></div><p>Estuda ao teu ritmo. Os resultados ficam neste navegador.</p></div>
+    </aside>
+    <main class="main"><header class="topbar"><button class="mobile-nav" id="mobile-nav" aria-label="Abrir menu">☰</button><span class="top-crumb">SISTEMAS OPERATIVOS <span class="sep">/</span> <b id="crumb">PAINEL INICIAL</b></span><div class="top-right"><span id="top-count">400 perguntas</span><span class="avatar" aria-label="Estudante">SO</span></div></header><div class="page" id="root"></div><footer class="footer">Quiz-SO · Estudo independente, baseado nos materiais da UC · Os exemplos de frequência não substituem as indicações do docente.</footer></main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="question-bank.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -864,7 +864,7 @@ const QUESTION_BANK = [
       "Processo criado por outro processo, designado processo pai."
     ],
     "correct": 1,
-    "explanation": "O PID identifica um processo num dado contexto do sistema. Não corresponde ao seu tempo de CPU nem é um endereço de memória.",
+    "explanation": "O PID identifica o processo em execução e pode ser usado em chamadas como kill() e waitpid() (em contextos apropriados). Não é um endereço de memória nem uma indicação do tempo de execução; o sistema gere a sua atribuição.",
     "source": "04 — Processos"
   },
   {
@@ -2258,7 +2258,7 @@ const QUESTION_BANK = [
       "Operação do pai que espera por uma alteração do estado de um filho e recolhe a sua terminação."
     ],
     "correct": 3,
-    "explanation": "wait() permite ao pai recolher a terminação de um filho e evitar que permaneça zombie. Esperar não cria o filho; isso é trabalho de fork().",
+    "explanation": "wait() permite ao processo pai aguardar um filho que terminou e recolher o estado para evitar zombies. O processo filho é criado por fork(), não por wait(), e vários filhos exigem cuidados no tratamento de terminação.",
     "source": "10 — Gestão de Processos Unix/Linux"
   },
   {
@@ -2309,7 +2309,7 @@ const QUESTION_BANK = [
       "Técnica que adia a cópia de páginas partilhadas até uma escrita."
     ],
     "correct": 2,
-    "explanation": "getppid() fornece o PID do processo pai. Se este terminar, o filho pode ser adotado por outro processo e o identificador do pai mudar.",
+    "explanation": "getppid() devolve o identificador do pai atual. Se o processo original terminar, o filho pode ser adotado por outro processo, pelo que o PID do pai pode mudar durante a execução.",
     "source": "10 — Gestão de Processos Unix/Linux"
   },
   {

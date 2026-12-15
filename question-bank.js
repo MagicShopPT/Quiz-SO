@@ -1,5945 +1,5945 @@
 /* Quiz-SO 2026/27 — questões originais de revisão dos materiais da UC. Gerado com build_bank.py. */
 const QUESTION_BANK = [
- {
-  "id": "M001",
-  "type": "mcq",
-  "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
-  "difficulty": "facil",
-  "priority": true,
-  "question": "Seleciona a explicação correta para o conceito «Sistema operativo».",
-  "options": [
-   "Evento que desvia o fluxo de execução para uma rotina de tratamento apropriada.",
-   "Interpretador de comandos que permite ao utilizador interagir com o sistema operativo.",
-   "Software que gere os recursos do computador e disponibiliza serviços às aplicações.",
-   "Representação lógica uniforme que oculta detalhes físicos dos dispositivos."
-  ],
-  "correct": 2,
-  "explanation": "«Sistema operativo»: Software que gere os recursos do computador e disponibiliza serviços às aplicações. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "01 — Introdução aos Sistemas Operativos"
- },
- {
-  "id": "M002",
-  "type": "mcq",
-  "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Kernel»?",
-  "options": [
-   "Componente central do sistema operativo que executa operações privilegiadas.",
-   "Modo de execução com privilégios limitados para as aplicações.",
-   "Transferência síncrona de controlo para o núcleo, frequentemente causada por uma chamada ao sistema.",
-   "Software que gere os recursos do computador e disponibiliza serviços às aplicações."
-  ],
-  "correct": 0,
-  "explanation": "«Kernel»: Componente central do sistema operativo que executa operações privilegiadas. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "01 — Introdução aos Sistemas Operativos"
- },
- {
-  "id": "M003",
-  "type": "mcq",
-  "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Qual é a definição adequada de «Modo utilizador»?",
-  "options": [
-   "Interpretador de comandos que permite ao utilizador interagir com o sistema operativo.",
-   "Modo de execução com privilégios limitados para as aplicações.",
-   "Modo em que se podem executar instruções privilegiadas e controlar o hardware.",
-   "Representação lógica uniforme que oculta detalhes físicos dos dispositivos."
-  ],
-  "correct": 1,
-  "explanation": "«Modo utilizador»: Modo de execução com privilégios limitados para as aplicações. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "01 — Introdução aos Sistemas Operativos"
- },
- {
-  "id": "M004",
-  "type": "mcq",
-  "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Ao estudar introdução aos sistemas operativos, como deve ser entendido «Modo núcleo»?",
-  "options": [
-   "Modo em que se podem executar instruções privilegiadas e controlar o hardware.",
-   "Componente central do sistema operativo que executa operações privilegiadas.",
-   "Manutenção de vários programas em memória para aproveitar o CPU quando algum bloqueia.",
-   "Software que gere os recursos do computador e disponibiliza serviços às aplicações."
-  ],
-  "correct": 0,
-  "explanation": "«Modo núcleo»: Modo em que se podem executar instruções privilegiadas e controlar o hardware. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "01 — Introdução aos Sistemas Operativos"
- },
- {
-  "id": "M005",
-  "type": "mcq",
-  "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
-  "difficulty": "dificil",
-  "priority": true,
-  "question": "Qual das seguintes descrições corresponde a «System call»?",
-  "options": [
-   "Manutenção de vários programas em memória para aproveitar o CPU quando algum bloqueia.",
-   "Transferência síncrona de controlo para o núcleo, frequentemente causada por uma chamada ao sistema.",
-   "Evento que desvia o fluxo de execução para uma rotina de tratamento apropriada.",
-   "Mecanismo controlado pelo qual uma aplicação solicita um serviço ao sistema operativo."
-  ],
-  "correct": 3,
-  "explanation": "«System call»: Mecanismo controlado pelo qual uma aplicação solicita um serviço ao sistema operativo. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "01 — Introdução aos Sistemas Operativos"
- },
- {
-  "id": "M006",
-  "type": "mcq",
-  "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
-  "difficulty": "facil",
-  "priority": true,
-  "question": "Seleciona a explicação correta para o conceito «Shell».",
-  "options": [
-   "Interpretador de comandos que permite ao utilizador interagir com o sistema operativo.",
-   "Representação lógica uniforme que oculta detalhes físicos dos dispositivos.",
-   "Software que gere os recursos do computador e disponibiliza serviços às aplicações.",
-   "Componente central do sistema operativo que executa operações privilegiadas."
-  ],
-  "correct": 0,
-  "explanation": "«Shell»: Interpretador de comandos que permite ao utilizador interagir com o sistema operativo. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "01 — Introdução aos Sistemas Operativos"
- },
- {
-  "id": "M007",
-  "type": "mcq",
-  "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Abstração de hardware»?",
-  "options": [
-   "Transferência síncrona de controlo para o núcleo, frequentemente causada por uma chamada ao sistema.",
-   "Distribuição do tempo de CPU entre várias tarefas para permitir uso interativo.",
-   "Representação lógica uniforme que oculta detalhes físicos dos dispositivos.",
-   "Software que gere os recursos do computador e disponibiliza serviços às aplicações."
-  ],
-  "correct": 2,
-  "explanation": "«Abstração de hardware»: Representação lógica uniforme que oculta detalhes físicos dos dispositivos. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "01 — Introdução aos Sistemas Operativos"
- },
- {
-  "id": "M008",
-  "type": "mcq",
-  "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Qual é a definição adequada de «Multiprogramação»?",
-  "options": [
-   "Evento que desvia o fluxo de execução para uma rotina de tratamento apropriada.",
-   "Capacidade de manter o funcionamento correto apesar de erros ou falhas.",
-   "Interpretador de comandos que permite ao utilizador interagir com o sistema operativo.",
-   "Manutenção de vários programas em memória para aproveitar o CPU quando algum bloqueia."
-  ],
-  "correct": 3,
-  "explanation": "«Multiprogramação»: Manutenção de vários programas em memória para aproveitar o CPU quando algum bloqueia. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "01 — Introdução aos Sistemas Operativos"
- },
- {
-  "id": "M009",
-  "type": "mcq",
-  "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Ao estudar introdução aos sistemas operativos, como deve ser entendido «Time sharing»?",
-  "options": [
-   "Representação lógica uniforme que oculta detalhes físicos dos dispositivos.",
-   "Distribuição do tempo de CPU entre várias tarefas para permitir uso interativo.",
-   "Interpretador de comandos que permite ao utilizador interagir com o sistema operativo.",
-   "Transferência síncrona de controlo para o núcleo, frequentemente causada por uma chamada ao sistema."
-  ],
-  "correct": 1,
-  "explanation": "«Time sharing»: Distribuição do tempo de CPU entre várias tarefas para permitir uso interativo. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "01 — Introdução aos Sistemas Operativos"
- },
- {
-  "id": "M010",
-  "type": "mcq",
-  "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
-  "difficulty": "dificil",
-  "priority": true,
-  "question": "Qual das seguintes descrições corresponde a «Interrupção»?",
-  "options": [
-   "Componente central do sistema operativo que executa operações privilegiadas.",
-   "Manutenção de vários programas em memória para aproveitar o CPU quando algum bloqueia.",
-   "Capacidade de manter o funcionamento correto apesar de erros ou falhas.",
-   "Evento que desvia o fluxo de execução para uma rotina de tratamento apropriada."
-  ],
-  "correct": 3,
-  "explanation": "«Interrupção»: Evento que desvia o fluxo de execução para uma rotina de tratamento apropriada. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "01 — Introdução aos Sistemas Operativos"
- },
- {
-  "id": "M011",
-  "type": "mcq",
-  "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
-  "difficulty": "facil",
-  "priority": true,
-  "question": "Seleciona a explicação correta para o conceito «Trap».",
-  "options": [
-   "Modo em que se podem executar instruções privilegiadas e controlar o hardware.",
-   "Apresentação de recursos lógicos, como processos e ficheiros, sobre recursos físicos.",
-   "Modo de execução com privilégios limitados para as aplicações.",
-   "Transferência síncrona de controlo para o núcleo, frequentemente causada por uma chamada ao sistema."
-  ],
-  "correct": 3,
-  "explanation": "«Trap»: Transferência síncrona de controlo para o núcleo, frequentemente causada por uma chamada ao sistema. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "01 — Introdução aos Sistemas Operativos"
- },
- {
-  "id": "M012",
-  "type": "mcq",
-  "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Virtualização de recursos»?",
-  "options": [
-   "Apresentação de recursos lógicos, como processos e ficheiros, sobre recursos físicos.",
-   "Manutenção de vários programas em memória para aproveitar o CPU quando algum bloqueia.",
-   "Mecanismo controlado pelo qual uma aplicação solicita um serviço ao sistema operativo.",
-   "Componente central do sistema operativo que executa operações privilegiadas."
-  ],
-  "correct": 0,
-  "explanation": "«Virtualização de recursos»: Apresentação de recursos lógicos, como processos e ficheiros, sobre recursos físicos. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "01 — Introdução aos Sistemas Operativos"
- },
- {
-  "id": "M013",
-  "type": "mcq",
-  "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Qual é a definição adequada de «Fiabilidade do SO»?",
-  "options": [
-   "Distribuição do tempo de CPU entre várias tarefas para permitir uso interativo.",
-   "Evento que desvia o fluxo de execução para uma rotina de tratamento apropriada.",
-   "Capacidade de manter o funcionamento correto apesar de erros ou falhas.",
-   "Software que gere os recursos do computador e disponibiliza serviços às aplicações."
-  ],
-  "correct": 2,
-  "explanation": "«Fiabilidade do SO»: Capacidade de manter o funcionamento correto apesar de erros ou falhas. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "01 — Introdução aos Sistemas Operativos"
- },
- {
-  "id": "M014",
-  "type": "mcq",
-  "topic": "SISTEMA COMPUTACIONAL",
-  "difficulty": "facil",
-  "priority": true,
-  "question": "Qual é a definição adequada de «Barramento»?",
-  "options": [
-   "Nível de cache normalmente mais próximo do núcleo e com acesso mais rápido.",
-   "Canal de comunicação através do qual componentes do sistema trocam dados e sinais.",
-   "Tendência para voltar a aceder a dados utilizados recentemente.",
-   "Transferência direta entre dispositivo e memória sem o CPU copiar cada unidade de dados."
-  ],
-  "correct": 1,
-  "explanation": "«Barramento»: Canal de comunicação através do qual componentes do sistema trocam dados e sinais. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "02 — Sistema Computacional"
- },
- {
-  "id": "M015",
-  "type": "mcq",
-  "topic": "SISTEMA COMPUTACIONAL",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Ao estudar sistema computacional, como deve ser entendido «Controlador de dispositivo»?",
-  "options": [
-   "Transferência direta entre dispositivo e memória sem o CPU copiar cada unidade de dados.",
-   "Tendência para aceder a endereços próximos dos utilizados recentemente.",
-   "Hardware que comanda um periférico e fornece uma interface ao computador.",
-   "Registo que aponta para a posição atual do topo da pilha."
-  ],
-  "correct": 2,
-  "explanation": "«Controlador de dispositivo»: Hardware que comanda um periférico e fornece uma interface ao computador. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "02 — Sistema Computacional"
- },
- {
-  "id": "M016",
-  "type": "mcq",
-  "topic": "SISTEMA COMPUTACIONAL",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Qual das seguintes descrições corresponde a «Device driver»?",
-  "options": [
-   "Software que comunica com o controlador e apresenta uma interface ao sistema operativo.",
-   "Tendência para voltar a aceder a dados utilizados recentemente.",
-   "Sequência de busca, descodificação e execução de instruções pelo processador.",
-   "Registo que aponta para a posição atual do topo da pilha."
-  ],
-  "correct": 0,
-  "explanation": "«Device driver»: Software que comunica com o controlador e apresenta uma interface ao sistema operativo. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "02 — Sistema Computacional"
- },
- {
-  "id": "M017",
-  "type": "mcq",
-  "topic": "SISTEMA COMPUTACIONAL",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Seleciona a explicação correta para o conceito «Program counter».",
-  "options": [
-   "Registo que identifica a próxima instrução a executar.",
-   "Notificação originada por um dispositivo ou controlador para chamar a atenção do CPU.",
-   "Hardware que comanda um periférico e fornece uma interface ao computador.",
-   "Organização de armazenamento por níveis de velocidade, capacidade e custo."
-  ],
-  "correct": 0,
-  "explanation": "«Program counter»: Registo que identifica a próxima instrução a executar. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "02 — Sistema Computacional"
- },
- {
-  "id": "M018",
-  "type": "mcq",
-  "topic": "SISTEMA COMPUTACIONAL",
-  "difficulty": "dificil",
-  "priority": true,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Stack pointer»?",
-  "options": [
-   "Tendência para voltar a aceder a dados utilizados recentemente.",
-   "Sequência de busca, descodificação e execução de instruções pelo processador.",
-   "Organização de armazenamento por níveis de velocidade, capacidade e custo.",
-   "Registo que aponta para a posição atual do topo da pilha."
-  ],
-  "correct": 3,
-  "explanation": "«Stack pointer»: Registo que aponta para a posição atual do topo da pilha. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "02 — Sistema Computacional"
- },
- {
-  "id": "M019",
-  "type": "mcq",
-  "topic": "SISTEMA COMPUTACIONAL",
-  "difficulty": "facil",
-  "priority": true,
-  "question": "Qual é a definição adequada de «Ciclo de instrução»?",
-  "options": [
-   "Sequência de busca, descodificação e execução de instruções pelo processador.",
-   "Notificação originada por um dispositivo ou controlador para chamar a atenção do CPU.",
-   "Tendência para voltar a aceder a dados utilizados recentemente.",
-   "Transferência direta entre dispositivo e memória sem o CPU copiar cada unidade de dados."
-  ],
-  "correct": 0,
-  "explanation": "«Ciclo de instrução»: Sequência de busca, descodificação e execução de instruções pelo processador. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "02 — Sistema Computacional"
- },
- {
-  "id": "M020",
-  "type": "mcq",
-  "topic": "SISTEMA COMPUTACIONAL",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Ao estudar sistema computacional, como deve ser entendido «Cache L1»?",
-  "options": [
-   "Tendência para aceder a endereços próximos dos utilizados recentemente.",
-   "Nível de cache normalmente mais próximo do núcleo e com acesso mais rápido.",
-   "Armazenamento que conserva os dados mesmo depois de deixar de receber energia.",
-   "Organização de armazenamento por níveis de velocidade, capacidade e custo."
-  ],
-  "correct": 1,
-  "explanation": "«Cache L1»: Nível de cache normalmente mais próximo do núcleo e com acesso mais rápido. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "02 — Sistema Computacional"
- },
- {
-  "id": "M021",
-  "type": "mcq",
-  "topic": "SISTEMA COMPUTACIONAL",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Qual das seguintes descrições corresponde a «Localidade temporal»?",
-  "options": [
-   "Organização de armazenamento por níveis de velocidade, capacidade e custo.",
-   "Tendência para aceder a endereços próximos dos utilizados recentemente.",
-   "Tendência para voltar a aceder a dados utilizados recentemente.",
-   "Transferência direta entre dispositivo e memória sem o CPU copiar cada unidade de dados."
-  ],
-  "correct": 2,
-  "explanation": "«Localidade temporal»: Tendência para voltar a aceder a dados utilizados recentemente. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "02 — Sistema Computacional"
- },
- {
-  "id": "M022",
-  "type": "mcq",
-  "topic": "SISTEMA COMPUTACIONAL",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Seleciona a explicação correta para o conceito «Localidade espacial».",
-  "options": [
-   "Tendência para aceder a endereços próximos dos utilizados recentemente.",
-   "Nível de cache normalmente mais próximo do núcleo e com acesso mais rápido.",
-   "Tendência para voltar a aceder a dados utilizados recentemente.",
-   "Organização de armazenamento por níveis de velocidade, capacidade e custo."
-  ],
-  "correct": 0,
-  "explanation": "«Localidade espacial»: Tendência para aceder a endereços próximos dos utilizados recentemente. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "02 — Sistema Computacional"
- },
- {
-  "id": "M023",
-  "type": "mcq",
-  "topic": "SISTEMA COMPUTACIONAL",
-  "difficulty": "dificil",
-  "priority": true,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «DMA»?",
-  "options": [
-   "Nível de cache normalmente mais próximo do núcleo e com acesso mais rápido.",
-   "Transferência direta entre dispositivo e memória sem o CPU copiar cada unidade de dados.",
-   "Canal de comunicação através do qual componentes do sistema trocam dados e sinais.",
-   "Hardware que comanda um periférico e fornece uma interface ao computador."
-  ],
-  "correct": 1,
-  "explanation": "«DMA»: Transferência direta entre dispositivo e memória sem o CPU copiar cada unidade de dados. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "02 — Sistema Computacional"
- },
- {
-  "id": "M024",
-  "type": "mcq",
-  "topic": "SISTEMA COMPUTACIONAL",
-  "difficulty": "facil",
-  "priority": true,
-  "question": "Qual é a definição adequada de «Interrupção de hardware»?",
-  "options": [
-   "Transferência direta entre dispositivo e memória sem o CPU copiar cada unidade de dados.",
-   "Notificação originada por um dispositivo ou controlador para chamar a atenção do CPU.",
-   "Armazenamento que conserva os dados mesmo depois de deixar de receber energia.",
-   "Software que comunica com o controlador e apresenta uma interface ao sistema operativo."
-  ],
-  "correct": 1,
-  "explanation": "«Interrupção de hardware»: Notificação originada por um dispositivo ou controlador para chamar a atenção do CPU. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "02 — Sistema Computacional"
- },
- {
-  "id": "M025",
-  "type": "mcq",
-  "topic": "SISTEMA COMPUTACIONAL",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Ao estudar sistema computacional, como deve ser entendido «Hierarquia de memória»?",
-  "options": [
-   "Sequência de busca, descodificação e execução de instruções pelo processador.",
-   "Transferência direta entre dispositivo e memória sem o CPU copiar cada unidade de dados.",
-   "Organização de armazenamento por níveis de velocidade, capacidade e custo.",
-   "Hardware que comanda um periférico e fornece uma interface ao computador."
-  ],
-  "correct": 2,
-  "explanation": "«Hierarquia de memória»: Organização de armazenamento por níveis de velocidade, capacidade e custo. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "02 — Sistema Computacional"
- },
- {
-  "id": "M026",
-  "type": "mcq",
-  "topic": "SISTEMA COMPUTACIONAL",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Qual das seguintes descrições corresponde a «Memória não volátil»?",
-  "options": [
-   "Sequência de busca, descodificação e execução de instruções pelo processador.",
-   "Nível de cache normalmente mais próximo do núcleo e com acesso mais rápido.",
-   "Armazenamento que conserva os dados mesmo depois de deixar de receber energia.",
-   "Transferência direta entre dispositivo e memória sem o CPU copiar cada unidade de dados."
-  ],
-  "correct": 2,
-  "explanation": "«Memória não volátil»: Armazenamento que conserva os dados mesmo depois de deixar de receber energia. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "02 — Sistema Computacional"
- },
- {
-  "id": "M027",
-  "type": "mcq",
-  "topic": "ORGANIZAÇÃO DOS SO",
-  "difficulty": "facil",
-  "priority": true,
-  "question": "Qual das seguintes descrições corresponde a «Núcleo monolítico»?",
-  "options": [
-   "Arquitetura em que muitos serviços do sistema operativo executam no espaço privilegiado.",
-   "Ambiente que apresenta hardware virtualizado a um sistema operativo convidado.",
-   "Software responsável por criar e gerir máquinas virtuais.",
-   "Separação de operações permitidas em função do modo de execução."
-  ],
-  "correct": 0,
-  "explanation": "«Núcleo monolítico»: Arquitetura em que muitos serviços do sistema operativo executam no espaço privilegiado. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "03 — Organização dos SO"
- },
- {
-  "id": "M028",
-  "type": "mcq",
-  "topic": "ORGANIZAÇÃO DOS SO",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Seleciona a explicação correta para o conceito «Microkernel».",
-  "options": [
-   "Modelo em que atrasos ocasionais são toleráveis, embora indesejáveis.",
-   "Arquitetura que mantém no núcleo um conjunto reduzido de mecanismos essenciais.",
-   "Sistema que disponibiliza o código-fonte sob condições de licença próprias.",
-   "Ambiente que apresenta hardware virtualizado a um sistema operativo convidado."
-  ],
-  "correct": 1,
-  "explanation": "«Microkernel»: Arquitetura que mantém no núcleo um conjunto reduzido de mecanismos essenciais. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "03 — Organização dos SO"
- },
- {
-  "id": "M029",
-  "type": "mcq",
-  "topic": "ORGANIZAÇÃO DOS SO",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «SO em camadas»?",
-  "options": [
-   "Ambiente que apresenta hardware virtualizado a um sistema operativo convidado.",
-   "Modelo em que falhar um prazo temporal constitui falha do sistema.",
-   "Organização de componentes em níveis com interfaces e responsabilidades distintas.",
-   "Arquitetura em que muitos serviços do sistema operativo executam no espaço privilegiado."
-  ],
-  "correct": 2,
-  "explanation": "«SO em camadas»: Organização de componentes em níveis com interfaces e responsabilidades distintas. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "03 — Organização dos SO"
- },
- {
-  "id": "M030",
-  "type": "mcq",
-  "topic": "ORGANIZAÇÃO DOS SO",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Qual é a definição adequada de «Módulo de kernel»?",
-  "options": [
-   "Sistema cujo funcionamento correto depende também do cumprimento de prazos.",
-   "Organização de componentes em níveis com interfaces e responsabilidades distintas.",
-   "Componente que pode acrescentar funcionalidades ao núcleo sem recompilar todo o sistema.",
-   "Modelo em que falhar um prazo temporal constitui falha do sistema."
-  ],
-  "correct": 2,
-  "explanation": "«Módulo de kernel»: Componente que pode acrescentar funcionalidades ao núcleo sem recompilar todo o sistema. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "03 — Organização dos SO"
- },
- {
-  "id": "M031",
-  "type": "mcq",
-  "topic": "ORGANIZAÇÃO DOS SO",
-  "difficulty": "dificil",
-  "priority": true,
-  "question": "Ao estudar organização dos so, como deve ser entendido «Máquina virtual»?",
-  "options": [
-   "Software responsável por criar e gerir máquinas virtuais.",
-   "Ambiente que apresenta hardware virtualizado a um sistema operativo convidado.",
-   "Arquitetura que mantém no núcleo um conjunto reduzido de mecanismos essenciais.",
-   "Modelo em que falhar um prazo temporal constitui falha do sistema."
-  ],
-  "correct": 1,
-  "explanation": "«Máquina virtual»: Ambiente que apresenta hardware virtualizado a um sistema operativo convidado. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "03 — Organização dos SO"
- },
- {
-  "id": "M032",
-  "type": "mcq",
-  "topic": "ORGANIZAÇÃO DOS SO",
-  "difficulty": "facil",
-  "priority": true,
-  "question": "Qual das seguintes descrições corresponde a «Hipervisor»?",
-  "options": [
-   "Ambiente que apresenta hardware virtualizado a um sistema operativo convidado.",
-   "Conjunto de funções que oferece às aplicações uma interface para serviços do sistema.",
-   "Software responsável por criar e gerir máquinas virtuais.",
-   "Componente que pode acrescentar funcionalidades ao núcleo sem recompilar todo o sistema."
-  ],
-  "correct": 2,
-  "explanation": "«Hipervisor»: Software responsável por criar e gerir máquinas virtuais. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "03 — Organização dos SO"
- },
- {
-  "id": "M033",
-  "type": "mcq",
-  "topic": "ORGANIZAÇÃO DOS SO",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Seleciona a explicação correta para o conceito «Sistema de tempo real».",
-  "options": [
-   "Componente que pode acrescentar funcionalidades ao núcleo sem recompilar todo o sistema.",
-   "Arquitetura que mantém no núcleo um conjunto reduzido de mecanismos essenciais.",
-   "Conjunto de funções que oferece às aplicações uma interface para serviços do sistema.",
-   "Sistema cujo funcionamento correto depende também do cumprimento de prazos."
-  ],
-  "correct": 3,
-  "explanation": "«Sistema de tempo real»: Sistema cujo funcionamento correto depende também do cumprimento de prazos. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "03 — Organização dos SO"
- },
- {
-  "id": "M034",
-  "type": "mcq",
-  "topic": "ORGANIZAÇÃO DOS SO",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Hard real-time»?",
-  "options": [
-   "Componente que pode acrescentar funcionalidades ao núcleo sem recompilar todo o sistema.",
-   "Sistema computacional integrado num equipamento para executar funções específicas.",
-   "Arquitetura em que muitos serviços do sistema operativo executam no espaço privilegiado.",
-   "Modelo em que falhar um prazo temporal constitui falha do sistema."
-  ],
-  "correct": 3,
-  "explanation": "«Hard real-time»: Modelo em que falhar um prazo temporal constitui falha do sistema. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "03 — Organização dos SO"
- },
- {
-  "id": "M035",
-  "type": "mcq",
-  "topic": "ORGANIZAÇÃO DOS SO",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Qual é a definição adequada de «Soft real-time»?",
-  "options": [
-   "Separação de operações permitidas em função do modo de execução.",
-   "Arquitetura que mantém no núcleo um conjunto reduzido de mecanismos essenciais.",
-   "Componente que pode acrescentar funcionalidades ao núcleo sem recompilar todo o sistema.",
-   "Modelo em que atrasos ocasionais são toleráveis, embora indesejáveis."
-  ],
-  "correct": 3,
-  "explanation": "«Soft real-time»: Modelo em que atrasos ocasionais são toleráveis, embora indesejáveis. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "03 — Organização dos SO"
- },
- {
-  "id": "M036",
-  "type": "mcq",
-  "topic": "ORGANIZAÇÃO DOS SO",
-  "difficulty": "dificil",
-  "priority": true,
-  "question": "Ao estudar organização dos so, como deve ser entendido «Sistema embebido»?",
-  "options": [
-   "Organização de componentes em níveis com interfaces e responsabilidades distintas.",
-   "Sistema computacional integrado num equipamento para executar funções específicas.",
-   "Sistema cujo funcionamento correto depende também do cumprimento de prazos.",
-   "Ambiente que apresenta hardware virtualizado a um sistema operativo convidado."
-  ],
-  "correct": 1,
-  "explanation": "«Sistema embebido»: Sistema computacional integrado num equipamento para executar funções específicas. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "03 — Organização dos SO"
- },
- {
-  "id": "M037",
-  "type": "mcq",
-  "topic": "ORGANIZAÇÃO DOS SO",
-  "difficulty": "facil",
-  "priority": true,
-  "question": "Qual das seguintes descrições corresponde a «Sistema aberto»?",
-  "options": [
-   "Conjunto de funções que oferece às aplicações uma interface para serviços do sistema.",
-   "Sistema cujo funcionamento correto depende também do cumprimento de prazos.",
-   "Sistema que disponibiliza o código-fonte sob condições de licença próprias.",
-   "Organização de componentes em níveis com interfaces e responsabilidades distintas."
-  ],
-  "correct": 2,
-  "explanation": "«Sistema aberto»: Sistema que disponibiliza o código-fonte sob condições de licença próprias. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "03 — Organização dos SO"
- },
- {
-  "id": "M038",
-  "type": "mcq",
-  "topic": "ORGANIZAÇÃO DOS SO",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Seleciona a explicação correta para o conceito «Biblioteca de sistema».",
-  "options": [
-   "Ambiente que apresenta hardware virtualizado a um sistema operativo convidado.",
-   "Conjunto de funções que oferece às aplicações uma interface para serviços do sistema.",
-   "Separação de operações permitidas em função do modo de execução.",
-   "Modelo em que atrasos ocasionais são toleráveis, embora indesejáveis."
-  ],
-  "correct": 1,
-  "explanation": "«Biblioteca de sistema»: Conjunto de funções que oferece às aplicações uma interface para serviços do sistema. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "03 — Organização dos SO"
- },
- {
-  "id": "M039",
-  "type": "mcq",
-  "topic": "ORGANIZAÇÃO DOS SO",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Proteção por privilégios»?",
-  "options": [
-   "Sistema computacional integrado num equipamento para executar funções específicas.",
-   "Separação de operações permitidas em função do modo de execução.",
-   "Sistema cujo funcionamento correto depende também do cumprimento de prazos.",
-   "Software responsável por criar e gerir máquinas virtuais."
-  ],
-  "correct": 1,
-  "explanation": "«Proteção por privilégios»: Separação de operações permitidas em função do modo de execução. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "03 — Organização dos SO"
- },
- {
-  "id": "M040",
-  "type": "mcq",
-  "topic": "PROCESSOS",
-  "difficulty": "facil",
-  "priority": false,
-  "question": "Seleciona a explicação correta para o conceito «Programa».",
-  "options": [
-   "Estado de processo cuja execução já terminou.",
-   "Operação de guardar o estado de uma tarefa e restaurar o estado de outra.",
-   "Entidade passiva que contém instruções, normalmente guardada num ficheiro.",
-   "Estado de processo que pode executar mas aguarda atribuição do CPU."
-  ],
-  "correct": 2,
-  "explanation": "«Programa»: Entidade passiva que contém instruções, normalmente guardada num ficheiro. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "04 — Processos"
- },
- {
-  "id": "M041",
-  "type": "mcq",
-  "topic": "PROCESSOS",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Processo»?",
-  "options": [
-   "Instância ativa de um programa, com estado e recursos de execução.",
-   "Alternância rápida entre tarefas que dá aparência de simultaneidade num único núcleo.",
-   "Entidade passiva que contém instruções, normalmente guardada num ficheiro.",
-   "Processo criado por outro processo, designado processo pai."
-  ],
-  "correct": 0,
-  "explanation": "«Processo»: Instância ativa de um programa, com estado e recursos de execução. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "04 — Processos"
- },
- {
-  "id": "M042",
-  "type": "mcq",
-  "topic": "PROCESSOS",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Qual é a definição adequada de «PCB»?",
-  "options": [
-   "Operação de guardar o estado de uma tarefa e restaurar o estado de outra.",
-   "Estrutura do SO com informação sobre o estado e o contexto de um processo.",
-   "Número que identifica uma tarefa ou processo no sistema.",
-   "Conjunto de endereços de memória que um processo pode referenciar."
-  ],
-  "correct": 1,
-  "explanation": "«PCB»: Estrutura do SO com informação sobre o estado e o contexto de um processo. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "04 — Processos"
- },
- {
-  "id": "M043",
-  "type": "mcq",
-  "topic": "PROCESSOS",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Ao estudar processos, como deve ser entendido «Estado ready»?",
-  "options": [
-   "Conjunto de endereços de memória que um processo pode referenciar.",
-   "Estado de processo cujas instruções estão a ser executadas pelo CPU.",
-   "Estado de processo que pode executar mas aguarda atribuição do CPU.",
-   "Estado de processo que aguarda a ocorrência de um evento."
-  ],
-  "correct": 2,
-  "explanation": "«Estado ready»: Estado de processo que pode executar mas aguarda atribuição do CPU. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "04 — Processos"
- },
- {
-  "id": "M044",
-  "type": "mcq",
-  "topic": "PROCESSOS",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "Qual das seguintes descrições corresponde a «Estado running»?",
-  "options": [
-   "Estado de processo cujas instruções estão a ser executadas pelo CPU.",
-   "Operação de guardar o estado de uma tarefa e restaurar o estado de outra.",
-   "Instância ativa de um programa, com estado e recursos de execução.",
-   "Estado de processo que aguarda a ocorrência de um evento."
-  ],
-  "correct": 0,
-  "explanation": "«Estado running»: Estado de processo cujas instruções estão a ser executadas pelo CPU. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "04 — Processos"
- },
- {
-  "id": "M045",
-  "type": "mcq",
-  "topic": "PROCESSOS",
-  "difficulty": "facil",
-  "priority": false,
-  "question": "Seleciona a explicação correta para o conceito «Estado blocked».",
-  "options": [
-   "Estado de processo cuja execução já terminou.",
-   "Processo criado por outro processo, designado processo pai.",
-   "Número que identifica uma tarefa ou processo no sistema.",
-   "Estado de processo que aguarda a ocorrência de um evento."
-  ],
-  "correct": 3,
-  "explanation": "«Estado blocked»: Estado de processo que aguarda a ocorrência de um evento. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "04 — Processos"
- },
- {
-  "id": "M046",
-  "type": "mcq",
-  "topic": "PROCESSOS",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Estado terminated»?",
-  "options": [
-   "Estado de processo cuja execução já terminou.",
-   "Número que identifica uma tarefa ou processo no sistema.",
-   "Componente que decide qual a tarefa pronta que deve executar a seguir.",
-   "Estado de processo que pode executar mas aguarda atribuição do CPU."
-  ],
-  "correct": 0,
-  "explanation": "«Estado terminated»: Estado de processo cuja execução já terminou. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "04 — Processos"
- },
- {
-  "id": "M047",
-  "type": "mcq",
-  "topic": "PROCESSOS",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Qual é a definição adequada de «Mudança de contexto»?",
-  "options": [
-   "Componente que decide qual a tarefa pronta que deve executar a seguir.",
-   "Processo criado por outro processo, designado processo pai.",
-   "Estado de processo cujas instruções estão a ser executadas pelo CPU.",
-   "Operação de guardar o estado de uma tarefa e restaurar o estado de outra."
-  ],
-  "correct": 3,
-  "explanation": "«Mudança de contexto»: Operação de guardar o estado de uma tarefa e restaurar o estado de outra. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "04 — Processos"
- },
- {
-  "id": "M048",
-  "type": "mcq",
-  "topic": "PROCESSOS",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Ao estudar processos, como deve ser entendido «Escalonador»?",
-  "options": [
-   "Operação de guardar o estado de uma tarefa e restaurar o estado de outra.",
-   "Número que identifica uma tarefa ou processo no sistema.",
-   "Componente que decide qual a tarefa pronta que deve executar a seguir.",
-   "Estado de processo cuja execução já terminou."
-  ],
-  "correct": 2,
-  "explanation": "«Escalonador»: Componente que decide qual a tarefa pronta que deve executar a seguir. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "04 — Processos"
- },
- {
-  "id": "M049",
-  "type": "mcq",
-  "topic": "PROCESSOS",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "Qual das seguintes descrições corresponde a «Pseudoconcorrência»?",
-  "options": [
-   "Conjunto de endereços de memória que um processo pode referenciar.",
-   "Estado de processo que aguarda a ocorrência de um evento.",
-   "Entidade passiva que contém instruções, normalmente guardada num ficheiro.",
-   "Alternância rápida entre tarefas que dá aparência de simultaneidade num único núcleo."
-  ],
-  "correct": 3,
-  "explanation": "«Pseudoconcorrência»: Alternância rápida entre tarefas que dá aparência de simultaneidade num único núcleo. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "04 — Processos"
- },
- {
-  "id": "M050",
-  "type": "mcq",
-  "topic": "PROCESSOS",
-  "difficulty": "facil",
-  "priority": false,
-  "question": "Seleciona a explicação correta para o conceito «Processo filho».",
-  "options": [
-   "Entidade passiva que contém instruções, normalmente guardada num ficheiro.",
-   "Estrutura do SO com informação sobre o estado e o contexto de um processo.",
-   "Processo criado por outro processo, designado processo pai.",
-   "Estado de processo cujas instruções estão a ser executadas pelo CPU."
-  ],
-  "correct": 2,
-  "explanation": "«Processo filho»: Processo criado por outro processo, designado processo pai. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "04 — Processos"
- },
- {
-  "id": "M051",
-  "type": "mcq",
-  "topic": "PROCESSOS",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «PID»?",
-  "options": [
-   "Estrutura do SO com informação sobre o estado e o contexto de um processo.",
-   "Número que identifica uma tarefa ou processo no sistema.",
-   "Estado de processo cuja execução já terminou.",
-   "Processo criado por outro processo, designado processo pai."
-  ],
-  "correct": 1,
-  "explanation": "«PID»: Número que identifica uma tarefa ou processo no sistema. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "04 — Processos"
- },
- {
-  "id": "M052",
-  "type": "mcq",
-  "topic": "PROCESSOS",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Qual é a definição adequada de «Espaço de endereçamento»?",
-  "options": [
-   "Instância ativa de um programa, com estado e recursos de execução.",
-   "Conjunto de endereços de memória que um processo pode referenciar.",
-   "Estado de processo cuja execução já terminou.",
-   "Entidade passiva que contém instruções, normalmente guardada num ficheiro."
-  ],
-  "correct": 1,
-  "explanation": "«Espaço de endereçamento»: Conjunto de endereços de memória que um processo pode referenciar. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "04 — Processos"
- },
- {
-  "id": "M053",
-  "type": "mcq",
-  "topic": "INTRODUÇÃO A C/POSIX",
-  "difficulty": "facil",
-  "priority": false,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «main()»?",
-  "options": [
-   "Ponto de entrada convencional da execução de um programa C.",
-   "Função que apresenta uma mensagem associada ao erro indicado por errno.",
-   "Opções do compilador que ativam avisos úteis sobre possíveis problemas no código.",
-   "Variável ou macro de acesso ao código de erro de operações do sistema."
-  ],
-  "correct": 0,
-  "explanation": "«main()»: Ponto de entrada convencional da execução de um programa C. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "05.1 — Introdução à programação em C"
- },
- {
-  "id": "M054",
-  "type": "mcq",
-  "topic": "INTRODUÇÃO A C/POSIX",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Qual é a definição adequada de «argc»?",
-  "options": [
-   "Número de argumentos recebidos por main, incluindo o nome do programa.",
-   "Ponto de entrada convencional da execução de um programa C.",
-   "Função que apresenta uma mensagem associada ao erro indicado por errno.",
-   "Variável ou macro de acesso ao código de erro de operações do sistema."
-  ],
-  "correct": 0,
-  "explanation": "«argc»: Número de argumentos recebidos por main, incluindo o nome do programa. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "05.1 — Introdução à programação em C"
- },
- {
-  "id": "M055",
-  "type": "mcq",
-  "topic": "INTRODUÇÃO A C/POSIX",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Ao estudar introdução a c/posix, como deve ser entendido «argv»?",
-  "options": [
-   "Variável ou macro de acesso ao código de erro de operações do sistema.",
-   "Vetor de strings com os argumentos da linha de comandos.",
-   "Indicação convencional de que o programa terminou com sucesso.",
-   "Ficheiro que agrupa declarações, macros e interfaces reutilizáveis em C."
-  ],
-  "correct": 1,
-  "explanation": "«argv»: Vetor de strings com os argumentos da linha de comandos. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "05.1 — Introdução à programação em C"
- },
- {
-  "id": "M056",
-  "type": "mcq",
-  "topic": "INTRODUÇÃO A C/POSIX",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Qual das seguintes descrições corresponde a «printf()»?",
-  "options": [
-   "Tipo inteiro com sinal usado frequentemente para valores devolvidos por read e write.",
-   "Função que apresenta uma mensagem associada ao erro indicado por errno.",
-   "Função de saída formatada para a saída padrão.",
-   "Inteiro usado por um processo para identificar uma entrada da sua tabela de ficheiros abertos."
-  ],
-  "correct": 2,
-  "explanation": "«printf()»: Função de saída formatada para a saída padrão. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "05.1 — Introdução à programação em C"
- },
- {
-  "id": "M057",
-  "type": "mcq",
-  "topic": "INTRODUÇÃO A C/POSIX",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "Seleciona a explicação correta para o conceito «perror()».",
-  "options": [
-   "Ponto de entrada convencional da execução de um programa C.",
-   "Tipo inteiro sem sinal adequado à representação de dimensões de objetos.",
-   "Ficheiro que agrupa declarações, macros e interfaces reutilizáveis em C.",
-   "Função que apresenta uma mensagem associada ao erro indicado por errno."
-  ],
-  "correct": 3,
-  "explanation": "«perror()»: Função que apresenta uma mensagem associada ao erro indicado por errno. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "05.1 — Introdução à programação em C"
- },
- {
-  "id": "M058",
-  "type": "mcq",
-  "topic": "INTRODUÇÃO A C/POSIX",
-  "difficulty": "facil",
-  "priority": false,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «errno»?",
-  "options": [
-   "Opções do compilador que ativam avisos úteis sobre possíveis problemas no código.",
-   "Variável ou macro de acesso ao código de erro de operações do sistema.",
-   "Número de argumentos recebidos por main, incluindo o nome do programa.",
-   "Ficheiro que agrupa declarações, macros e interfaces reutilizáveis em C."
-  ],
-  "correct": 1,
-  "explanation": "«errno»: Variável ou macro de acesso ao código de erro de operações do sistema. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "05.1 — Introdução à programação em C"
- },
- {
-  "id": "M059",
-  "type": "mcq",
-  "topic": "INTRODUÇÃO A C/POSIX",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Qual é a definição adequada de «Compilação com gcc»?",
-  "options": [
-   "Ponto de entrada convencional da execução de um programa C.",
-   "Processo de transformar código-fonte C num executável usando o compilador.",
-   "Ficheiro que agrupa declarações, macros e interfaces reutilizáveis em C.",
-   "Tipo inteiro com sinal usado frequentemente para valores devolvidos por read e write."
-  ],
-  "correct": 1,
-  "explanation": "«Compilação com gcc»: Processo de transformar código-fonte C num executável usando o compilador. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "05.1 — Introdução à programação em C"
- },
- {
-  "id": "M060",
-  "type": "mcq",
-  "topic": "INTRODUÇÃO A C/POSIX",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Ao estudar introdução a c/posix, como deve ser entendido «-Wall -Wextra»?",
-  "options": [
-   "Opções do compilador que ativam avisos úteis sobre possíveis problemas no código.",
-   "Inteiro usado por um processo para identificar uma entrada da sua tabela de ficheiros abertos.",
-   "Função que apresenta uma mensagem associada ao erro indicado por errno.",
-   "Processo de transformar código-fonte C num executável usando o compilador."
-  ],
-  "correct": 0,
-  "explanation": "«-Wall -Wextra»: Opções do compilador que ativam avisos úteis sobre possíveis problemas no código. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "05.1 — Introdução à programação em C"
- },
- {
-  "id": "M061",
-  "type": "mcq",
-  "topic": "INTRODUÇÃO A C/POSIX",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Qual das seguintes descrições corresponde a «return 0 em main»?",
-  "options": [
-   "Processo de transformar código-fonte C num executável usando o compilador.",
-   "Indicação convencional de que o programa terminou com sucesso.",
-   "Tipo inteiro com sinal usado frequentemente para valores devolvidos por read e write.",
-   "Vetor de strings com os argumentos da linha de comandos."
-  ],
-  "correct": 1,
-  "explanation": "«return 0 em main»: Indicação convencional de que o programa terminou com sucesso. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "05.1 — Introdução à programação em C"
- },
- {
-  "id": "M062",
-  "type": "mcq",
-  "topic": "INTRODUÇÃO A C/POSIX",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "Seleciona a explicação correta para o conceito «Descritor de ficheiro».",
-  "options": [
-   "Inteiro usado por um processo para identificar uma entrada da sua tabela de ficheiros abertos.",
-   "Função que apresenta uma mensagem associada ao erro indicado por errno.",
-   "Variável ou macro de acesso ao código de erro de operações do sistema.",
-   "Tipo inteiro sem sinal adequado à representação de dimensões de objetos."
-  ],
-  "correct": 0,
-  "explanation": "«Descritor de ficheiro»: Inteiro usado por um processo para identificar uma entrada da sua tabela de ficheiros abertos. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "05.1 — Introdução à programação em C"
- },
- {
-  "id": "M063",
-  "type": "mcq",
-  "topic": "INTRODUÇÃO A C/POSIX",
-  "difficulty": "facil",
-  "priority": false,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «ssize_t»?",
-  "options": [
-   "Processo de transformar código-fonte C num executável usando o compilador.",
-   "Ponto de entrada convencional da execução de um programa C.",
-   "Tipo inteiro com sinal usado frequentemente para valores devolvidos por read e write.",
-   "Ficheiro que agrupa declarações, macros e interfaces reutilizáveis em C."
-  ],
-  "correct": 2,
-  "explanation": "«ssize_t»: Tipo inteiro com sinal usado frequentemente para valores devolvidos por read e write. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "05.1 — Introdução à programação em C"
- },
- {
-  "id": "M064",
-  "type": "mcq",
-  "topic": "INTRODUÇÃO A C/POSIX",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Qual é a definição adequada de «size_t»?",
-  "options": [
-   "Número de argumentos recebidos por main, incluindo o nome do programa.",
-   "Função que apresenta uma mensagem associada ao erro indicado por errno.",
-   "Tipo inteiro sem sinal adequado à representação de dimensões de objetos.",
-   "Processo de transformar código-fonte C num executável usando o compilador."
-  ],
-  "correct": 2,
-  "explanation": "«size_t»: Tipo inteiro sem sinal adequado à representação de dimensões de objetos. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "05.1 — Introdução à programação em C"
- },
- {
-  "id": "M065",
-  "type": "mcq",
-  "topic": "INTRODUÇÃO A C/POSIX",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Ao estudar introdução a c/posix, como deve ser entendido «Cabeçalho .h»?",
-  "options": [
-   "Ponto de entrada convencional da execução de um programa C.",
-   "Ficheiro que agrupa declarações, macros e interfaces reutilizáveis em C.",
-   "Indicação convencional de que o programa terminou com sucesso.",
-   "Vetor de strings com os argumentos da linha de comandos."
-  ],
-  "correct": 1,
-  "explanation": "«Cabeçalho .h»: Ficheiro que agrupa declarações, macros e interfaces reutilizáveis em C. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "05.1 — Introdução à programação em C"
- },
- {
-  "id": "M066",
-  "type": "mcq",
-  "topic": "THREADS",
-  "difficulty": "facil",
-  "priority": false,
-  "question": "Ao estudar threads, como deve ser entendido «Thread»?",
-  "options": [
-   "Fluxo de execução dentro de um processo, com contador de programa e pilha próprios.",
-   "Thread gerida em espaço de utilizador, sem necessariamente ter escalonamento individual pelo núcleo.",
-   "Thread cujos recursos são recuperados automaticamente após terminar, sem join.",
-   "Função que espera pela terminação de uma thread juntável."
-  ],
-  "correct": 0,
-  "explanation": "«Thread»: Fluxo de execução dentro de um processo, com contador de programa e pilha próprios. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "05 — Threads"
- },
- {
-  "id": "M067",
-  "type": "mcq",
-  "topic": "THREADS",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Qual das seguintes descrições corresponde a «Pthreads»?",
-  "options": [
-   "Função que espera pela terminação de uma thread juntável.",
-   "Função que inicia a execução de uma nova thread.",
-   "Função que termina a thread que a invoca.",
-   "Interface POSIX para criar e gerir threads."
-  ],
-  "correct": 3,
-  "explanation": "«Pthreads»: Interface POSIX para criar e gerir threads. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "05 — Threads"
- },
- {
-  "id": "M068",
-  "type": "mcq",
-  "topic": "THREADS",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Seleciona a explicação correta para o conceito «pthread_create()».",
-  "options": [
-   "Função que inicia a execução de uma nova thread.",
-   "Função que termina a thread que a invoca.",
-   "Estado privado que inclui registos, contador de programa e pilha.",
-   "Thread conhecida e escalonada diretamente pelo núcleo."
-  ],
-  "correct": 0,
-  "explanation": "«pthread_create()»: Função que inicia a execução de uma nova thread. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "05 — Threads"
- },
- {
-  "id": "M069",
-  "type": "mcq",
-  "topic": "THREADS",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «pthread_join()»?",
-  "options": [
-   "Erro dependente da ordem de acessos concorrentes a dados comuns.",
-   "Função que termina a thread que a invoca.",
-   "Fluxo de execução dentro de um processo, com contador de programa e pilha próprios.",
-   "Função que espera pela terminação de uma thread juntável."
-  ],
-  "correct": 3,
-  "explanation": "«pthread_join()»: Função que espera pela terminação de uma thread juntável. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "05 — Threads"
- },
- {
-  "id": "M070",
-  "type": "mcq",
-  "topic": "THREADS",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "Qual é a definição adequada de «pthread_exit()»?",
-  "options": [
-   "Função que termina a thread que a invoca.",
-   "Área de memória própria de cada thread usada nas chamadas e variáveis automáticas.",
-   "Característica pela qual threads de um processo usam o mesmo espaço de endereços.",
-   "Execução simultânea de instruções em núcleos ou processadores distintos."
-  ],
-  "correct": 0,
-  "explanation": "«pthread_exit()»: Função que termina a thread que a invoca. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "05 — Threads"
- },
- {
-  "id": "M071",
-  "type": "mcq",
-  "topic": "THREADS",
-  "difficulty": "facil",
-  "priority": false,
-  "question": "Ao estudar threads, como deve ser entendido «Memória partilhada entre threads»?",
-  "options": [
-   "Erro dependente da ordem de acessos concorrentes a dados comuns.",
-   "Característica pela qual threads de um processo usam o mesmo espaço de endereços.",
-   "Função que espera pela terminação de uma thread juntável.",
-   "Área de memória própria de cada thread usada nas chamadas e variáveis automáticas."
-  ],
-  "correct": 1,
-  "explanation": "«Memória partilhada entre threads»: Característica pela qual threads de um processo usam o mesmo espaço de endereços. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "05 — Threads"
- },
- {
-  "id": "M072",
-  "type": "mcq",
-  "topic": "THREADS",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Qual das seguintes descrições corresponde a «Pilha por thread»?",
-  "options": [
-   "Função que inicia a execução de uma nova thread.",
-   "Área de memória própria de cada thread usada nas chamadas e variáveis automáticas.",
-   "Fluxo de execução dentro de um processo, com contador de programa e pilha próprios.",
-   "Função que termina a thread que a invoca."
-  ],
-  "correct": 1,
-  "explanation": "«Pilha por thread»: Área de memória própria de cada thread usada nas chamadas e variáveis automáticas. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "05 — Threads"
- },
- {
-  "id": "M073",
-  "type": "mcq",
-  "topic": "THREADS",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Seleciona a explicação correta para o conceito «Kernel thread».",
-  "options": [
-   "Thread cujos recursos são recuperados automaticamente após terminar, sem join.",
-   "Interface POSIX para criar e gerir threads.",
-   "Característica pela qual threads de um processo usam o mesmo espaço de endereços.",
-   "Thread conhecida e escalonada diretamente pelo núcleo."
-  ],
-  "correct": 3,
-  "explanation": "«Kernel thread»: Thread conhecida e escalonada diretamente pelo núcleo. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "05 — Threads"
- },
- {
-  "id": "M074",
-  "type": "mcq",
-  "topic": "THREADS",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «User thread»?",
-  "options": [
-   "Thread conhecida e escalonada diretamente pelo núcleo.",
-   "Característica pela qual threads de um processo usam o mesmo espaço de endereços.",
-   "Interface POSIX para criar e gerir threads.",
-   "Thread gerida em espaço de utilizador, sem necessariamente ter escalonamento individual pelo núcleo."
-  ],
-  "correct": 3,
-  "explanation": "«User thread»: Thread gerida em espaço de utilizador, sem necessariamente ter escalonamento individual pelo núcleo. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "05 — Threads"
- },
- {
-  "id": "M075",
-  "type": "mcq",
-  "topic": "THREADS",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "Qual é a definição adequada de «Paralelismo real»?",
-  "options": [
-   "Fluxo de execução dentro de um processo, com contador de programa e pilha próprios.",
-   "Estado privado que inclui registos, contador de programa e pilha.",
-   "Execução simultânea de instruções em núcleos ou processadores distintos.",
-   "Função que inicia a execução de uma nova thread."
-  ],
-  "correct": 2,
-  "explanation": "«Paralelismo real»: Execução simultânea de instruções em núcleos ou processadores distintos. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "05 — Threads"
- },
- {
-  "id": "M076",
-  "type": "mcq",
-  "topic": "THREADS",
-  "difficulty": "facil",
-  "priority": false,
-  "question": "Ao estudar threads, como deve ser entendido «Condição de corrida entre threads»?",
-  "options": [
-   "Interface POSIX para criar e gerir threads.",
-   "Erro dependente da ordem de acessos concorrentes a dados comuns.",
-   "Estado privado que inclui registos, contador de programa e pilha.",
-   "Execução simultânea de instruções em núcleos ou processadores distintos."
-  ],
-  "correct": 1,
-  "explanation": "«Condição de corrida entre threads»: Erro dependente da ordem de acessos concorrentes a dados comuns. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "05 — Threads"
- },
- {
-  "id": "M077",
-  "type": "mcq",
-  "topic": "THREADS",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Qual das seguintes descrições corresponde a «Thread detached»?",
-  "options": [
-   "Thread cujos recursos são recuperados automaticamente após terminar, sem join.",
-   "Estado privado que inclui registos, contador de programa e pilha.",
-   "Função que inicia a execução de uma nova thread.",
-   "Thread gerida em espaço de utilizador, sem necessariamente ter escalonamento individual pelo núcleo."
-  ],
-  "correct": 0,
-  "explanation": "«Thread detached»: Thread cujos recursos são recuperados automaticamente após terminar, sem join. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "05 — Threads"
- },
- {
-  "id": "M078",
-  "type": "mcq",
-  "topic": "THREADS",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Seleciona a explicação correta para o conceito «Contexto de thread».",
-  "options": [
-   "Thread cujos recursos são recuperados automaticamente após terminar, sem join.",
-   "Estado privado que inclui registos, contador de programa e pilha.",
-   "Erro dependente da ordem de acessos concorrentes a dados comuns.",
-   "Função que termina a thread que a invoca."
-  ],
-  "correct": 1,
-  "explanation": "«Contexto de thread»: Estado privado que inclui registos, contador de programa e pilha. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "05 — Threads"
- },
- {
-  "id": "M079",
-  "type": "mcq",
-  "topic": "CONCORRÊNCIA",
-  "difficulty": "facil",
-  "priority": false,
-  "question": "Ao estudar concorrência, como deve ser entendido «IPC»?",
-  "options": [
-   "Situação em que o resultado depende da ordem imprevisível de operações concorrentes.",
-   "Instrução atómica que pode ser usada na implementação de exclusão mútua.",
-   "Espera por uma condição através de verificações repetidas que consomem CPU.",
-   "Mecanismos que permitem aos processos trocar dados e coordenar ações."
-  ],
-  "correct": 3,
-  "explanation": "«IPC»: Mecanismos que permitem aos processos trocar dados e coordenar ações. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "06 — Concorrência"
- },
- {
-  "id": "M080",
-  "type": "mcq",
-  "topic": "CONCORRÊNCIA",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Qual das seguintes descrições corresponde a «Memória partilhada»?",
-  "options": [
-   "Região acessível por mais de um processo para comunicação de dados.",
-   "Bloqueio permanente de tarefas que aguardam condições ou recursos uns dos outros.",
-   "Mecanismos que permitem aos processos trocar dados e coordenar ações.",
-   "Espera por uma condição através de verificações repetidas que consomem CPU."
-  ],
-  "correct": 0,
-  "explanation": "«Memória partilhada»: Região acessível por mais de um processo para comunicação de dados. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "06 — Concorrência"
- },
- {
-  "id": "M081",
-  "type": "mcq",
-  "topic": "CONCORRÊNCIA",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Seleciona a explicação correta para o conceito «Troca de mensagens».",
-  "options": [
-   "Modelo de comunicação em que os participantes enviam e recebem mensagens.",
-   "Bloqueio permanente de tarefas que aguardam condições ou recursos uns dos outros.",
-   "Trecho de código que manipula recursos partilhados e requer coordenação.",
-   "Propriedade de que uma decisão de entrada numa região crítica livre não é adiada indefinidamente."
-  ],
-  "correct": 0,
-  "explanation": "«Troca de mensagens»: Modelo de comunicação em que os participantes enviam e recebem mensagens. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "06 — Concorrência"
- },
- {
-  "id": "M082",
-  "type": "mcq",
-  "topic": "CONCORRÊNCIA",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Race condition»?",
-  "options": [
-   "Espera por uma condição através de verificações repetidas que consomem CPU.",
-   "Trecho de código que manipula recursos partilhados e requer coordenação.",
-   "Situação em que o resultado depende da ordem imprevisível de operações concorrentes.",
-   "Região acessível por mais de um processo para comunicação de dados."
-  ],
-  "correct": 2,
-  "explanation": "«Race condition»: Situação em que o resultado depende da ordem imprevisível de operações concorrentes. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "06 — Concorrência"
- },
- {
-  "id": "M083",
-  "type": "mcq",
-  "topic": "CONCORRÊNCIA",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "Qual é a definição adequada de «Secção crítica»?",
-  "options": [
-   "Trecho de código que manipula recursos partilhados e requer coordenação.",
-   "Espera indefinida de uma tarefa porque outras continuam a ser favorecidas.",
-   "Propriedade de que uma decisão de entrada numa região crítica livre não é adiada indefinidamente.",
-   "Situação em que o resultado depende da ordem imprevisível de operações concorrentes."
-  ],
-  "correct": 0,
-  "explanation": "«Secção crítica»: Trecho de código que manipula recursos partilhados e requer coordenação. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "06 — Concorrência"
- },
- {
-  "id": "M084",
-  "type": "mcq",
-  "topic": "CONCORRÊNCIA",
-  "difficulty": "facil",
-  "priority": false,
-  "question": "Ao estudar concorrência, como deve ser entendido «Exclusão mútua»?",
-  "options": [
-   "Espera indefinida de uma tarefa porque outras continuam a ser favorecidas.",
-   "Propriedade que impede entradas simultâneas incompatíveis numa secção crítica.",
-   "Espera por uma condição através de verificações repetidas que consomem CPU.",
-   "Mecanismos que permitem aos processos trocar dados e coordenar ações."
-  ],
-  "correct": 1,
-  "explanation": "«Exclusão mútua»: Propriedade que impede entradas simultâneas incompatíveis numa secção crítica. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "06 — Concorrência"
- },
- {
-  "id": "M085",
-  "type": "mcq",
-  "topic": "CONCORRÊNCIA",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Qual das seguintes descrições corresponde a «Busy waiting»?",
-  "options": [
-   "Espera por uma condição através de verificações repetidas que consomem CPU.",
-   "Propriedade de uma operação ser observada como indivisível perante concorrência.",
-   "Propriedade que impede entradas simultâneas incompatíveis numa secção crítica.",
-   "Espera indefinida de uma tarefa porque outras continuam a ser favorecidas."
-  ],
-  "correct": 0,
-  "explanation": "«Busy waiting»: Espera por uma condição através de verificações repetidas que consomem CPU. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "06 — Concorrência"
- },
- {
-  "id": "M086",
-  "type": "mcq",
-  "topic": "CONCORRÊNCIA",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Seleciona a explicação correta para o conceito «Starvation».",
-  "options": [
-   "Região acessível por mais de um processo para comunicação de dados.",
-   "Espera indefinida de uma tarefa porque outras continuam a ser favorecidas.",
-   "Espera por uma condição através de verificações repetidas que consomem CPU.",
-   "Propriedade de que uma decisão de entrada numa região crítica livre não é adiada indefinidamente."
-  ],
-  "correct": 1,
-  "explanation": "«Starvation»: Espera indefinida de uma tarefa porque outras continuam a ser favorecidas. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "06 — Concorrência"
- },
- {
-  "id": "M087",
-  "type": "mcq",
-  "topic": "CONCORRÊNCIA",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Deadlock»?",
-  "options": [
-   "Espera indefinida de uma tarefa porque outras continuam a ser favorecidas.",
-   "Trecho de código que manipula recursos partilhados e requer coordenação.",
-   "Instrução atómica que pode ser usada na implementação de exclusão mútua.",
-   "Bloqueio permanente de tarefas que aguardam condições ou recursos uns dos outros."
-  ],
-  "correct": 3,
-  "explanation": "«Deadlock»: Bloqueio permanente de tarefas que aguardam condições ou recursos uns dos outros. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "06 — Concorrência"
- },
- {
-  "id": "M088",
-  "type": "mcq",
-  "topic": "CONCORRÊNCIA",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "Qual é a definição adequada de «Progresso»?",
-  "options": [
-   "Propriedade de que uma decisão de entrada numa região crítica livre não é adiada indefinidamente.",
-   "Propriedade que impede entradas simultâneas incompatíveis numa secção crítica.",
-   "Situação em que o resultado depende da ordem imprevisível de operações concorrentes.",
-   "Espera indefinida de uma tarefa porque outras continuam a ser favorecidas."
-  ],
-  "correct": 0,
-  "explanation": "«Progresso»: Propriedade de que uma decisão de entrada numa região crítica livre não é adiada indefinidamente. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "06 — Concorrência"
- },
- {
-  "id": "M089",
-  "type": "mcq",
-  "topic": "CONCORRÊNCIA",
-  "difficulty": "facil",
-  "priority": false,
-  "question": "Ao estudar concorrência, como deve ser entendido «Espera limitada»?",
-  "options": [
-   "Região acessível por mais de um processo para comunicação de dados.",
-   "Instrução atómica que pode ser usada na implementação de exclusão mútua.",
-   "Trecho de código que manipula recursos partilhados e requer coordenação.",
-   "Propriedade de existir um limite para as ultrapassagens antes de uma tarefa entrar na região crítica."
-  ],
-  "correct": 3,
-  "explanation": "«Espera limitada»: Propriedade de existir um limite para as ultrapassagens antes de uma tarefa entrar na região crítica. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "06 — Concorrência"
- },
- {
-  "id": "M090",
-  "type": "mcq",
-  "topic": "CONCORRÊNCIA",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Qual das seguintes descrições corresponde a «Atomicidade»?",
-  "options": [
-   "Situação em que o resultado depende da ordem imprevisível de operações concorrentes.",
-   "Propriedade de existir um limite para as ultrapassagens antes de uma tarefa entrar na região crítica.",
-   "Propriedade de uma operação ser observada como indivisível perante concorrência.",
-   "Bloqueio permanente de tarefas que aguardam condições ou recursos uns dos outros."
-  ],
-  "correct": 2,
-  "explanation": "«Atomicidade»: Propriedade de uma operação ser observada como indivisível perante concorrência. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "06 — Concorrência"
- },
- {
-  "id": "M091",
-  "type": "mcq",
-  "topic": "CONCORRÊNCIA",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Seleciona a explicação correta para o conceito «Operação test-and-set».",
-  "options": [
-   "Modelo de comunicação em que os participantes enviam e recebem mensagens.",
-   "Bloqueio permanente de tarefas que aguardam condições ou recursos uns dos outros.",
-   "Espera por uma condição através de verificações repetidas que consomem CPU.",
-   "Instrução atómica que pode ser usada na implementação de exclusão mútua."
-  ],
-  "correct": 3,
-  "explanation": "«Operação test-and-set»: Instrução atómica que pode ser usada na implementação de exclusão mútua. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "06 — Concorrência"
- },
- {
-  "id": "M092",
-  "type": "mcq",
-  "topic": "SINCRONIZAÇÃO",
-  "difficulty": "facil",
-  "priority": true,
-  "question": "Qual das seguintes descrições corresponde a «Semáforo»?",
-  "options": [
-   "Semáforo que permite representar várias unidades disponíveis de um recurso.",
-   "Ponto de sincronização onde todas as tarefas do grupo devem chegar antes de avançarem.",
-   "Semáforo cujo estado útil se limita habitualmente a zero ou um.",
-   "Objeto de sincronização com contador e operações atómicas de espera e sinalização."
-  ],
-  "correct": 3,
-  "explanation": "«Semáforo»: Objeto de sincronização com contador e operações atómicas de espera e sinalização. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "07 — Sincronização"
- },
- {
-  "id": "M093",
-  "type": "mcq",
-  "topic": "SINCRONIZAÇÃO",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Seleciona a explicação correta para o conceito «sem_wait()».",
-  "options": [
-   "Problema de sincronização entre quem acrescenta dados a um buffer e quem os retira.",
-   "Problema de coordenação entre leituras simultâneas e modificações exclusivas.",
-   "Operação que decrementa o semáforo quando possível ou bloqueia à espera de disponibilidade.",
-   "Semáforo que permite representar várias unidades disponíveis de um recurso."
-  ],
-  "correct": 2,
-  "explanation": "«sem_wait()»: Operação que decrementa o semáforo quando possível ou bloqueia à espera de disponibilidade. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "07 — Sincronização"
- },
- {
-  "id": "M094",
-  "type": "mcq",
-  "topic": "SINCRONIZAÇÃO",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «sem_post()»?",
-  "options": [
-   "Semáforo cujo estado útil se limita habitualmente a zero ou um.",
-   "Operação que incrementa ou assinala o semáforo, podendo desbloquear uma tarefa.",
-   "Condição de deadlock em que tarefas formam um ciclo de dependências por recursos.",
-   "Problema de coordenação entre leituras simultâneas e modificações exclusivas."
-  ],
-  "correct": 1,
-  "explanation": "«sem_post()»: Operação que incrementa ou assinala o semáforo, podendo desbloquear uma tarefa. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "07 — Sincronização"
- },
- {
-  "id": "M095",
-  "type": "mcq",
-  "topic": "SINCRONIZAÇÃO",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Qual é a definição adequada de «Semáforo binário»?",
-  "options": [
-   "Semáforo cujo estado útil se limita habitualmente a zero ou um.",
-   "Problema de coordenação entre leituras simultâneas e modificações exclusivas.",
-   "Padrão em que duas tarefas se sincronizam antes de prosseguirem além de certos pontos.",
-   "Configuração útil para sinalização quando uma tarefa deve esperar por um evento futuro."
-  ],
-  "correct": 0,
-  "explanation": "«Semáforo binário»: Semáforo cujo estado útil se limita habitualmente a zero ou um. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "07 — Sincronização"
- },
- {
-  "id": "M096",
-  "type": "mcq",
-  "topic": "SINCRONIZAÇÃO",
-  "difficulty": "dificil",
-  "priority": true,
-  "question": "Ao estudar sincronização, como deve ser entendido «Semáforo contador»?",
-  "options": [
-   "Operação que incrementa ou assinala o semáforo, podendo desbloquear uma tarefa.",
-   "Semáforo que permite representar várias unidades disponíveis de um recurso.",
-   "Problema de coordenação entre leituras simultâneas e modificações exclusivas.",
-   "Ponto de sincronização onde todas as tarefas do grupo devem chegar antes de avançarem."
-  ],
-  "correct": 1,
-  "explanation": "«Semáforo contador»: Semáforo que permite representar várias unidades disponíveis de um recurso. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "07 — Sincronização"
- },
- {
-  "id": "M097",
-  "type": "mcq",
-  "topic": "SINCRONIZAÇÃO",
-  "difficulty": "facil",
-  "priority": true,
-  "question": "Qual das seguintes descrições corresponde a «Mutex»?",
-  "options": [
-   "Semáforo que permite representar várias unidades disponíveis de um recurso.",
-   "Mecanismo de exclusão mútua para proteger uma região crítica.",
-   "Condição de deadlock em que tarefas formam um ciclo de dependências por recursos.",
-   "Operação que decrementa o semáforo quando possível ou bloqueia à espera de disponibilidade."
-  ],
-  "correct": 1,
-  "explanation": "«Mutex»: Mecanismo de exclusão mútua para proteger uma região crítica. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "07 — Sincronização"
- },
- {
-  "id": "M098",
-  "type": "mcq",
-  "topic": "SINCRONIZAÇÃO",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Seleciona a explicação correta para o conceito «Rendezvous».",
-  "options": [
-   "Configuração útil para sinalização quando uma tarefa deve esperar por um evento futuro.",
-   "Operação que decrementa o semáforo quando possível ou bloqueia à espera de disponibilidade.",
-   "Padrão em que duas tarefas se sincronizam antes de prosseguirem além de certos pontos.",
-   "Mecanismo de exclusão mútua para proteger uma região crítica."
-  ],
-  "correct": 2,
-  "explanation": "«Rendezvous»: Padrão em que duas tarefas se sincronizam antes de prosseguirem além de certos pontos. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "07 — Sincronização"
- },
- {
-  "id": "M099",
-  "type": "mcq",
-  "topic": "SINCRONIZAÇÃO",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Barreira»?",
-  "options": [
-   "Operação que decrementa o semáforo quando possível ou bloqueia à espera de disponibilidade.",
-   "Condição de deadlock em que tarefas formam um ciclo de dependências por recursos.",
-   "Semáforo cujo estado útil se limita habitualmente a zero ou um.",
-   "Ponto de sincronização onde todas as tarefas do grupo devem chegar antes de avançarem."
-  ],
-  "correct": 3,
-  "explanation": "«Barreira»: Ponto de sincronização onde todas as tarefas do grupo devem chegar antes de avançarem. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "07 — Sincronização"
- },
- {
-  "id": "M100",
-  "type": "mcq",
-  "topic": "SINCRONIZAÇÃO",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Qual é a definição adequada de «Produtor-consumidor»?",
-  "options": [
-   "Semáforo cujo estado útil se limita habitualmente a zero ou um.",
-   "Operação que incrementa ou assinala o semáforo, podendo desbloquear uma tarefa.",
-   "Objeto de sincronização com contador e operações atómicas de espera e sinalização.",
-   "Problema de sincronização entre quem acrescenta dados a um buffer e quem os retira."
-  ],
-  "correct": 3,
-  "explanation": "«Produtor-consumidor»: Problema de sincronização entre quem acrescenta dados a um buffer e quem os retira. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "07 — Sincronização"
- },
- {
-  "id": "M101",
-  "type": "mcq",
-  "topic": "SINCRONIZAÇÃO",
-  "difficulty": "dificil",
-  "priority": true,
-  "question": "Ao estudar sincronização, como deve ser entendido «Leitores-escritores»?",
-  "options": [
-   "Semáforo que permite representar várias unidades disponíveis de um recurso.",
-   "Configuração útil para sinalização quando uma tarefa deve esperar por um evento futuro.",
-   "Problema de coordenação entre leituras simultâneas e modificações exclusivas.",
-   "Problema de sincronização entre quem acrescenta dados a um buffer e quem os retira."
-  ],
-  "correct": 2,
-  "explanation": "«Leitores-escritores»: Problema de coordenação entre leituras simultâneas e modificações exclusivas. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "07 — Sincronização"
- },
- {
-  "id": "M102",
-  "type": "mcq",
-  "topic": "SINCRONIZAÇÃO",
-  "difficulty": "facil",
-  "priority": true,
-  "question": "Qual das seguintes descrições corresponde a «Inversão de prioridades»?",
-  "options": [
-   "Situação em que uma tarefa prioritária espera por recurso detido por outra menos prioritária.",
-   "Objeto de sincronização com contador e operações atómicas de espera e sinalização.",
-   "Problema de coordenação entre leituras simultâneas e modificações exclusivas.",
-   "Padrão em que duas tarefas se sincronizam antes de prosseguirem além de certos pontos."
-  ],
-  "correct": 0,
-  "explanation": "«Inversão de prioridades»: Situação em que uma tarefa prioritária espera por recurso detido por outra menos prioritária. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "07 — Sincronização"
- },
- {
-  "id": "M103",
-  "type": "mcq",
-  "topic": "SINCRONIZAÇÃO",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Seleciona a explicação correta para o conceito «Espera circular».",
-  "options": [
-   "Condição de deadlock em que tarefas formam um ciclo de dependências por recursos.",
-   "Semáforo cujo estado útil se limita habitualmente a zero ou um.",
-   "Mecanismo de exclusão mútua para proteger uma região crítica.",
-   "Operação que incrementa ou assinala o semáforo, podendo desbloquear uma tarefa."
-  ],
-  "correct": 0,
-  "explanation": "«Espera circular»: Condição de deadlock em que tarefas formam um ciclo de dependências por recursos. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "07 — Sincronização"
- },
- {
-  "id": "M104",
-  "type": "mcq",
-  "topic": "SINCRONIZAÇÃO",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Inicialização de semáforo a zero»?",
-  "options": [
-   "Padrão em que duas tarefas se sincronizam antes de prosseguirem além de certos pontos.",
-   "Configuração útil para sinalização quando uma tarefa deve esperar por um evento futuro.",
-   "Problema de sincronização entre quem acrescenta dados a um buffer e quem os retira.",
-   "Condição de deadlock em que tarefas formam um ciclo de dependências por recursos."
-  ],
-  "correct": 1,
-  "explanation": "«Inicialização de semáforo a zero»: Configuração útil para sinalização quando uma tarefa deve esperar por um evento futuro. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "07 — Sincronização"
- },
- {
-  "id": "M105",
-  "type": "mcq",
-  "topic": "MONITORES",
-  "difficulty": "facil",
-  "priority": false,
-  "question": "Seleciona a explicação correta para o conceito «Monitor».",
-  "options": [
-   "Problema clássico que modela um prestador de serviço, clientes e espera limitada.",
-   "Operação que avisa uma tarefa que aguarda numa variável de condição.",
-   "Estrutura com capacidade fixa que exige coordenação entre produção e consumo.",
-   "Abstração que encapsula estado partilhado e procedimentos protegidos por exclusão mútua."
-  ],
-  "correct": 3,
-  "explanation": "«Monitor»: Abstração que encapsula estado partilhado e procedimentos protegidos por exclusão mútua. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "08 — Monitores"
- },
- {
-  "id": "M106",
-  "type": "mcq",
-  "topic": "MONITORES",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Variável de condição»?",
-  "options": [
-   "Prática necessária porque a condição pode ter mudado quando a tarefa retoma.",
-   "Operação que avisa uma tarefa que aguarda numa variável de condição.",
-   "Mecanismo para esperar até que um estado relevante possa ser satisfeito.",
-   "Abstração que encapsula estado partilhado e procedimentos protegidos por exclusão mútua."
-  ],
-  "correct": 2,
-  "explanation": "«Variável de condição»: Mecanismo para esperar até que um estado relevante possa ser satisfeito. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "08 — Monitores"
- },
- {
-  "id": "M107",
-  "type": "mcq",
-  "topic": "MONITORES",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Qual é a definição adequada de «condition.wait()»?",
-  "options": [
-   "Operação que coloca a tarefa em espera e liberta temporariamente o acesso ao monitor.",
-   "Garantia de que somente uma thread executa procedimentos protegidos de cada vez.",
-   "Variante em que a tarefa acordada compete novamente pelo monitor antes de continuar.",
-   "Construção associada a synchronized e aos mecanismos wait/notify."
-  ],
-  "correct": 0,
-  "explanation": "«condition.wait()»: Operação que coloca a tarefa em espera e liberta temporariamente o acesso ao monitor. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "08 — Monitores"
- },
- {
-  "id": "M108",
-  "type": "mcq",
-  "topic": "MONITORES",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Ao estudar monitores, como deve ser entendido «condition.signal()»?",
-  "options": [
-   "Operação que avisa uma tarefa que aguarda numa variável de condição.",
-   "Variante em que a tarefa acordada compete novamente pelo monitor antes de continuar.",
-   "Variante em que uma sinalização transfere imediatamente o controlo para a tarefa acordada.",
-   "Situação que se evita mantendo o estado da condição explicitamente e verificando-o num ciclo."
-  ],
-  "correct": 0,
-  "explanation": "«condition.signal()»: Operação que avisa uma tarefa que aguarda numa variável de condição. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "08 — Monitores"
- },
- {
-  "id": "M109",
-  "type": "mcq",
-  "topic": "MONITORES",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "Qual das seguintes descrições corresponde a «Reverificar condição após wait»?",
-  "options": [
-   "Variante em que a tarefa acordada compete novamente pelo monitor antes de continuar.",
-   "Variante em que uma sinalização transfere imediatamente o controlo para a tarefa acordada.",
-   "Abstração que encapsula estado partilhado e procedimentos protegidos por exclusão mútua.",
-   "Prática necessária porque a condição pode ter mudado quando a tarefa retoma."
-  ],
-  "correct": 3,
-  "explanation": "«Reverificar condição após wait»: Prática necessária porque a condição pode ter mudado quando a tarefa retoma. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "08 — Monitores"
- },
- {
-  "id": "M110",
-  "type": "mcq",
-  "topic": "MONITORES",
-  "difficulty": "facil",
-  "priority": false,
-  "question": "Seleciona a explicação correta para o conceito «Mesa dos filósofos».",
-  "options": [
-   "Problema clássico que modela um prestador de serviço, clientes e espera limitada.",
-   "Prática necessária porque a condição pode ter mudado quando a tarefa retoma.",
-   "Problema clássico de sincronização que ilustra bloqueios na obtenção de recursos.",
-   "Variante em que a tarefa acordada compete novamente pelo monitor antes de continuar."
-  ],
-  "correct": 2,
-  "explanation": "«Mesa dos filósofos»: Problema clássico de sincronização que ilustra bloqueios na obtenção de recursos. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "08 — Monitores"
- },
- {
-  "id": "M111",
-  "type": "mcq",
-  "topic": "MONITORES",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Barbeiro adormecido»?",
-  "options": [
-   "Mecanismo para esperar até que um estado relevante possa ser satisfeito.",
-   "Situação que se evita mantendo o estado da condição explicitamente e verificando-o num ciclo.",
-   "Problema clássico que modela um prestador de serviço, clientes e espera limitada.",
-   "Problema clássico de sincronização que ilustra bloqueios na obtenção de recursos."
-  ],
-  "correct": 2,
-  "explanation": "«Barbeiro adormecido»: Problema clássico que modela um prestador de serviço, clientes e espera limitada. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "08 — Monitores"
- },
- {
-  "id": "M112",
-  "type": "mcq",
-  "topic": "MONITORES",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Qual é a definição adequada de «Buffer limitado»?",
-  "options": [
-   "Mecanismo para esperar até que um estado relevante possa ser satisfeito.",
-   "Abstração que encapsula estado partilhado e procedimentos protegidos por exclusão mútua.",
-   "Variante em que a tarefa acordada compete novamente pelo monitor antes de continuar.",
-   "Estrutura com capacidade fixa que exige coordenação entre produção e consumo."
-  ],
-  "correct": 3,
-  "explanation": "«Buffer limitado»: Estrutura com capacidade fixa que exige coordenação entre produção e consumo. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "08 — Monitores"
- },
- {
-  "id": "M113",
-  "type": "mcq",
-  "topic": "MONITORES",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Ao estudar monitores, como deve ser entendido «Semântica Mesa»?",
-  "options": [
-   "Prática necessária porque a condição pode ter mudado quando a tarefa retoma.",
-   "Problema clássico que modela um prestador de serviço, clientes e espera limitada.",
-   "Abstração que encapsula estado partilhado e procedimentos protegidos por exclusão mútua.",
-   "Variante em que a tarefa acordada compete novamente pelo monitor antes de continuar."
-  ],
-  "correct": 3,
-  "explanation": "«Semântica Mesa»: Variante em que a tarefa acordada compete novamente pelo monitor antes de continuar. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "08 — Monitores"
- },
- {
-  "id": "M114",
-  "type": "mcq",
-  "topic": "MONITORES",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "Qual das seguintes descrições corresponde a «Semântica Hoare»?",
-  "options": [
-   "Operação que avisa uma tarefa que aguarda numa variável de condição.",
-   "Garantia de que somente uma thread executa procedimentos protegidos de cada vez.",
-   "Estrutura com capacidade fixa que exige coordenação entre produção e consumo.",
-   "Variante em que uma sinalização transfere imediatamente o controlo para a tarefa acordada."
-  ],
-  "correct": 3,
-  "explanation": "«Semântica Hoare»: Variante em que uma sinalização transfere imediatamente o controlo para a tarefa acordada. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "08 — Monitores"
- },
- {
-  "id": "M115",
-  "type": "mcq",
-  "topic": "MONITORES",
-  "difficulty": "facil",
-  "priority": false,
-  "question": "Seleciona a explicação correta para o conceito «Monitor Java».",
-  "options": [
-   "Garantia de que somente uma thread executa procedimentos protegidos de cada vez.",
-   "Construção associada a synchronized e aos mecanismos wait/notify.",
-   "Mecanismo para esperar até que um estado relevante possa ser satisfeito.",
-   "Problema clássico de sincronização que ilustra bloqueios na obtenção de recursos."
-  ],
-  "correct": 1,
-  "explanation": "«Monitor Java»: Construção associada a synchronized e aos mecanismos wait/notify. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "08 — Monitores"
- },
- {
-  "id": "M116",
-  "type": "mcq",
-  "topic": "MONITORES",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Sinalização perdida»?",
-  "options": [
-   "Operação que avisa uma tarefa que aguarda numa variável de condição.",
-   "Variante em que uma sinalização transfere imediatamente o controlo para a tarefa acordada.",
-   "Garantia de que somente uma thread executa procedimentos protegidos de cada vez.",
-   "Situação que se evita mantendo o estado da condição explicitamente e verificando-o num ciclo."
-  ],
-  "correct": 3,
-  "explanation": "«Sinalização perdida»: Situação que se evita mantendo o estado da condição explicitamente e verificando-o num ciclo. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "08 — Monitores"
- },
- {
-  "id": "M117",
-  "type": "mcq",
-  "topic": "MONITORES",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Qual é a definição adequada de «Exclusividade no monitor»?",
-  "options": [
-   "Problema clássico que modela um prestador de serviço, clientes e espera limitada.",
-   "Garantia de que somente uma thread executa procedimentos protegidos de cada vez.",
-   "Operação que avisa uma tarefa que aguarda numa variável de condição.",
-   "Problema clássico de sincronização que ilustra bloqueios na obtenção de recursos."
-  ],
-  "correct": 1,
-  "explanation": "«Exclusividade no monitor»: Garantia de que somente uma thread executa procedimentos protegidos de cada vez. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "08 — Monitores"
- },
- {
-  "id": "M118",
-  "type": "mcq",
-  "topic": "ESCALONAMENTO",
-  "difficulty": "facil",
-  "priority": false,
-  "question": "Qual das seguintes descrições corresponde a «FCFS»?",
-  "options": [
-   "Tempo total em que um processo permanece pronto sem executar.",
-   "Intervalo entre a chegada de um pedido e o primeiro atendimento da CPU.",
-   "Tempo desde a chegada de um trabalho até à sua conclusão.",
-   "Algoritmo de escalonamento que serve processos pela ordem de chegada."
-  ],
-  "correct": 3,
-  "explanation": "«FCFS»: Algoritmo de escalonamento que serve processos pela ordem de chegada. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "09 — Escalonamento"
- },
- {
-  "id": "M119",
-  "type": "mcq",
-  "topic": "ESCALONAMENTO",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Seleciona a explicação correta para o conceito «SJF».",
-  "options": [
-   "Intervalo entre a chegada de um pedido e o primeiro atendimento da CPU.",
-   "Algoritmo que escolhe primeiro o trabalho com menor duração estimada.",
-   "Modelo em que a tarefa mantém o CPU até terminar ou bloquear voluntariamente.",
-   "Técnica que aumenta gradualmente a prioridade de tarefas à espera para reduzir starvation."
-  ],
-  "correct": 1,
-  "explanation": "«SJF»: Algoritmo que escolhe primeiro o trabalho com menor duração estimada. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "09 — Escalonamento"
- },
- {
-  "id": "M120",
-  "type": "mcq",
-  "topic": "ESCALONAMENTO",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «SRTF»?",
-  "options": [
-   "Mecanismo que efetua a passagem do CPU para a tarefa escolhida pelo escalonador.",
-   "Versão preemptiva de menor trabalho restante.",
-   "Modelo em que a tarefa mantém o CPU até terminar ou bloquear voluntariamente.",
-   "Intervalo entre a chegada de um pedido e o primeiro atendimento da CPU."
-  ],
-  "correct": 1,
-  "explanation": "«SRTF»: Versão preemptiva de menor trabalho restante. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "09 — Escalonamento"
- },
- {
-  "id": "M121",
-  "type": "mcq",
-  "topic": "ESCALONAMENTO",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Qual é a definição adequada de «Round Robin»?",
-  "options": [
-   "Número de trabalhos concluídos por unidade de tempo.",
-   "Algoritmo que atribui um quantum de CPU e roda pelos processos prontos.",
-   "Tempo desde a chegada de um trabalho até à sua conclusão.",
-   "Algoritmo de escalonamento que serve processos pela ordem de chegada."
-  ],
-  "correct": 1,
-  "explanation": "«Round Robin»: Algoritmo que atribui um quantum de CPU e roda pelos processos prontos. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "09 — Escalonamento"
- },
- {
-  "id": "M122",
-  "type": "mcq",
-  "topic": "ESCALONAMENTO",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "Ao estudar escalonamento, como deve ser entendido «Quantum»?",
-  "options": [
-   "Técnica que aumenta gradualmente a prioridade de tarefas à espera para reduzir starvation.",
-   "Mecanismo que efetua a passagem do CPU para a tarefa escolhida pelo escalonador.",
-   "Intervalo máximo de execução contínua concedido antes de uma preempção por tempo.",
-   "Tempo total em que um processo permanece pronto sem executar."
-  ],
-  "correct": 2,
-  "explanation": "«Quantum»: Intervalo máximo de execução contínua concedido antes de uma preempção por tempo. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "09 — Escalonamento"
- },
- {
-  "id": "M123",
-  "type": "mcq",
-  "topic": "ESCALONAMENTO",
-  "difficulty": "facil",
-  "priority": false,
-  "question": "Qual das seguintes descrições corresponde a «Escalonamento preemptivo»?",
-  "options": [
-   "Algoritmo de escalonamento que serve processos pela ordem de chegada.",
-   "Intervalo entre a chegada de um pedido e o primeiro atendimento da CPU.",
-   "Modelo em que a tarefa mantém o CPU até terminar ou bloquear voluntariamente.",
-   "Modelo em que o sistema pode retirar o CPU a uma tarefa executável."
-  ],
-  "correct": 3,
-  "explanation": "«Escalonamento preemptivo»: Modelo em que o sistema pode retirar o CPU a uma tarefa executável. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "09 — Escalonamento"
- },
- {
-  "id": "M124",
-  "type": "mcq",
-  "topic": "ESCALONAMENTO",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Seleciona a explicação correta para o conceito «Escalonamento não preemptivo».",
-  "options": [
-   "Intervalo máximo de execução contínua concedido antes de uma preempção por tempo.",
-   "Técnica que aumenta gradualmente a prioridade de tarefas à espera para reduzir starvation.",
-   "Modelo em que a tarefa mantém o CPU até terminar ou bloquear voluntariamente.",
-   "Tempo total em que um processo permanece pronto sem executar."
-  ],
-  "correct": 2,
-  "explanation": "«Escalonamento não preemptivo»: Modelo em que a tarefa mantém o CPU até terminar ou bloquear voluntariamente. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "09 — Escalonamento"
- },
- {
-  "id": "M125",
-  "type": "mcq",
-  "topic": "ESCALONAMENTO",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Throughput»?",
-  "options": [
-   "Intervalo entre a chegada de um pedido e o primeiro atendimento da CPU.",
-   "Número de trabalhos concluídos por unidade de tempo.",
-   "Intervalo máximo de execução contínua concedido antes de uma preempção por tempo.",
-   "Modelo em que a tarefa mantém o CPU até terminar ou bloquear voluntariamente."
-  ],
-  "correct": 1,
-  "explanation": "«Throughput»: Número de trabalhos concluídos por unidade de tempo. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "09 — Escalonamento"
- },
- {
-  "id": "M126",
-  "type": "mcq",
-  "topic": "ESCALONAMENTO",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Qual é a definição adequada de «Turnaround time»?",
-  "options": [
-   "Algoritmo que escolhe primeiro o trabalho com menor duração estimada.",
-   "Mecanismo que efetua a passagem do CPU para a tarefa escolhida pelo escalonador.",
-   "Intervalo máximo de execução contínua concedido antes de uma preempção por tempo.",
-   "Tempo desde a chegada de um trabalho até à sua conclusão."
-  ],
-  "correct": 3,
-  "explanation": "«Turnaround time»: Tempo desde a chegada de um trabalho até à sua conclusão. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "09 — Escalonamento"
- },
- {
-  "id": "M127",
-  "type": "mcq",
-  "topic": "ESCALONAMENTO",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "Ao estudar escalonamento, como deve ser entendido «Tempo de espera»?",
-  "options": [
-   "Tempo total em que um processo permanece pronto sem executar.",
-   "Tempo desde a chegada de um trabalho até à sua conclusão.",
-   "Mecanismo que efetua a passagem do CPU para a tarefa escolhida pelo escalonador.",
-   "Intervalo máximo de execução contínua concedido antes de uma preempção por tempo."
-  ],
-  "correct": 0,
-  "explanation": "«Tempo de espera»: Tempo total em que um processo permanece pronto sem executar. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "09 — Escalonamento"
- },
- {
-  "id": "M128",
-  "type": "mcq",
-  "topic": "ESCALONAMENTO",
-  "difficulty": "facil",
-  "priority": false,
-  "question": "Qual das seguintes descrições corresponde a «Tempo de resposta»?",
-  "options": [
-   "Algoritmo que escolhe primeiro o trabalho com menor duração estimada.",
-   "Intervalo entre a chegada de um pedido e o primeiro atendimento da CPU.",
-   "Intervalo máximo de execução contínua concedido antes de uma preempção por tempo.",
-   "Algoritmo que atribui um quantum de CPU e roda pelos processos prontos."
-  ],
-  "correct": 1,
-  "explanation": "«Tempo de resposta»: Intervalo entre a chegada de um pedido e o primeiro atendimento da CPU. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "09 — Escalonamento"
- },
- {
-  "id": "M129",
-  "type": "mcq",
-  "topic": "ESCALONAMENTO",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Seleciona a explicação correta para o conceito «Aging».",
-  "options": [
-   "Mecanismo que efetua a passagem do CPU para a tarefa escolhida pelo escalonador.",
-   "Técnica que aumenta gradualmente a prioridade de tarefas à espera para reduzir starvation.",
-   "Intervalo máximo de execução contínua concedido antes de uma preempção por tempo.",
-   "Intervalo entre a chegada de um pedido e o primeiro atendimento da CPU."
-  ],
-  "correct": 1,
-  "explanation": "«Aging»: Técnica que aumenta gradualmente a prioridade de tarefas à espera para reduzir starvation. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "09 — Escalonamento"
- },
- {
-  "id": "M130",
-  "type": "mcq",
-  "topic": "ESCALONAMENTO",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Dispatcher»?",
-  "options": [
-   "Algoritmo que escolhe primeiro o trabalho com menor duração estimada.",
-   "Mecanismo que efetua a passagem do CPU para a tarefa escolhida pelo escalonador.",
-   "Versão preemptiva de menor trabalho restante.",
-   "Tempo total em que um processo permanece pronto sem executar."
-  ],
-  "correct": 1,
-  "explanation": "«Dispatcher»: Mecanismo que efetua a passagem do CPU para a tarefa escolhida pelo escalonador. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "09 — Escalonamento"
- },
- {
-  "id": "M131",
-  "type": "mcq",
-  "topic": "PROCESSOS UNIX/LINUX",
-  "difficulty": "facil",
-  "priority": false,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «fork()»?",
-  "options": [
-   "Operação do pai que espera por uma alteração do estado de um filho e recolhe a sua terminação.",
-   "Valor que comunica ao processo pai o resultado da terminação de um filho.",
-   "Chamada ao sistema que cria um processo filho.",
-   "Função que devolve o identificador do processo pai."
-  ],
-  "correct": 2,
-  "explanation": "«fork()»: Chamada ao sistema que cria um processo filho. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "10 — Gestão de Processos Unix/Linux"
- },
- {
-  "id": "M132",
-  "type": "mcq",
-  "topic": "PROCESSOS UNIX/LINUX",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Qual é a definição adequada de «execve()»?",
-  "options": [
-   "Processo cujo pai terminou antes dele, ficando sujeito a adoção por outro processo.",
-   "Chamada que substitui a imagem do processo atual por um novo programa.",
-   "Técnica que adia a cópia de páginas partilhadas até uma escrita.",
-   "Sinal cuja ação é terminar o processo e que não pode ser intercetado ou ignorado."
-  ],
-  "correct": 1,
-  "explanation": "«execve()»: Chamada que substitui a imagem do processo atual por um novo programa. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "10 — Gestão de Processos Unix/Linux"
- },
- {
-  "id": "M133",
-  "type": "mcq",
-  "topic": "PROCESSOS UNIX/LINUX",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Ao estudar processos unix/linux, como deve ser entendido «wait()»?",
-  "options": [
-   "Chamada que substitui a imagem do processo atual por um novo programa.",
-   "Valor que comunica ao processo pai o resultado da terminação de um filho.",
-   "Sinal que solicita a terminação e que pode ser tratado pela aplicação.",
-   "Operação do pai que espera por uma alteração do estado de um filho e recolhe a sua terminação."
-  ],
-  "correct": 3,
-  "explanation": "«wait()»: Operação do pai que espera por uma alteração do estado de um filho e recolhe a sua terminação. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "10 — Gestão de Processos Unix/Linux"
- },
- {
-  "id": "M134",
-  "type": "mcq",
-  "topic": "PROCESSOS UNIX/LINUX",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Qual das seguintes descrições corresponde a «waitpid()»?",
-  "options": [
-   "Técnica que adia a cópia de páginas partilhadas até uma escrita.",
-   "Função que devolve o identificador do processo que a invoca.",
-   "Operação que permite esperar por um processo filho específico e recolher o estado.",
-   "Valor que comunica ao processo pai o resultado da terminação de um filho."
-  ],
-  "correct": 2,
-  "explanation": "«waitpid()»: Operação que permite esperar por um processo filho específico e recolher o estado. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "10 — Gestão de Processos Unix/Linux"
- },
- {
-  "id": "M135",
-  "type": "mcq",
-  "topic": "PROCESSOS UNIX/LINUX",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "Seleciona a explicação correta para o conceito «getpid()».",
-  "options": [
-   "Função que devolve o identificador do processo que a invoca.",
-   "Chamada ao sistema que envia um sinal a um processo ou grupo de processos.",
-   "Sinal cuja ação é terminar o processo e que não pode ser intercetado ou ignorado.",
-   "Operação que permite esperar por um processo filho específico e recolher o estado."
-  ],
-  "correct": 0,
-  "explanation": "«getpid()»: Função que devolve o identificador do processo que a invoca. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "10 — Gestão de Processos Unix/Linux"
- },
- {
-  "id": "M136",
-  "type": "mcq",
-  "topic": "PROCESSOS UNIX/LINUX",
-  "difficulty": "facil",
-  "priority": false,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «getppid()»?",
-  "options": [
-   "Sinal que solicita a terminação e que pode ser tratado pela aplicação.",
-   "Operação que permite esperar por um processo filho específico e recolher o estado.",
-   "Função que devolve o identificador do processo pai.",
-   "Técnica que adia a cópia de páginas partilhadas até uma escrita."
-  ],
-  "correct": 2,
-  "explanation": "«getppid()»: Função que devolve o identificador do processo pai. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "10 — Gestão de Processos Unix/Linux"
- },
- {
-  "id": "M137",
-  "type": "mcq",
-  "topic": "PROCESSOS UNIX/LINUX",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Qual é a definição adequada de «kill()»?",
-  "options": [
-   "Operação que permite esperar por um processo filho específico e recolher o estado.",
-   "Chamada ao sistema que cria um processo filho.",
-   "Chamada ao sistema que envia um sinal a um processo ou grupo de processos.",
-   "Sinal cuja ação é terminar o processo e que não pode ser intercetado ou ignorado."
-  ],
-  "correct": 2,
-  "explanation": "«kill()»: Chamada ao sistema que envia um sinal a um processo ou grupo de processos. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "10 — Gestão de Processos Unix/Linux"
- },
- {
-  "id": "M138",
-  "type": "mcq",
-  "topic": "PROCESSOS UNIX/LINUX",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Ao estudar processos unix/linux, como deve ser entendido «SIGKILL»?",
-  "options": [
-   "Sinal cuja ação é terminar o processo e que não pode ser intercetado ou ignorado.",
-   "Técnica que adia a cópia de páginas partilhadas até uma escrita.",
-   "Sinal que solicita a terminação e que pode ser tratado pela aplicação.",
-   "Operação do pai que espera por uma alteração do estado de um filho e recolhe a sua terminação."
-  ],
-  "correct": 0,
-  "explanation": "«SIGKILL»: Sinal cuja ação é terminar o processo e que não pode ser intercetado ou ignorado. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "10 — Gestão de Processos Unix/Linux"
- },
- {
-  "id": "M139",
-  "type": "mcq",
-  "topic": "PROCESSOS UNIX/LINUX",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Qual das seguintes descrições corresponde a «SIGTERM»?",
-  "options": [
-   "Operação que permite esperar por um processo filho específico e recolher o estado.",
-   "Função que devolve o identificador do processo que a invoca.",
-   "Chamada ao sistema que cria um processo filho.",
-   "Sinal que solicita a terminação e que pode ser tratado pela aplicação."
-  ],
-  "correct": 3,
-  "explanation": "«SIGTERM»: Sinal que solicita a terminação e que pode ser tratado pela aplicação. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "10 — Gestão de Processos Unix/Linux"
- },
- {
-  "id": "M140",
-  "type": "mcq",
-  "topic": "PROCESSOS UNIX/LINUX",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "Seleciona a explicação correta para o conceito «Zombie».",
-  "options": [
-   "Função que devolve o identificador do processo pai.",
-   "Operação que permite esperar por um processo filho específico e recolher o estado.",
-   "Função que devolve o identificador do processo que a invoca.",
-   "Processo terminado cujo estado de saída ainda não foi recolhido pelo pai."
-  ],
-  "correct": 3,
-  "explanation": "«Zombie»: Processo terminado cujo estado de saída ainda não foi recolhido pelo pai. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "10 — Gestão de Processos Unix/Linux"
- },
- {
-  "id": "M141",
-  "type": "mcq",
-  "topic": "PROCESSOS UNIX/LINUX",
-  "difficulty": "facil",
-  "priority": false,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Órfão»?",
-  "options": [
-   "Processo cujo pai terminou antes dele, ficando sujeito a adoção por outro processo.",
-   "Sinal que solicita a terminação e que pode ser tratado pela aplicação.",
-   "Sinal cuja ação é terminar o processo e que não pode ser intercetado ou ignorado.",
-   "Chamada ao sistema que envia um sinal a um processo ou grupo de processos."
-  ],
-  "correct": 0,
-  "explanation": "«Órfão»: Processo cujo pai terminou antes dele, ficando sujeito a adoção por outro processo. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "10 — Gestão de Processos Unix/Linux"
- },
- {
-  "id": "M142",
-  "type": "mcq",
-  "topic": "PROCESSOS UNIX/LINUX",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Qual é a definição adequada de «Copy-on-write no fork»?",
-  "options": [
-   "Valor que comunica ao processo pai o resultado da terminação de um filho.",
-   "Chamada que substitui a imagem do processo atual por um novo programa.",
-   "Chamada ao sistema que envia um sinal a um processo ou grupo de processos.",
-   "Técnica que adia a cópia de páginas partilhadas até uma escrita."
-  ],
-  "correct": 3,
-  "explanation": "«Copy-on-write no fork»: Técnica que adia a cópia de páginas partilhadas até uma escrita. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "10 — Gestão de Processos Unix/Linux"
- },
- {
-  "id": "M143",
-  "type": "mcq",
-  "topic": "PROCESSOS UNIX/LINUX",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Ao estudar processos unix/linux, como deve ser entendido «Exit status»?",
-  "options": [
-   "Sinal que solicita a terminação e que pode ser tratado pela aplicação.",
-   "Sinal cuja ação é terminar o processo e que não pode ser intercetado ou ignorado.",
-   "Valor que comunica ao processo pai o resultado da terminação de um filho.",
-   "Processo cujo pai terminou antes dele, ficando sujeito a adoção por outro processo."
-  ],
-  "correct": 2,
-  "explanation": "«Exit status»: Valor que comunica ao processo pai o resultado da terminação de um filho. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "10 — Gestão de Processos Unix/Linux"
- },
- {
-  "id": "M144",
-  "type": "mcq",
-  "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
-  "difficulty": "facil",
-  "priority": false,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Memória principal»?",
-  "options": [
-   "Algoritmo que procura o menor bloco livre onde o pedido caiba.",
-   "RAM na qual residem as instruções e os dados em utilização.",
-   "Divisão da memória em regiões de dimensão previamente determinada.",
-   "Divisão da memória em regiões adaptadas ao tamanho dos pedidos."
-  ],
-  "correct": 1,
-  "explanation": "«Memória principal»: RAM na qual residem as instruções e os dados em utilização. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "11 — Introdução à Gestão de Memória"
- },
- {
-  "id": "M145",
-  "type": "mcq",
-  "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Qual é a definição adequada de «Memória secundária»?",
-  "options": [
-   "Algoritmo que procura o menor bloco livre onde o pedido caiba.",
-   "Divisão da memória em regiões adaptadas ao tamanho dos pedidos.",
-   "Armazenamento persistente, como SSD ou disco, normalmente acedido por blocos.",
-   "Mecanismo que impede acessos não autorizados a regiões de outros processos."
-  ],
-  "correct": 2,
-  "explanation": "«Memória secundária»: Armazenamento persistente, como SSD ou disco, normalmente acedido por blocos. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "11 — Introdução à Gestão de Memória"
- },
- {
-  "id": "M146",
-  "type": "mcq",
-  "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Ao estudar introdução à gestão de memória, como deve ser entendido «Endereço físico»?",
-  "options": [
-   "Memória livre dispersa em blocos pequenos, potencialmente insuficientes para um pedido contíguo.",
-   "Capacidade de executar um programa em endereços diferentes dos originalmente previstos.",
-   "Localização efetiva na memória principal.",
-   "Divisão da memória em regiões adaptadas ao tamanho dos pedidos."
-  ],
-  "correct": 2,
-  "explanation": "«Endereço físico»: Localização efetiva na memória principal. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "11 — Introdução à Gestão de Memória"
- },
- {
-  "id": "M147",
-  "type": "mcq",
-  "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Qual das seguintes descrições corresponde a «Endereço lógico»?",
-  "options": [
-   "Capacidade de executar um programa em endereços diferentes dos originalmente previstos.",
-   "Localização efetiva na memória principal.",
-   "Divisão da memória em regiões adaptadas ao tamanho dos pedidos.",
-   "Endereço gerado pelo processo e sujeito a tradução conforme o esquema de memória."
-  ],
-  "correct": 3,
-  "explanation": "«Endereço lógico»: Endereço gerado pelo processo e sujeito a tradução conforme o esquema de memória. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "11 — Introdução à Gestão de Memória"
- },
- {
-  "id": "M148",
-  "type": "mcq",
-  "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "Seleciona a explicação correta para o conceito «Proteção de memória».",
-  "options": [
-   "Divisão da memória em regiões de dimensão previamente determinada.",
-   "Transferência de processos ou regiões entre a memória principal e o armazenamento secundário.",
-   "Capacidade de executar um programa em endereços diferentes dos originalmente previstos.",
-   "Mecanismo que impede acessos não autorizados a regiões de outros processos."
-  ],
-  "correct": 3,
-  "explanation": "«Proteção de memória»: Mecanismo que impede acessos não autorizados a regiões de outros processos. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "11 — Introdução à Gestão de Memória"
- },
- {
-  "id": "M149",
-  "type": "mcq",
-  "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
-  "difficulty": "facil",
-  "priority": false,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Relocação»?",
-  "options": [
-   "Divisão da memória em regiões de dimensão previamente determinada.",
-   "Armazenamento persistente, como SSD ou disco, normalmente acedido por blocos.",
-   "Divisão da memória em regiões adaptadas ao tamanho dos pedidos.",
-   "Capacidade de executar um programa em endereços diferentes dos originalmente previstos."
-  ],
-  "correct": 3,
-  "explanation": "«Relocação»: Capacidade de executar um programa em endereços diferentes dos originalmente previstos. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "11 — Introdução à Gestão de Memória"
- },
- {
-  "id": "M150",
-  "type": "mcq",
-  "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Qual é a definição adequada de «Partição fixa»?",
-  "options": [
-   "Divisão da memória em regiões de dimensão previamente determinada.",
-   "Algoritmo que coloca um pedido no primeiro bloco livre suficientemente grande.",
-   "RAM na qual residem as instruções e os dados em utilização.",
-   "Transferência de processos ou regiões entre a memória principal e o armazenamento secundário."
-  ],
-  "correct": 0,
-  "explanation": "«Partição fixa»: Divisão da memória em regiões de dimensão previamente determinada. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "11 — Introdução à Gestão de Memória"
- },
- {
-  "id": "M151",
-  "type": "mcq",
-  "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Ao estudar introdução à gestão de memória, como deve ser entendido «Partição variável»?",
-  "options": [
-   "Divisão da memória em regiões adaptadas ao tamanho dos pedidos.",
-   "Mecanismo que impede acessos não autorizados a regiões de outros processos.",
-   "Memória livre dispersa em blocos pequenos, potencialmente insuficientes para um pedido contíguo.",
-   "Transferência de processos ou regiões entre a memória principal e o armazenamento secundário."
-  ],
-  "correct": 0,
-  "explanation": "«Partição variável»: Divisão da memória em regiões adaptadas ao tamanho dos pedidos. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "11 — Introdução à Gestão de Memória"
- },
- {
-  "id": "M152",
-  "type": "mcq",
-  "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Qual das seguintes descrições corresponde a «Fragmentação interna»?",
-  "options": [
-   "Memória livre dispersa em blocos pequenos, potencialmente insuficientes para um pedido contíguo.",
-   "RAM na qual residem as instruções e os dados em utilização.",
-   "Espaço desperdiçado dentro de uma região já alocada.",
-   "Capacidade de executar um programa em endereços diferentes dos originalmente previstos."
-  ],
-  "correct": 2,
-  "explanation": "«Fragmentação interna»: Espaço desperdiçado dentro de uma região já alocada. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "11 — Introdução à Gestão de Memória"
- },
- {
-  "id": "M153",
-  "type": "mcq",
-  "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "Seleciona a explicação correta para o conceito «Fragmentação externa».",
-  "options": [
-   "Divisão da memória em regiões de dimensão previamente determinada.",
-   "Algoritmo que coloca um pedido no primeiro bloco livre suficientemente grande.",
-   "Memória livre dispersa em blocos pequenos, potencialmente insuficientes para um pedido contíguo.",
-   "Espaço desperdiçado dentro de uma região já alocada."
-  ],
-  "correct": 2,
-  "explanation": "«Fragmentação externa»: Memória livre dispersa em blocos pequenos, potencialmente insuficientes para um pedido contíguo. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "11 — Introdução à Gestão de Memória"
- },
- {
-  "id": "M154",
-  "type": "mcq",
-  "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
-  "difficulty": "facil",
-  "priority": false,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Swapping»?",
-  "options": [
-   "Divisão da memória em regiões adaptadas ao tamanho dos pedidos.",
-   "Transferência de processos ou regiões entre a memória principal e o armazenamento secundário.",
-   "Endereço gerado pelo processo e sujeito a tradução conforme o esquema de memória.",
-   "Espaço desperdiçado dentro de uma região já alocada."
-  ],
-  "correct": 1,
-  "explanation": "«Swapping»: Transferência de processos ou regiões entre a memória principal e o armazenamento secundário. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "11 — Introdução à Gestão de Memória"
- },
- {
-  "id": "M155",
-  "type": "mcq",
-  "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Qual é a definição adequada de «First fit»?",
-  "options": [
-   "Algoritmo que coloca um pedido no primeiro bloco livre suficientemente grande.",
-   "Capacidade de executar um programa em endereços diferentes dos originalmente previstos.",
-   "Divisão da memória em regiões de dimensão previamente determinada.",
-   "Transferência de processos ou regiões entre a memória principal e o armazenamento secundário."
-  ],
-  "correct": 0,
-  "explanation": "«First fit»: Algoritmo que coloca um pedido no primeiro bloco livre suficientemente grande. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "11 — Introdução à Gestão de Memória"
- },
- {
-  "id": "M156",
-  "type": "mcq",
-  "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Ao estudar introdução à gestão de memória, como deve ser entendido «Best fit»?",
-  "options": [
-   "Algoritmo que procura o menor bloco livre onde o pedido caiba.",
-   "Divisão da memória em regiões adaptadas ao tamanho dos pedidos.",
-   "Capacidade de executar um programa em endereços diferentes dos originalmente previstos.",
-   "Divisão da memória em regiões de dimensão previamente determinada."
-  ],
-  "correct": 0,
-  "explanation": "«Best fit»: Algoritmo que procura o menor bloco livre onde o pedido caiba. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "11 — Introdução à Gestão de Memória"
- },
- {
-  "id": "M157",
-  "type": "mcq",
-  "topic": "MEMÓRIA VIRTUAL",
-  "difficulty": "facil",
-  "priority": true,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «MMU»?",
-  "options": [
-   "Estrutura que associa páginas virtuais a frames físicos e guarda metadados.",
-   "Bloco de dimensão fixa da memória física destinado a receber uma página.",
-   "Unidade de hardware que traduz endereços virtuais em endereços físicos.",
-   "Técnica que carrega páginas apenas quando são efetivamente necessárias."
-  ],
-  "correct": 2,
-  "explanation": "«MMU»: Unidade de hardware que traduz endereços virtuais em endereços físicos. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "12 — Memória Virtual"
- },
- {
-  "id": "M158",
-  "type": "mcq",
-  "topic": "MEMÓRIA VIRTUAL",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Qual é a definição adequada de «Memória virtual»?",
-  "options": [
-   "Indicador de que uma página foi alterada e pode precisar de escrita antes da substituição.",
-   "Estrutura que associa páginas virtuais a frames físicos e guarda metadados.",
-   "Bloco de dimensão fixa do espaço de endereçamento virtual.",
-   "Abstração que separa os endereços usados pelos processos da organização da RAM física."
-  ],
-  "correct": 3,
-  "explanation": "«Memória virtual»: Abstração que separa os endereços usados pelos processos da organização da RAM física. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "12 — Memória Virtual"
- },
- {
-  "id": "M159",
-  "type": "mcq",
-  "topic": "MEMÓRIA VIRTUAL",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Ao estudar memória virtual, como deve ser entendido «Página»?",
-  "options": [
-   "Bloco de dimensão fixa do espaço de endereçamento virtual.",
-   "Unidade de hardware que traduz endereços virtuais em endereços físicos.",
-   "Bloco de dimensão fixa da memória física destinado a receber uma página.",
-   "Exceção desencadeada quando uma referência exige intervenção do sistema de memória."
-  ],
-  "correct": 0,
-  "explanation": "«Página»: Bloco de dimensão fixa do espaço de endereçamento virtual. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "12 — Memória Virtual"
- },
- {
-  "id": "M160",
-  "type": "mcq",
-  "topic": "MEMÓRIA VIRTUAL",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Qual das seguintes descrições corresponde a «Frame»?",
-  "options": [
-   "Conjunto de páginas utilizadas recentemente por um processo numa janela temporal.",
-   "Unidade de hardware que traduz endereços virtuais em endereços físicos.",
-   "Bloco de dimensão fixa da memória física destinado a receber uma página.",
-   "Indicador de que uma página foi alterada e pode precisar de escrita antes da substituição."
-  ],
-  "correct": 2,
-  "explanation": "«Frame»: Bloco de dimensão fixa da memória física destinado a receber uma página. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "12 — Memória Virtual"
- },
- {
-  "id": "M161",
-  "type": "mcq",
-  "topic": "MEMÓRIA VIRTUAL",
-  "difficulty": "dificil",
-  "priority": true,
-  "question": "Seleciona a explicação correta para o conceito «Tabela de páginas».",
-  "options": [
-   "Bloco de dimensão fixa do espaço de endereçamento virtual.",
-   "Degradação em que o sistema gasta demasiado tempo em faltas e transferências de páginas.",
-   "Estrutura que associa páginas virtuais a frames físicos e guarda metadados.",
-   "Indicador de que uma página foi alterada e pode precisar de escrita antes da substituição."
-  ],
-  "correct": 2,
-  "explanation": "«Tabela de páginas»: Estrutura que associa páginas virtuais a frames físicos e guarda metadados. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "12 — Memória Virtual"
- },
- {
-  "id": "M162",
-  "type": "mcq",
-  "topic": "MEMÓRIA VIRTUAL",
-  "difficulty": "facil",
-  "priority": true,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «TLB»?",
-  "options": [
-   "Escolha de uma página para expulsar quando é preciso libertar um frame.",
-   "Cache de traduções recentes de endereços virtuais para físicos.",
-   "Técnica que carrega páginas apenas quando são efetivamente necessárias.",
-   "Estrutura que associa páginas virtuais a frames físicos e guarda metadados."
-  ],
-  "correct": 1,
-  "explanation": "«TLB»: Cache de traduções recentes de endereços virtuais para físicos. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "12 — Memória Virtual"
- },
- {
-  "id": "M163",
-  "type": "mcq",
-  "topic": "MEMÓRIA VIRTUAL",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Qual é a definição adequada de «Page fault»?",
-  "options": [
-   "Partilha de páginas de leitura até que uma escrita exija criar uma cópia privada.",
-   "Exceção desencadeada quando uma referência exige intervenção do sistema de memória.",
-   "Bloco de dimensão fixa do espaço de endereçamento virtual.",
-   "Indicador de que uma página foi alterada e pode precisar de escrita antes da substituição."
-  ],
-  "correct": 1,
-  "explanation": "«Page fault»: Exceção desencadeada quando uma referência exige intervenção do sistema de memória. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "12 — Memória Virtual"
- },
- {
-  "id": "M164",
-  "type": "mcq",
-  "topic": "MEMÓRIA VIRTUAL",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Ao estudar memória virtual, como deve ser entendido «Demand paging»?",
-  "options": [
-   "Partilha de páginas de leitura até que uma escrita exija criar uma cópia privada.",
-   "Técnica que carrega páginas apenas quando são efetivamente necessárias.",
-   "Cache de traduções recentes de endereços virtuais para físicos.",
-   "Bloco de dimensão fixa do espaço de endereçamento virtual."
-  ],
-  "correct": 1,
-  "explanation": "«Demand paging»: Técnica que carrega páginas apenas quando são efetivamente necessárias. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "12 — Memória Virtual"
- },
- {
-  "id": "M165",
-  "type": "mcq",
-  "topic": "MEMÓRIA VIRTUAL",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Qual das seguintes descrições corresponde a «Page replacement»?",
-  "options": [
-   "Bloco de dimensão fixa da memória física destinado a receber uma página.",
-   "Escolha de uma página para expulsar quando é preciso libertar um frame.",
-   "Bloco de dimensão fixa do espaço de endereçamento virtual.",
-   "Degradação em que o sistema gasta demasiado tempo em faltas e transferências de páginas."
-  ],
-  "correct": 1,
-  "explanation": "«Page replacement»: Escolha de uma página para expulsar quando é preciso libertar um frame. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "12 — Memória Virtual"
- },
- {
-  "id": "M166",
-  "type": "mcq",
-  "topic": "MEMÓRIA VIRTUAL",
-  "difficulty": "dificil",
-  "priority": true,
-  "question": "Seleciona a explicação correta para o conceito «Copy-on-write».",
-  "options": [
-   "Partilha de páginas de leitura até que uma escrita exija criar uma cópia privada.",
-   "Abstração que separa os endereços usados pelos processos da organização da RAM física.",
-   "Estrutura que associa páginas virtuais a frames físicos e guarda metadados.",
-   "Técnica que carrega páginas apenas quando são efetivamente necessárias."
-  ],
-  "correct": 0,
-  "explanation": "«Copy-on-write»: Partilha de páginas de leitura até que uma escrita exija criar uma cópia privada. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "12 — Memória Virtual"
- },
- {
-  "id": "M167",
-  "type": "mcq",
-  "topic": "MEMÓRIA VIRTUAL",
-  "difficulty": "facil",
-  "priority": true,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Thrashing»?",
-  "options": [
-   "Indicador de que uma página foi alterada e pode precisar de escrita antes da substituição.",
-   "Conjunto de páginas utilizadas recentemente por um processo numa janela temporal.",
-   "Degradação em que o sistema gasta demasiado tempo em faltas e transferências de páginas.",
-   "Abstração que separa os endereços usados pelos processos da organização da RAM física."
-  ],
-  "correct": 2,
-  "explanation": "«Thrashing»: Degradação em que o sistema gasta demasiado tempo em faltas e transferências de páginas. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "12 — Memória Virtual"
- },
- {
-  "id": "M168",
-  "type": "mcq",
-  "topic": "MEMÓRIA VIRTUAL",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Qual é a definição adequada de «Working set»?",
-  "options": [
-   "Técnica que carrega páginas apenas quando são efetivamente necessárias.",
-   "Cache de traduções recentes de endereços virtuais para físicos.",
-   "Conjunto de páginas utilizadas recentemente por um processo numa janela temporal.",
-   "Bloco de dimensão fixa do espaço de endereçamento virtual."
-  ],
-  "correct": 2,
-  "explanation": "«Working set»: Conjunto de páginas utilizadas recentemente por um processo numa janela temporal. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "12 — Memória Virtual"
- },
- {
-  "id": "M169",
-  "type": "mcq",
-  "topic": "MEMÓRIA VIRTUAL",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Ao estudar memória virtual, como deve ser entendido «Bit dirty»?",
-  "options": [
-   "Indicador de que uma página foi alterada e pode precisar de escrita antes da substituição.",
-   "Técnica que carrega páginas apenas quando são efetivamente necessárias.",
-   "Degradação em que o sistema gasta demasiado tempo em faltas e transferências de páginas.",
-   "Unidade de hardware que traduz endereços virtuais em endereços físicos."
-  ],
-  "correct": 0,
-  "explanation": "«Bit dirty»: Indicador de que uma página foi alterada e pode precisar de escrita antes da substituição. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "12 — Memória Virtual"
- },
- {
-  "id": "M170",
-  "type": "mcq",
-  "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
-  "difficulty": "facil",
-  "priority": false,
-  "question": "Qual é a definição adequada de «FIFO de páginas»?",
-  "options": [
-   "Algoritmo teórico que expulsa a página cujo próximo uso está mais distante no futuro.",
-   "Algoritmo que substitui a página há mais tempo residente segundo a fila de chegada.",
-   "Substituição que escolhe páginas pertencentes ao mesmo processo.",
-   "Algoritmo que escolhe para substituição a página menos recentemente utilizada."
-  ],
-  "correct": 1,
-  "explanation": "«FIFO de páginas»: Algoritmo que substitui a página há mais tempo residente segundo a fila de chegada. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "13 — Algoritmos de Gestão de Memória"
- },
- {
-  "id": "M171",
-  "type": "mcq",
-  "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Ao estudar algoritmos de gestão de memória, como deve ser entendido «LRU»?",
-  "options": [
-   "Algoritmo teórico que expulsa a página cujo próximo uso está mais distante no futuro.",
-   "Implementação circular de segunda oportunidade para escolher páginas a substituir.",
-   "Algoritmo que escolhe para substituição a página menos recentemente utilizada.",
-   "Substituição que escolhe páginas pertencentes ao mesmo processo."
-  ],
-  "correct": 2,
-  "explanation": "«LRU»: Algoritmo que escolhe para substituição a página menos recentemente utilizada. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "13 — Algoritmos de Gestão de Memória"
- },
- {
-  "id": "M172",
-  "type": "mcq",
-  "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Qual das seguintes descrições corresponde a «Ótimo de Belady»?",
-  "options": [
-   "Algoritmo de alocação que escolhe o maior bloco livre disponível.",
-   "Algoritmo teórico que expulsa a página cujo próximo uso está mais distante no futuro.",
-   "Possibilidade de mais frames provocarem mais falhas de página em certos algoritmos como FIFO.",
-   "Variante de first fit que retoma a procura a partir da posição anterior."
-  ],
-  "correct": 1,
-  "explanation": "«Ótimo de Belady»: Algoritmo teórico que expulsa a página cujo próximo uso está mais distante no futuro. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "13 — Algoritmos de Gestão de Memória"
- },
- {
-  "id": "M173",
-  "type": "mcq",
-  "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Seleciona a explicação correta para o conceito «Anomalia de Belady».",
-  "options": [
-   "Possibilidade de mais frames provocarem mais falhas de página em certos algoritmos como FIFO.",
-   "Alocador que divide e junta blocos em potências de dois.",
-   "Substituição que pode escolher páginas de diferentes processos.",
-   "Algoritmo teórico que expulsa a página cujo próximo uso está mais distante no futuro."
-  ],
-  "correct": 0,
-  "explanation": "«Anomalia de Belady»: Possibilidade de mais frames provocarem mais falhas de página em certos algoritmos como FIFO. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "13 — Algoritmos de Gestão de Memória"
- },
- {
-  "id": "M174",
-  "type": "mcq",
-  "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Second chance»?",
-  "options": [
-   "Algoritmo teórico que expulsa a página cujo próximo uso está mais distante no futuro.",
-   "Algoritmo que escolhe para substituição a página menos recentemente utilizada.",
-   "Alocador que divide e junta blocos em potências de dois.",
-   "Variação de FIFO que consulta o bit de referência antes de expulsar uma página."
-  ],
-  "correct": 3,
-  "explanation": "«Second chance»: Variação de FIFO que consulta o bit de referência antes de expulsar uma página. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "13 — Algoritmos de Gestão de Memória"
- },
- {
-  "id": "M175",
-  "type": "mcq",
-  "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
-  "difficulty": "facil",
-  "priority": false,
-  "question": "Qual é a definição adequada de «Clock»?",
-  "options": [
-   "Implementação circular de segunda oportunidade para escolher páginas a substituir.",
-   "Alocador que divide e junta blocos em potências de dois.",
-   "Possibilidade de mais frames provocarem mais falhas de página em certos algoritmos como FIFO.",
-   "Substituição que escolhe páginas pertencentes ao mesmo processo."
-  ],
-  "correct": 0,
-  "explanation": "«Clock»: Implementação circular de segunda oportunidade para escolher páginas a substituir. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "13 — Algoritmos de Gestão de Memória"
- },
- {
-  "id": "M176",
-  "type": "mcq",
-  "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Ao estudar algoritmos de gestão de memória, como deve ser entendido «Buddy system»?",
-  "options": [
-   "Possibilidade de mais frames provocarem mais falhas de página em certos algoritmos como FIFO.",
-   "Desperdício possível quando um pedido é arredondado para uma potência de dois.",
-   "Implementação circular de segunda oportunidade para escolher páginas a substituir.",
-   "Alocador que divide e junta blocos em potências de dois."
-  ],
-  "correct": 3,
-  "explanation": "«Buddy system»: Alocador que divide e junta blocos em potências de dois. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "13 — Algoritmos de Gestão de Memória"
- },
- {
-  "id": "M177",
-  "type": "mcq",
-  "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Qual das seguintes descrições corresponde a «Worst fit»?",
-  "options": [
-   "Variação de FIFO que consulta o bit de referência antes de expulsar uma página.",
-   "Carregamento antecipado de páginas que se prevê virem a ser utilizadas.",
-   "Algoritmo de alocação que escolhe o maior bloco livre disponível.",
-   "Desperdício possível quando um pedido é arredondado para uma potência de dois."
-  ],
-  "correct": 2,
-  "explanation": "«Worst fit»: Algoritmo de alocação que escolhe o maior bloco livre disponível. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "13 — Algoritmos de Gestão de Memória"
- },
- {
-  "id": "M178",
-  "type": "mcq",
-  "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Seleciona a explicação correta para o conceito «Next fit».",
-  "options": [
-   "Algoritmo que escolhe para substituição a página menos recentemente utilizada.",
-   "Algoritmo que substitui a página há mais tempo residente segundo a fila de chegada.",
-   "Algoritmo de alocação que escolhe o maior bloco livre disponível.",
-   "Variante de first fit que retoma a procura a partir da posição anterior."
-  ],
-  "correct": 3,
-  "explanation": "«Next fit»: Variante de first fit que retoma a procura a partir da posição anterior. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "13 — Algoritmos de Gestão de Memória"
- },
- {
-  "id": "M179",
-  "type": "mcq",
-  "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Fragmentação no buddy»?",
-  "options": [
-   "Algoritmo que escolhe para substituição a página menos recentemente utilizada.",
-   "Alocador que divide e junta blocos em potências de dois.",
-   "Desperdício possível quando um pedido é arredondado para uma potência de dois.",
-   "Substituição que escolhe páginas pertencentes ao mesmo processo."
-  ],
-  "correct": 2,
-  "explanation": "«Fragmentação no buddy»: Desperdício possível quando um pedido é arredondado para uma potência de dois. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "13 — Algoritmos de Gestão de Memória"
- },
- {
-  "id": "M180",
-  "type": "mcq",
-  "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
-  "difficulty": "facil",
-  "priority": false,
-  "question": "Qual é a definição adequada de «Page replacement local»?",
-  "options": [
-   "Variação de FIFO que consulta o bit de referência antes de expulsar uma página.",
-   "Algoritmo teórico que expulsa a página cujo próximo uso está mais distante no futuro.",
-   "Desperdício possível quando um pedido é arredondado para uma potência de dois.",
-   "Substituição que escolhe páginas pertencentes ao mesmo processo."
-  ],
-  "correct": 3,
-  "explanation": "«Page replacement local»: Substituição que escolhe páginas pertencentes ao mesmo processo. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "13 — Algoritmos de Gestão de Memória"
- },
- {
-  "id": "M181",
-  "type": "mcq",
-  "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Ao estudar algoritmos de gestão de memória, como deve ser entendido «Page replacement global»?",
-  "options": [
-   "Substituição que pode escolher páginas de diferentes processos.",
-   "Algoritmo teórico que expulsa a página cujo próximo uso está mais distante no futuro.",
-   "Variação de FIFO que consulta o bit de referência antes de expulsar uma página.",
-   "Desperdício possível quando um pedido é arredondado para uma potência de dois."
-  ],
-  "correct": 0,
-  "explanation": "«Page replacement global»: Substituição que pode escolher páginas de diferentes processos. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "13 — Algoritmos de Gestão de Memória"
- },
- {
-  "id": "M182",
-  "type": "mcq",
-  "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Qual das seguintes descrições corresponde a «Pré-paginação»?",
-  "options": [
-   "Alocador que divide e junta blocos em potências de dois.",
-   "Carregamento antecipado de páginas que se prevê virem a ser utilizadas.",
-   "Algoritmo teórico que expulsa a página cujo próximo uso está mais distante no futuro.",
-   "Variante de first fit que retoma a procura a partir da posição anterior."
-  ],
-  "correct": 1,
-  "explanation": "«Pré-paginação»: Carregamento antecipado de páginas que se prevê virem a ser utilizadas. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "13 — Algoritmos de Gestão de Memória"
- },
- {
-  "id": "M183",
-  "type": "mcq",
-  "topic": "ENTRADAS/SAÍDAS",
-  "difficulty": "facil",
-  "priority": true,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Dispositivo de bloco»?",
-  "options": [
-   "Técnica de acesso aos registos do dispositivo através do espaço de endereços de memória.",
-   "Quantidade de dados transferidos por unidade de tempo.",
-   "Dispositivo que transfere unidades endereçáveis de dados, como um disco.",
-   "Modelo em que o controlador sinaliza ao CPU que um evento ou operação ocorreu."
-  ],
-  "correct": 2,
-  "explanation": "«Dispositivo de bloco»: Dispositivo que transfere unidades endereçáveis de dados, como um disco. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "14 — Entradas/Saídas"
- },
- {
-  "id": "M184",
-  "type": "mcq",
-  "topic": "ENTRADAS/SAÍDAS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Qual é a definição adequada de «Dispositivo de carácter»?",
-  "options": [
-   "Operação em que a execução aguarda a conclusão antes de prosseguir no ponto de chamada.",
-   "Quantidade de dados transferidos por unidade de tempo.",
-   "Dispositivo que comunica um fluxo de caracteres, normalmente sem seek.",
-   "Modelo em que o controlador sinaliza ao CPU que um evento ou operação ocorreu."
-  ],
-  "correct": 2,
-  "explanation": "«Dispositivo de carácter»: Dispositivo que comunica um fluxo de caracteres, normalmente sem seek. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "14 — Entradas/Saídas"
- },
- {
-  "id": "M185",
-  "type": "mcq",
-  "topic": "ENTRADAS/SAÍDAS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Ao estudar entradas/saídas, como deve ser entendido «Polling»?",
-  "options": [
-   "Operação que permite prosseguir e receber indicação da conclusão mais tarde.",
-   "Modelo em que o controlador sinaliza ao CPU que um evento ou operação ocorreu.",
-   "Técnica de acesso aos registos do dispositivo através do espaço de endereços de memória.",
-   "Consulta repetida do estado de um dispositivo para detetar disponibilidade."
-  ],
-  "correct": 3,
-  "explanation": "«Polling»: Consulta repetida do estado de um dispositivo para detetar disponibilidade. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "14 — Entradas/Saídas"
- },
- {
-  "id": "M186",
-  "type": "mcq",
-  "topic": "ENTRADAS/SAÍDAS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Qual das seguintes descrições corresponde a «E/S orientada a interrupções»?",
-  "options": [
-   "Quantidade de dados transferidos por unidade de tempo.",
-   "Operação em que a execução aguarda a conclusão antes de prosseguir no ponto de chamada.",
-   "Dispositivo que comunica um fluxo de caracteres, normalmente sem seek.",
-   "Modelo em que o controlador sinaliza ao CPU que um evento ou operação ocorreu."
-  ],
-  "correct": 3,
-  "explanation": "«E/S orientada a interrupções»: Modelo em que o controlador sinaliza ao CPU que um evento ou operação ocorreu. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "14 — Entradas/Saídas"
- },
- {
-  "id": "M187",
-  "type": "mcq",
-  "topic": "ENTRADAS/SAÍDAS",
-  "difficulty": "dificil",
-  "priority": true,
-  "question": "Seleciona a explicação correta para o conceito «DMA em E/S».",
-  "options": [
-   "Mecanismo para mover dados entre dispositivo e memória com intervenção reduzida do CPU.",
-   "Modelo em que o controlador sinaliza ao CPU que um evento ou operação ocorreu.",
-   "Técnica de acesso aos registos do dispositivo através do espaço de endereços de memória.",
-   "Colocação de trabalhos numa fila para processamento posterior por um dispositivo."
-  ],
-  "correct": 0,
-  "explanation": "«DMA em E/S»: Mecanismo para mover dados entre dispositivo e memória com intervenção reduzida do CPU. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "14 — Entradas/Saídas"
- },
- {
-  "id": "M188",
-  "type": "mcq",
-  "topic": "ENTRADAS/SAÍDAS",
-  "difficulty": "facil",
-  "priority": true,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Buffer»?",
-  "options": [
-   "Colocação de trabalhos numa fila para processamento posterior por um dispositivo.",
-   "Técnica de acesso aos registos do dispositivo através do espaço de endereços de memória.",
-   "Área temporária usada para absorver diferenças de ritmo entre produtor e consumidor de dados.",
-   "Quantidade de dados transferidos por unidade de tempo."
-  ],
-  "correct": 2,
-  "explanation": "«Buffer»: Área temporária usada para absorver diferenças de ritmo entre produtor e consumidor de dados. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "14 — Entradas/Saídas"
- },
- {
-  "id": "M189",
-  "type": "mcq",
-  "topic": "ENTRADAS/SAÍDAS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Qual é a definição adequada de «Spooling»?",
-  "options": [
-   "Quantidade de dados transferidos por unidade de tempo.",
-   "Colocação de trabalhos numa fila para processamento posterior por um dispositivo.",
-   "Operação em que a execução aguarda a conclusão antes de prosseguir no ponto de chamada.",
-   "Consulta repetida do estado de um dispositivo para detetar disponibilidade."
-  ],
-  "correct": 1,
-  "explanation": "«Spooling»: Colocação de trabalhos numa fila para processamento posterior por um dispositivo. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "14 — Entradas/Saídas"
- },
- {
-  "id": "M190",
-  "type": "mcq",
-  "topic": "ENTRADAS/SAÍDAS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Ao estudar entradas/saídas, como deve ser entendido «Device driver de E/S»?",
-  "options": [
-   "Área temporária usada para absorver diferenças de ritmo entre produtor e consumidor de dados.",
-   "Operação que permite prosseguir e receber indicação da conclusão mais tarde.",
-   "Quantidade de dados transferidos por unidade de tempo.",
-   "Camada de software que apresenta operações uniformes sobre um controlador."
-  ],
-  "correct": 3,
-  "explanation": "«Device driver de E/S»: Camada de software que apresenta operações uniformes sobre um controlador. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "14 — Entradas/Saídas"
- },
- {
-  "id": "M191",
-  "type": "mcq",
-  "topic": "ENTRADAS/SAÍDAS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Qual das seguintes descrições corresponde a «E/S síncrona»?",
-  "options": [
-   "Operação em que a execução aguarda a conclusão antes de prosseguir no ponto de chamada.",
-   "Modelo em que o controlador sinaliza ao CPU que um evento ou operação ocorreu.",
-   "Dispositivo que comunica um fluxo de caracteres, normalmente sem seek.",
-   "Operação que permite prosseguir e receber indicação da conclusão mais tarde."
-  ],
-  "correct": 0,
-  "explanation": "«E/S síncrona»: Operação em que a execução aguarda a conclusão antes de prosseguir no ponto de chamada. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "14 — Entradas/Saídas"
- },
- {
-  "id": "M192",
-  "type": "mcq",
-  "topic": "ENTRADAS/SAÍDAS",
-  "difficulty": "dificil",
-  "priority": true,
-  "question": "Seleciona a explicação correta para o conceito «E/S assíncrona».",
-  "options": [
-   "Evento que informa o sistema de uma mudança de estado de um periférico.",
-   "Operação em que a execução aguarda a conclusão antes de prosseguir no ponto de chamada.",
-   "Operação que permite prosseguir e receber indicação da conclusão mais tarde.",
-   "Camada de software que apresenta operações uniformes sobre um controlador."
-  ],
-  "correct": 2,
-  "explanation": "«E/S assíncrona»: Operação que permite prosseguir e receber indicação da conclusão mais tarde. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "14 — Entradas/Saídas"
- },
- {
-  "id": "M193",
-  "type": "mcq",
-  "topic": "ENTRADAS/SAÍDAS",
-  "difficulty": "facil",
-  "priority": true,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Memory-mapped I/O»?",
-  "options": [
-   "Camada de software que apresenta operações uniformes sobre um controlador.",
-   "Modelo em que o controlador sinaliza ao CPU que um evento ou operação ocorreu.",
-   "Operação em que a execução aguarda a conclusão antes de prosseguir no ponto de chamada.",
-   "Técnica de acesso aos registos do dispositivo através do espaço de endereços de memória."
-  ],
-  "correct": 3,
-  "explanation": "«Memory-mapped I/O»: Técnica de acesso aos registos do dispositivo através do espaço de endereços de memória. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "14 — Entradas/Saídas"
- },
- {
-  "id": "M194",
-  "type": "mcq",
-  "topic": "ENTRADAS/SAÍDAS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Qual é a definição adequada de «Interrupção de E/S»?",
-  "options": [
-   "Quantidade de dados transferidos por unidade de tempo.",
-   "Operação que permite prosseguir e receber indicação da conclusão mais tarde.",
-   "Evento que informa o sistema de uma mudança de estado de um periférico.",
-   "Colocação de trabalhos numa fila para processamento posterior por um dispositivo."
-  ],
-  "correct": 2,
-  "explanation": "«Interrupção de E/S»: Evento que informa o sistema de uma mudança de estado de um periférico. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "14 — Entradas/Saídas"
- },
- {
-  "id": "M195",
-  "type": "mcq",
-  "topic": "ENTRADAS/SAÍDAS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Ao estudar entradas/saídas, como deve ser entendido «Throughput de E/S»?",
-  "options": [
-   "Quantidade de dados transferidos por unidade de tempo.",
-   "Mecanismo para mover dados entre dispositivo e memória com intervenção reduzida do CPU.",
-   "Camada de software que apresenta operações uniformes sobre um controlador.",
-   "Colocação de trabalhos numa fila para processamento posterior por um dispositivo."
-  ],
-  "correct": 0,
-  "explanation": "«Throughput de E/S»: Quantidade de dados transferidos por unidade de tempo. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "14 — Entradas/Saídas"
- },
- {
-  "id": "M196",
-  "type": "mcq",
-  "topic": "SISTEMAS DE FICHEIROS",
-  "difficulty": "facil",
-  "priority": true,
-  "question": "Qual é a definição adequada de «Ficheiro»?",
-  "options": [
-   "Registo de alterações destinado a facilitar a recuperação de consistência após falhas.",
-   "Chamada que tenta ler bytes de um descritor para um buffer de memória.",
-   "Abstração de dados persistentes identificados por um nome e metadados.",
-   "Número usado por um processo para referenciar a sua entrada de ficheiro aberta."
-  ],
-  "correct": 2,
-  "explanation": "«Ficheiro»: Abstração de dados persistentes identificados por um nome e metadados. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "15 — Sistemas de Ficheiros"
- },
- {
-  "id": "M197",
-  "type": "mcq",
-  "topic": "SISTEMAS DE FICHEIROS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Ao estudar sistemas de ficheiros, como deve ser entendido «Diretoria»?",
-  "options": [
-   "Outra entrada de diretoria que referencia o mesmo inode de um ficheiro.",
-   "Estrutura que associa nomes a entradas de ficheiros e organiza o espaço de nomes.",
-   "Registo de alterações destinado a facilitar a recuperação de consistência após falhas.",
-   "Chamada que tenta ler bytes de um descritor para um buffer de memória."
-  ],
-  "correct": 1,
-  "explanation": "«Diretoria»: Estrutura que associa nomes a entradas de ficheiros e organiza o espaço de nomes. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "15 — Sistemas de Ficheiros"
- },
- {
-  "id": "M198",
-  "type": "mcq",
-  "topic": "SISTEMAS DE FICHEIROS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Qual das seguintes descrições corresponde a «Inode»?",
-  "options": [
-   "Estrutura Unix que guarda metadados do ficheiro e referências aos blocos de dados.",
-   "Identificação de ficheiro a partir da raiz do sistema de ficheiros.",
-   "Chamada que tenta ler bytes de um descritor para um buffer de memória.",
-   "Chamada que tenta enviar bytes de um buffer para um descritor."
-  ],
-  "correct": 0,
-  "explanation": "«Inode»: Estrutura Unix que guarda metadados do ficheiro e referências aos blocos de dados. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "15 — Sistemas de Ficheiros"
- },
- {
-  "id": "M199",
-  "type": "mcq",
-  "topic": "SISTEMAS DE FICHEIROS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Seleciona a explicação correta para o conceito «Caminho absoluto».",
-  "options": [
-   "Chamada que altera a posição de leitura ou escrita de um ficheiro com seek.",
-   "Número usado por um processo para referenciar a sua entrada de ficheiro aberta.",
-   "Estrutura que associa nomes a entradas de ficheiros e organiza o espaço de nomes.",
-   "Identificação de ficheiro a partir da raiz do sistema de ficheiros."
-  ],
-  "correct": 3,
-  "explanation": "«Caminho absoluto»: Identificação de ficheiro a partir da raiz do sistema de ficheiros. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "15 — Sistemas de Ficheiros"
- },
- {
-  "id": "M200",
-  "type": "mcq",
-  "topic": "SISTEMAS DE FICHEIROS",
-  "difficulty": "dificil",
-  "priority": true,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Caminho relativo»?",
-  "options": [
-   "Chamada que tenta enviar bytes de um buffer para um descritor.",
-   "Identificação de ficheiro a partir da raiz do sistema de ficheiros.",
-   "Estrutura que associa nomes a entradas de ficheiros e organiza o espaço de nomes.",
-   "Identificação de ficheiro interpretada a partir da diretoria de trabalho atual."
-  ],
-  "correct": 3,
-  "explanation": "«Caminho relativo»: Identificação de ficheiro interpretada a partir da diretoria de trabalho atual. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "15 — Sistemas de Ficheiros"
- },
- {
-  "id": "M201",
-  "type": "mcq",
-  "topic": "SISTEMAS DE FICHEIROS",
-  "difficulty": "facil",
-  "priority": true,
-  "question": "Qual é a definição adequada de «Hard link»?",
-  "options": [
-   "Chamada que abre um ficheiro e devolve um descritor ou um erro.",
-   "Estrutura que associa nomes a entradas de ficheiros e organiza o espaço de nomes.",
-   "Ficheiro especial que contém um caminho para outro objeto.",
-   "Outra entrada de diretoria que referencia o mesmo inode de um ficheiro."
-  ],
-  "correct": 3,
-  "explanation": "«Hard link»: Outra entrada de diretoria que referencia o mesmo inode de um ficheiro. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "15 — Sistemas de Ficheiros"
- },
- {
-  "id": "M202",
-  "type": "mcq",
-  "topic": "SISTEMAS DE FICHEIROS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Ao estudar sistemas de ficheiros, como deve ser entendido «Symbolic link»?",
-  "options": [
-   "Identificação de ficheiro a partir da raiz do sistema de ficheiros.",
-   "Ficheiro especial que contém um caminho para outro objeto.",
-   "Chamada que tenta ler bytes de um descritor para um buffer de memória.",
-   "Outra entrada de diretoria que referencia o mesmo inode de um ficheiro."
-  ],
-  "correct": 1,
-  "explanation": "«Symbolic link»: Ficheiro especial que contém um caminho para outro objeto. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "15 — Sistemas de Ficheiros"
- },
- {
-  "id": "M203",
-  "type": "mcq",
-  "topic": "SISTEMAS DE FICHEIROS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Qual das seguintes descrições corresponde a «Descritor de ficheiro aberto»?",
-  "options": [
-   "Ficheiro especial que contém um caminho para outro objeto.",
-   "Chamada que abre um ficheiro e devolve um descritor ou um erro.",
-   "Número usado por um processo para referenciar a sua entrada de ficheiro aberta.",
-   "Chamada que altera a posição de leitura ou escrita de um ficheiro com seek."
-  ],
-  "correct": 2,
-  "explanation": "«Descritor de ficheiro aberto»: Número usado por um processo para referenciar a sua entrada de ficheiro aberta. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "15 — Sistemas de Ficheiros"
- },
- {
-  "id": "M204",
-  "type": "mcq",
-  "topic": "SISTEMAS DE FICHEIROS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Seleciona a explicação correta para o conceito «open()».",
-  "options": [
-   "Chamada que altera a posição de leitura ou escrita de um ficheiro com seek.",
-   "Chamada que abre um ficheiro e devolve um descritor ou um erro.",
-   "Identificação de ficheiro a partir da raiz do sistema de ficheiros.",
-   "Outra entrada de diretoria que referencia o mesmo inode de um ficheiro."
-  ],
-  "correct": 1,
-  "explanation": "«open()»: Chamada que abre um ficheiro e devolve um descritor ou um erro. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "15 — Sistemas de Ficheiros"
- },
- {
-  "id": "M205",
-  "type": "mcq",
-  "topic": "SISTEMAS DE FICHEIROS",
-  "difficulty": "dificil",
-  "priority": true,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «read()»?",
-  "options": [
-   "Estrutura que associa nomes a entradas de ficheiros e organiza o espaço de nomes.",
-   "Chamada que tenta ler bytes de um descritor para um buffer de memória.",
-   "Identificação de ficheiro interpretada a partir da diretoria de trabalho atual.",
-   "Chamada que altera a posição de leitura ou escrita de um ficheiro com seek."
-  ],
-  "correct": 1,
-  "explanation": "«read()»: Chamada que tenta ler bytes de um descritor para um buffer de memória. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "15 — Sistemas de Ficheiros"
- },
- {
-  "id": "M206",
-  "type": "mcq",
-  "topic": "SISTEMAS DE FICHEIROS",
-  "difficulty": "facil",
-  "priority": true,
-  "question": "Qual é a definição adequada de «write()»?",
-  "options": [
-   "Chamada que tenta enviar bytes de um buffer para um descritor.",
-   "Identificação de ficheiro a partir da raiz do sistema de ficheiros.",
-   "Registo de alterações destinado a facilitar a recuperação de consistência após falhas.",
-   "Identificação de ficheiro interpretada a partir da diretoria de trabalho atual."
-  ],
-  "correct": 0,
-  "explanation": "«write()»: Chamada que tenta enviar bytes de um buffer para um descritor. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "15 — Sistemas de Ficheiros"
- },
- {
-  "id": "M207",
-  "type": "mcq",
-  "topic": "SISTEMAS DE FICHEIROS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Ao estudar sistemas de ficheiros, como deve ser entendido «lseek()»?",
-  "options": [
-   "Chamada que altera a posição de leitura ou escrita de um ficheiro com seek.",
-   "Número usado por um processo para referenciar a sua entrada de ficheiro aberta.",
-   "Identificação de ficheiro interpretada a partir da diretoria de trabalho atual.",
-   "Estrutura Unix que guarda metadados do ficheiro e referências aos blocos de dados."
-  ],
-  "correct": 0,
-  "explanation": "«lseek()»: Chamada que altera a posição de leitura ou escrita de um ficheiro com seek. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "15 — Sistemas de Ficheiros"
- },
- {
-  "id": "M208",
-  "type": "mcq",
-  "topic": "SISTEMAS DE FICHEIROS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Qual das seguintes descrições corresponde a «Journaling»?",
-  "options": [
-   "Registo de alterações destinado a facilitar a recuperação de consistência após falhas.",
-   "Chamada que altera a posição de leitura ou escrita de um ficheiro com seek.",
-   "Chamada que tenta enviar bytes de um buffer para um descritor.",
-   "Abstração de dados persistentes identificados por um nome e metadados."
-  ],
-  "correct": 0,
-  "explanation": "«Journaling»: Registo de alterações destinado a facilitar a recuperação de consistência após falhas. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "15 — Sistemas de Ficheiros"
- },
- {
-  "id": "M209",
-  "type": "mcq",
-  "topic": "TRINCOS DE FICHEIROS",
-  "difficulty": "facil",
-  "priority": false,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «flock()»?",
-  "options": [
-   "Chamada Linux para aplicar e libertar trincos advisory em ficheiros.",
-   "Descritor que no filho referencia a mesma descrição de ficheiro aberta herdada do pai.",
-   "Pedido de trinco partilhado que permite vários leitores simultâneos.",
-   "Trinco que deve abranger toda a atualização para impedir leituras parciais."
-  ],
-  "correct": 0,
-  "explanation": "«flock()»: Chamada Linux para aplicar e libertar trincos advisory em ficheiros. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "13.1 — File Locks"
- },
- {
-  "id": "M210",
-  "type": "mcq",
-  "topic": "TRINCOS DE FICHEIROS",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Qual é a definição adequada de «LOCK_SH»?",
-  "options": [
-   "Trinco que deve abranger toda a atualização para impedir leituras parciais.",
-   "Erro que indica que uma operação não bloqueante teria de aguardar.",
-   "Pedido de trinco partilhado que permite vários leitores simultâneos.",
-   "Sequência de acesso protegido que obtém o trinco antes de ler o ficheiro."
-  ],
-  "correct": 2,
-  "explanation": "«LOCK_SH»: Pedido de trinco partilhado que permite vários leitores simultâneos. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "13.1 — File Locks"
- },
- {
-  "id": "M211",
-  "type": "mcq",
-  "topic": "TRINCOS DE FICHEIROS",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Ao estudar trincos de ficheiros, como deve ser entendido «LOCK_EX»?",
-  "options": [
-   "Descritor que no filho referencia a mesma descrição de ficheiro aberta herdada do pai.",
-   "Tentativa de obter exclusividade imediatamente, falhando se houver trincos incompatíveis.",
-   "Pedido de trinco exclusivo que impede outros trincos incompatíveis.",
-   "Chamada Linux para aplicar e libertar trincos advisory em ficheiros."
-  ],
-  "correct": 2,
-  "explanation": "«LOCK_EX»: Pedido de trinco exclusivo que impede outros trincos incompatíveis. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "13.1 — File Locks"
- },
- {
-  "id": "M212",
-  "type": "mcq",
-  "topic": "TRINCOS DE FICHEIROS",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Qual das seguintes descrições corresponde a «LOCK_UN»?",
-  "options": [
-   "Descritor que no filho referencia a mesma descrição de ficheiro aberta herdada do pai.",
-   "Pedido que liberta um trinco anteriormente adquirido.",
-   "Erro de desenho que pode truncar dados antes da aquisição do trinco exclusivo.",
-   "Pedido de trinco exclusivo que impede outros trincos incompatíveis."
-  ],
-  "correct": 1,
-  "explanation": "«LOCK_UN»: Pedido que liberta um trinco anteriormente adquirido. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "13.1 — File Locks"
- },
- {
-  "id": "M213",
-  "type": "mcq",
-  "topic": "TRINCOS DE FICHEIROS",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "Seleciona a explicação correta para o conceito «LOCK_NB».",
-  "options": [
-   "Modificador que solicita tentativa sem ficar à espera do trinco.",
-   "Mecanismo cooperativo que só protege os acessos de programas que respeitam os trincos.",
-   "Pedido de trinco exclusivo que impede outros trincos incompatíveis.",
-   "Descritor que no filho referencia a mesma descrição de ficheiro aberta herdada do pai."
-  ],
-  "correct": 0,
-  "explanation": "«LOCK_NB»: Modificador que solicita tentativa sem ficar à espera do trinco. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "13.1 — File Locks"
- },
- {
-  "id": "M214",
-  "type": "mcq",
-  "topic": "TRINCOS DE FICHEIROS",
-  "difficulty": "facil",
-  "priority": false,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «EWOULDBLOCK»?",
-  "options": [
-   "Descritor que no filho referencia a mesma descrição de ficheiro aberta herdada do pai.",
-   "Erro que indica que uma operação não bloqueante teria de aguardar.",
-   "Trinco que deve abranger toda a atualização para impedir leituras parciais.",
-   "Pedido de trinco partilhado que permite vários leitores simultâneos."
-  ],
-  "correct": 1,
-  "explanation": "«EWOULDBLOCK»: Erro que indica que uma operação não bloqueante teria de aguardar. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "13.1 — File Locks"
- },
- {
-  "id": "M215",
-  "type": "mcq",
-  "topic": "TRINCOS DE FICHEIROS",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Qual é a definição adequada de «Trinco advisory»?",
-  "options": [
-   "Pedido que liberta um trinco anteriormente adquirido.",
-   "Chamada Linux para aplicar e libertar trincos advisory em ficheiros.",
-   "Mecanismo cooperativo que só protege os acessos de programas que respeitam os trincos.",
-   "Tentativa de obter exclusividade imediatamente, falhando se houver trincos incompatíveis."
-  ],
-  "correct": 2,
-  "explanation": "«Trinco advisory»: Mecanismo cooperativo que só protege os acessos de programas que respeitam os trincos. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "13.1 — File Locks"
- },
- {
-  "id": "M216",
-  "type": "mcq",
-  "topic": "TRINCOS DE FICHEIROS",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Ao estudar trincos de ficheiros, como deve ser entendido «Trinco exclusivo de escrita»?",
-  "options": [
-   "Trinco que permite verificações concorrentes, mas espera por escritores exclusivos.",
-   "Trinco que deve abranger toda a atualização para impedir leituras parciais.",
-   "Descritor que no filho referencia a mesma descrição de ficheiro aberta herdada do pai.",
-   "Pedido de trinco partilhado que permite vários leitores simultâneos."
-  ],
-  "correct": 1,
-  "explanation": "«Trinco exclusivo de escrita»: Trinco que deve abranger toda a atualização para impedir leituras parciais. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "13.1 — File Locks"
- },
- {
-  "id": "M217",
-  "type": "mcq",
-  "topic": "TRINCOS DE FICHEIROS",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Qual das seguintes descrições corresponde a «Trinco partilhado de leitura»?",
-  "options": [
-   "Trinco que permite verificações concorrentes, mas espera por escritores exclusivos.",
-   "Mecanismo cooperativo que só protege os acessos de programas que respeitam os trincos.",
-   "Chamada Linux para aplicar e libertar trincos advisory em ficheiros.",
-   "Erro que indica que uma operação não bloqueante teria de aguardar."
-  ],
-  "correct": 0,
-  "explanation": "«Trinco partilhado de leitura»: Trinco que permite verificações concorrentes, mas espera por escritores exclusivos. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "13.1 — File Locks"
- },
- {
-  "id": "M218",
-  "type": "mcq",
-  "topic": "TRINCOS DE FICHEIROS",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "Seleciona a explicação correta para o conceito «Ordem open-lock-read-unlock-close».",
-  "options": [
-   "Sequência de acesso protegido que obtém o trinco antes de ler o ficheiro.",
-   "Descritor que no filho referencia a mesma descrição de ficheiro aberta herdada do pai.",
-   "Pedido de trinco partilhado que permite vários leitores simultâneos.",
-   "Trinco que permite verificações concorrentes, mas espera por escritores exclusivos."
-  ],
-  "correct": 0,
-  "explanation": "«Ordem open-lock-read-unlock-close»: Sequência de acesso protegido que obtém o trinco antes de ler o ficheiro. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "13.1 — File Locks"
- },
- {
-  "id": "M219",
-  "type": "mcq",
-  "topic": "TRINCOS DE FICHEIROS",
-  "difficulty": "facil",
-  "priority": false,
-  "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «O_TRUNC antes de LOCK_EX»?",
-  "options": [
-   "Chamada Linux para aplicar e libertar trincos advisory em ficheiros.",
-   "Trinco que permite verificações concorrentes, mas espera por escritores exclusivos.",
-   "Sequência de acesso protegido que obtém o trinco antes de ler o ficheiro.",
-   "Erro de desenho que pode truncar dados antes da aquisição do trinco exclusivo."
-  ],
-  "correct": 3,
-  "explanation": "«O_TRUNC antes de LOCK_EX»: Erro de desenho que pode truncar dados antes da aquisição do trinco exclusivo. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "13.1 — File Locks"
- },
- {
-  "id": "M220",
-  "type": "mcq",
-  "topic": "TRINCOS DE FICHEIROS",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Qual é a definição adequada de «Descritor herdado após fork»?",
-  "options": [
-   "Pedido de trinco exclusivo que impede outros trincos incompatíveis.",
-   "Descritor que no filho referencia a mesma descrição de ficheiro aberta herdada do pai.",
-   "Chamada Linux para aplicar e libertar trincos advisory em ficheiros.",
-   "Trinco que permite verificações concorrentes, mas espera por escritores exclusivos."
-  ],
-  "correct": 1,
-  "explanation": "«Descritor herdado após fork»: Descritor que no filho referencia a mesma descrição de ficheiro aberta herdada do pai. A distinção em relação às restantes opções é importante neste tema.",
-  "source": "13.1 — File Locks"
- },
- {
-  "id": "V001",
-  "type": "tf",
-  "topic": "MONITORES",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "Em Sistemas Operativos, «Barbeiro adormecido» corresponde a: Problema clássico que modela um prestador de serviço, clientes e espera limitada.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: Barbeiro adormecido designa problema clássico que modela um prestador de serviço, clientes e espera limitada.",
-  "solution": "A afirmação está correta: Barbeiro adormecido designa problema clássico que modela um prestador de serviço, clientes e espera limitada.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "08 — Monitores"
- },
- {
-  "id": "V002",
-  "type": "tf",
-  "topic": "MONITORES",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "No tema «monitores», «Monitor» significa: Prática necessária porque a condição pode ter mudado quando a tarefa retoma.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «Reverificar condição após wait». «Monitor» significa: Abstração que encapsula estado partilhado e procedimentos protegidos por exclusão mútua.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «Reverificar condição após wait». «Monitor» significa: Abstração que encapsula estado partilhado e procedimentos protegidos por exclusão mútua.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "08 — Monitores"
- },
- {
-  "id": "V003",
-  "type": "tf",
-  "topic": "ORGANIZAÇÃO DOS SO",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Em Sistemas Operativos, «Módulo de kernel» corresponde a: Componente que pode acrescentar funcionalidades ao núcleo sem recompilar todo o sistema.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: Módulo de kernel designa componente que pode acrescentar funcionalidades ao núcleo sem recompilar todo o sistema.",
-  "solution": "A afirmação está correta: Módulo de kernel designa componente que pode acrescentar funcionalidades ao núcleo sem recompilar todo o sistema.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "03 — Organização dos SO"
- },
- {
-  "id": "V004",
-  "type": "tf",
-  "topic": "INTRODUÇÃO A C/POSIX",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "No tema «introdução a c/posix», «main()» significa: Função que apresenta uma mensagem associada ao erro indicado por errno.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «perror()». «main()» significa: Ponto de entrada convencional da execução de um programa C.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «perror()». «main()» significa: Ponto de entrada convencional da execução de um programa C.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "05.1 — Introdução à programação em C"
- },
- {
-  "id": "V005",
-  "type": "tf",
-  "topic": "INTRODUÇÃO A C/POSIX",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Em Sistemas Operativos, «return 0 em main» corresponde a: Indicação convencional de que o programa terminou com sucesso.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: return 0 em main designa indicação convencional de que o programa terminou com sucesso.",
-  "solution": "A afirmação está correta: return 0 em main designa indicação convencional de que o programa terminou com sucesso.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "05.1 — Introdução à programação em C"
- },
- {
-  "id": "V006",
-  "type": "tf",
-  "topic": "CONCORRÊNCIA",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "No tema «concorrência», «Atomicidade» significa: Modelo de comunicação em que os participantes enviam e recebem mensagens.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «Troca de mensagens». «Atomicidade» significa: Propriedade de uma operação ser observada como indivisível perante concorrência.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «Troca de mensagens». «Atomicidade» significa: Propriedade de uma operação ser observada como indivisível perante concorrência.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "06 — Concorrência"
- },
- {
-  "id": "V007",
-  "type": "tf",
-  "topic": "PROCESSOS",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "Em Sistemas Operativos, «PCB» corresponde a: Estrutura do SO com informação sobre o estado e o contexto de um processo.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: PCB designa estrutura do SO com informação sobre o estado e o contexto de um processo.",
-  "solution": "A afirmação está correta: PCB designa estrutura do SO com informação sobre o estado e o contexto de um processo.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "04 — Processos"
- },
- {
-  "id": "V008",
-  "type": "tf",
-  "topic": "ENTRADAS/SAÍDAS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "No tema «entradas/saídas», «E/S orientada a interrupções» significa: Camada de software que apresenta operações uniformes sobre um controlador.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «Device driver de E/S». «E/S orientada a interrupções» significa: Modelo em que o controlador sinaliza ao CPU que um evento ou operação ocorreu.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «Device driver de E/S». «E/S orientada a interrupções» significa: Modelo em que o controlador sinaliza ao CPU que um evento ou operação ocorreu.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "14 — Entradas/Saídas"
- },
- {
-  "id": "V009",
-  "type": "tf",
-  "topic": "SISTEMA COMPUTACIONAL",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Em Sistemas Operativos, «Ciclo de instrução» corresponde a: Sequência de busca, descodificação e execução de instruções pelo processador.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: Ciclo de instrução designa sequência de busca, descodificação e execução de instruções pelo processador.",
-  "solution": "A afirmação está correta: Ciclo de instrução designa sequência de busca, descodificação e execução de instruções pelo processador.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "02 — Sistema Computacional"
- },
- {
-  "id": "V010",
-  "type": "tf",
-  "topic": "THREADS",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "No tema «threads», «Paralelismo real» significa: Fluxo de execução dentro de um processo, com contador de programa e pilha próprios.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «Thread». «Paralelismo real» significa: Execução simultânea de instruções em núcleos ou processadores distintos.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «Thread». «Paralelismo real» significa: Execução simultânea de instruções em núcleos ou processadores distintos.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "05 — Threads"
- },
- {
-  "id": "V011",
-  "type": "tf",
-  "topic": "SISTEMAS DE FICHEIROS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Em Sistemas Operativos, «read()» corresponde a: Chamada que tenta ler bytes de um descritor para um buffer de memória.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: read() designa chamada que tenta ler bytes de um descritor para um buffer de memória.",
-  "solution": "A afirmação está correta: read() designa chamada que tenta ler bytes de um descritor para um buffer de memória.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "15 — Sistemas de Ficheiros"
- },
- {
-  "id": "V012",
-  "type": "tf",
-  "topic": "MEMÓRIA VIRTUAL",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "No tema «memória virtual», «Demand paging» significa: Conjunto de páginas utilizadas recentemente por um processo numa janela temporal.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «Working set». «Demand paging» significa: Técnica que carrega páginas apenas quando são efetivamente necessárias.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «Working set». «Demand paging» significa: Técnica que carrega páginas apenas quando são efetivamente necessárias.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "12 — Memória Virtual"
- },
- {
-  "id": "V013",
-  "type": "tf",
-  "topic": "MONITORES",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "Em Sistemas Operativos, «Sinalização perdida» corresponde a: Situação que se evita mantendo o estado da condição explicitamente e verificando-o num ciclo.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: Sinalização perdida designa situação que se evita mantendo o estado da condição explicitamente e verificando-o num ciclo.",
-  "solution": "A afirmação está correta: Sinalização perdida designa situação que se evita mantendo o estado da condição explicitamente e verificando-o num ciclo.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "08 — Monitores"
- },
- {
-  "id": "V014",
-  "type": "tf",
-  "topic": "ORGANIZAÇÃO DOS SO",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "No tema «organização dos so», «Sistema aberto» significa: Arquitetura que mantém no núcleo um conjunto reduzido de mecanismos essenciais.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «Microkernel». «Sistema aberto» significa: Sistema que disponibiliza o código-fonte sob condições de licença próprias.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «Microkernel». «Sistema aberto» significa: Sistema que disponibiliza o código-fonte sob condições de licença próprias.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "03 — Organização dos SO"
- },
- {
-  "id": "V015",
-  "type": "tf",
-  "topic": "ORGANIZAÇÃO DOS SO",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Em Sistemas Operativos, «Sistema embebido» corresponde a: Sistema computacional integrado num equipamento para executar funções específicas.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: Sistema embebido designa sistema computacional integrado num equipamento para executar funções específicas.",
-  "solution": "A afirmação está correta: Sistema embebido designa sistema computacional integrado num equipamento para executar funções específicas.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "03 — Organização dos SO"
- },
- {
-  "id": "V016",
-  "type": "tf",
-  "topic": "PROCESSOS",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "No tema «processos», «Processo» significa: Estado de processo que aguarda a ocorrência de um evento.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «Estado blocked». «Processo» significa: Instância ativa de um programa, com estado e recursos de execução.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «Estado blocked». «Processo» significa: Instância ativa de um programa, com estado e recursos de execução.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "04 — Processos"
- },
- {
-  "id": "V017",
-  "type": "tf",
-  "topic": "ORGANIZAÇÃO DOS SO",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Em Sistemas Operativos, «Biblioteca de sistema» corresponde a: Conjunto de funções que oferece às aplicações uma interface para serviços do sistema.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: Biblioteca de sistema designa conjunto de funções que oferece às aplicações uma interface para serviços do sistema.",
-  "solution": "A afirmação está correta: Biblioteca de sistema designa conjunto de funções que oferece às aplicações uma interface para serviços do sistema.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "03 — Organização dos SO"
- },
- {
-  "id": "V018",
-  "type": "tf",
-  "topic": "CONCORRÊNCIA",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "No tema «concorrência», «Progresso» significa: Mecanismos que permitem aos processos trocar dados e coordenar ações.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «IPC». «Progresso» significa: Propriedade de que uma decisão de entrada numa região crítica livre não é adiada indefinidamente.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «IPC». «Progresso» significa: Propriedade de que uma decisão de entrada numa região crítica livre não é adiada indefinidamente.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "06 — Concorrência"
- },
- {
-  "id": "V019",
-  "type": "tf",
-  "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "Em Sistemas Operativos, «Page replacement local» corresponde a: Substituição que escolhe páginas pertencentes ao mesmo processo.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: Page replacement local designa substituição que escolhe páginas pertencentes ao mesmo processo.",
-  "solution": "A afirmação está correta: Page replacement local designa substituição que escolhe páginas pertencentes ao mesmo processo.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "13 — Algoritmos de Gestão de Memória"
- },
- {
-  "id": "V020",
-  "type": "tf",
-  "topic": "THREADS",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "No tema «threads», «Pilha por thread» significa: Erro dependente da ordem de acessos concorrentes a dados comuns.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «Condição de corrida entre threads». «Pilha por thread» significa: Área de memória própria de cada thread usada nas chamadas e variáveis automáticas.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «Condição de corrida entre threads». «Pilha por thread» significa: Área de memória própria de cada thread usada nas chamadas e variáveis automáticas.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "05 — Threads"
- },
- {
-  "id": "V021",
-  "type": "tf",
-  "topic": "TRINCOS DE FICHEIROS",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Em Sistemas Operativos, «LOCK_EX» corresponde a: Pedido de trinco exclusivo que impede outros trincos incompatíveis.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: LOCK_EX designa pedido de trinco exclusivo que impede outros trincos incompatíveis.",
-  "solution": "A afirmação está correta: LOCK_EX designa pedido de trinco exclusivo que impede outros trincos incompatíveis.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "13.1 — File Locks"
- },
- {
-  "id": "V022",
-  "type": "tf",
-  "topic": "INTRODUÇÃO A C/POSIX",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "No tema «introdução a c/posix», «Descritor de ficheiro» significa: Ponto de entrada convencional da execução de um programa C.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «main()». «Descritor de ficheiro» significa: Inteiro usado por um processo para identificar uma entrada da sua tabela de ficheiros abertos.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «main()». «Descritor de ficheiro» significa: Inteiro usado por um processo para identificar uma entrada da sua tabela de ficheiros abertos.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "05.1 — Introdução à programação em C"
- },
- {
-  "id": "V023",
-  "type": "tf",
-  "topic": "TRINCOS DE FICHEIROS",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Em Sistemas Operativos, «flock()» corresponde a: Chamada Linux para aplicar e libertar trincos advisory em ficheiros.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: flock() designa chamada Linux para aplicar e libertar trincos advisory em ficheiros.",
-  "solution": "A afirmação está correta: flock() designa chamada Linux para aplicar e libertar trincos advisory em ficheiros.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "13.1 — File Locks"
- },
- {
-  "id": "V024",
-  "type": "tf",
-  "topic": "CONCORRÊNCIA",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "No tema «concorrência», «Starvation» significa: Propriedade de uma operação ser observada como indivisível perante concorrência.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «Atomicidade». «Starvation» significa: Espera indefinida de uma tarefa porque outras continuam a ser favorecidas.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «Atomicidade». «Starvation» significa: Espera indefinida de uma tarefa porque outras continuam a ser favorecidas.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "06 — Concorrência"
- },
- {
-  "id": "V025",
-  "type": "tf",
-  "topic": "SINCRONIZAÇÃO",
-  "difficulty": "dificil",
-  "priority": true,
-  "question": "Em Sistemas Operativos, «Semáforo binário» corresponde a: Semáforo cujo estado útil se limita habitualmente a zero ou um.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: Semáforo binário designa semáforo cujo estado útil se limita habitualmente a zero ou um.",
-  "solution": "A afirmação está correta: Semáforo binário designa semáforo cujo estado útil se limita habitualmente a zero ou um.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "07 — Sincronização"
- },
- {
-  "id": "V026",
-  "type": "tf",
-  "topic": "ENTRADAS/SAÍDAS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "No tema «entradas/saídas», «Dispositivo de bloco» significa: Mecanismo para mover dados entre dispositivo e memória com intervenção reduzida do CPU.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «DMA em E/S». «Dispositivo de bloco» significa: Dispositivo que transfere unidades endereçáveis de dados, como um disco.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «DMA em E/S». «Dispositivo de bloco» significa: Dispositivo que transfere unidades endereçáveis de dados, como um disco.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "14 — Entradas/Saídas"
- },
- {
-  "id": "V027",
-  "type": "tf",
-  "topic": "THREADS",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Em Sistemas Operativos, «pthread_join()» corresponde a: Função que espera pela terminação de uma thread juntável.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: pthread_join() designa função que espera pela terminação de uma thread juntável.",
-  "solution": "A afirmação está correta: pthread_join() designa função que espera pela terminação de uma thread juntável.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "05 — Threads"
- },
- {
-  "id": "V028",
-  "type": "tf",
-  "topic": "CONCORRÊNCIA",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "No tema «concorrência», «Operação test-and-set» significa: Situação em que o resultado depende da ordem imprevisível de operações concorrentes.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «Race condition». «Operação test-and-set» significa: Instrução atómica que pode ser usada na implementação de exclusão mútua.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «Race condition». «Operação test-and-set» significa: Instrução atómica que pode ser usada na implementação de exclusão mútua.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "06 — Concorrência"
- },
- {
-  "id": "V029",
-  "type": "tf",
-  "topic": "MEMÓRIA VIRTUAL",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Em Sistemas Operativos, «Frame» corresponde a: Bloco de dimensão fixa da memória física destinado a receber uma página.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: Frame designa bloco de dimensão fixa da memória física destinado a receber uma página.",
-  "solution": "A afirmação está correta: Frame designa bloco de dimensão fixa da memória física destinado a receber uma página.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "12 — Memória Virtual"
- },
- {
-  "id": "V030",
-  "type": "tf",
-  "topic": "INTRODUÇÃO A C/POSIX",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "No tema «introdução a c/posix», «Compilação com gcc» significa: Tipo inteiro com sinal usado frequentemente para valores devolvidos por read e write.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «ssize_t». «Compilação com gcc» significa: Processo de transformar código-fonte C num executável usando o compilador.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «ssize_t». «Compilação com gcc» significa: Processo de transformar código-fonte C num executável usando o compilador.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "05.1 — Introdução à programação em C"
- },
- {
-  "id": "V031",
-  "type": "tf",
-  "topic": "MEMÓRIA VIRTUAL",
-  "difficulty": "dificil",
-  "priority": true,
-  "question": "Em Sistemas Operativos, «Tabela de páginas» corresponde a: Estrutura que associa páginas virtuais a frames físicos e guarda metadados.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: Tabela de páginas designa estrutura que associa páginas virtuais a frames físicos e guarda metadados.",
-  "solution": "A afirmação está correta: Tabela de páginas designa estrutura que associa páginas virtuais a frames físicos e guarda metadados.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "12 — Memória Virtual"
- },
- {
-  "id": "V032",
-  "type": "tf",
-  "topic": "INTRODUÇÃO A C/POSIX",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "No tema «introdução a c/posix», «Cabeçalho .h» significa: Função de saída formatada para a saída padrão.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «printf()». «Cabeçalho .h» significa: Ficheiro que agrupa declarações, macros e interfaces reutilizáveis em C.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «printf()». «Cabeçalho .h» significa: Ficheiro que agrupa declarações, macros e interfaces reutilizáveis em C.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "05.1 — Introdução à programação em C"
- },
- {
-  "id": "V033",
-  "type": "tf",
-  "topic": "TRINCOS DE FICHEIROS",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Em Sistemas Operativos, «Ordem open-lock-read-unlock-close» corresponde a: Sequência de acesso protegido que obtém o trinco antes de ler o ficheiro.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: Ordem open-lock-read-unlock-close designa sequência de acesso protegido que obtém o trinco antes de ler o ficheiro.",
-  "solution": "A afirmação está correta: Ordem open-lock-read-unlock-close designa sequência de acesso protegido que obtém o trinco antes de ler o ficheiro.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "13.1 — File Locks"
- },
- {
-  "id": "V034",
-  "type": "tf",
-  "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "No tema «algoritmos de gestão de memória», «Clock» significa: Desperdício possível quando um pedido é arredondado para uma potência de dois.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «Fragmentação no buddy». «Clock» significa: Implementação circular de segunda oportunidade para escolher páginas a substituir.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «Fragmentação no buddy». «Clock» significa: Implementação circular de segunda oportunidade para escolher páginas a substituir.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "13 — Algoritmos de Gestão de Memória"
- },
- {
-  "id": "V035",
-  "type": "tf",
-  "topic": "SISTEMAS DE FICHEIROS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Em Sistemas Operativos, «Symbolic link» corresponde a: Ficheiro especial que contém um caminho para outro objeto.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: Symbolic link designa ficheiro especial que contém um caminho para outro objeto.",
-  "solution": "A afirmação está correta: Symbolic link designa ficheiro especial que contém um caminho para outro objeto.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "15 — Sistemas de Ficheiros"
- },
- {
-  "id": "V036",
-  "type": "tf",
-  "topic": "ORGANIZAÇÃO DOS SO",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "No tema «organização dos so», «Soft real-time» significa: Separação de operações permitidas em função do modo de execução.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «Proteção por privilégios». «Soft real-time» significa: Modelo em que atrasos ocasionais são toleráveis, embora indesejáveis.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «Proteção por privilégios». «Soft real-time» significa: Modelo em que atrasos ocasionais são toleráveis, embora indesejáveis.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "03 — Organização dos SO"
- },
- {
-  "id": "V037",
-  "type": "tf",
-  "topic": "ESCALONAMENTO",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "Em Sistemas Operativos, «Escalonamento preemptivo» corresponde a: Modelo em que o sistema pode retirar o CPU a uma tarefa executável.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: Escalonamento preemptivo designa modelo em que o sistema pode retirar o CPU a uma tarefa executável.",
-  "solution": "A afirmação está correta: Escalonamento preemptivo designa modelo em que o sistema pode retirar o CPU a uma tarefa executável.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "09 — Escalonamento"
- },
- {
-  "id": "V038",
-  "type": "tf",
-  "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "No tema «introdução aos sistemas operativos», «Kernel» significa: Interpretador de comandos que permite ao utilizador interagir com o sistema operativo.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «Shell». «Kernel» significa: Componente central do sistema operativo que executa operações privilegiadas.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «Shell». «Kernel» significa: Componente central do sistema operativo que executa operações privilegiadas.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "01 — Introdução aos Sistemas Operativos"
- },
- {
-  "id": "V039",
-  "type": "tf",
-  "topic": "ESCALONAMENTO",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Em Sistemas Operativos, «Aging» corresponde a: Técnica que aumenta gradualmente a prioridade de tarefas à espera para reduzir starvation.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: Aging designa técnica que aumenta gradualmente a prioridade de tarefas à espera para reduzir starvation.",
-  "solution": "A afirmação está correta: Aging designa técnica que aumenta gradualmente a prioridade de tarefas à espera para reduzir starvation.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "09 — Escalonamento"
- },
- {
-  "id": "V040",
-  "type": "tf",
-  "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "No tema «algoritmos de gestão de memória», «Second chance» significa: Variante de first fit que retoma a procura a partir da posição anterior.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «Next fit». «Second chance» significa: Variação de FIFO que consulta o bit de referência antes de expulsar uma página.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «Next fit». «Second chance» significa: Variação de FIFO que consulta o bit de referência antes de expulsar uma página.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "13 — Algoritmos de Gestão de Memória"
- },
- {
-  "id": "V041",
-  "type": "tf",
-  "topic": "MEMÓRIA VIRTUAL",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Em Sistemas Operativos, «Working set» corresponde a: Conjunto de páginas utilizadas recentemente por um processo numa janela temporal.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: Working set designa conjunto de páginas utilizadas recentemente por um processo numa janela temporal.",
-  "solution": "A afirmação está correta: Working set designa conjunto de páginas utilizadas recentemente por um processo numa janela temporal.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "12 — Memória Virtual"
- },
- {
-  "id": "V042",
-  "type": "tf",
-  "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "No tema «algoritmos de gestão de memória», «Pré-paginação» significa: Possibilidade de mais frames provocarem mais falhas de página em certos algoritmos como FIFO.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «Anomalia de Belady». «Pré-paginação» significa: Carregamento antecipado de páginas que se prevê virem a ser utilizadas.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «Anomalia de Belady». «Pré-paginação» significa: Carregamento antecipado de páginas que se prevê virem a ser utilizadas.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "13 — Algoritmos de Gestão de Memória"
- },
- {
-  "id": "V043",
-  "type": "tf",
-  "topic": "INTRODUÇÃO A C/POSIX",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "Em Sistemas Operativos, «size_t» corresponde a: Tipo inteiro sem sinal adequado à representação de dimensões de objetos.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: size_t designa tipo inteiro sem sinal adequado à representação de dimensões de objetos.",
-  "solution": "A afirmação está correta: size_t designa tipo inteiro sem sinal adequado à representação de dimensões de objetos.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "05.1 — Introdução à programação em C"
- },
- {
-  "id": "V044",
-  "type": "tf",
-  "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "No tema «introdução aos sistemas operativos», «Time sharing» significa: Capacidade de manter o funcionamento correto apesar de erros ou falhas.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «Fiabilidade do SO». «Time sharing» significa: Distribuição do tempo de CPU entre várias tarefas para permitir uso interativo.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «Fiabilidade do SO». «Time sharing» significa: Distribuição do tempo de CPU entre várias tarefas para permitir uso interativo.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "01 — Introdução aos Sistemas Operativos"
- },
- {
-  "id": "V045",
-  "type": "tf",
-  "topic": "ESCALONAMENTO",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Em Sistemas Operativos, «Round Robin» corresponde a: Algoritmo que atribui um quantum de CPU e roda pelos processos prontos.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: Round Robin designa algoritmo que atribui um quantum de CPU e roda pelos processos prontos.",
-  "solution": "A afirmação está correta: Round Robin designa algoritmo que atribui um quantum de CPU e roda pelos processos prontos.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "09 — Escalonamento"
- },
- {
-  "id": "V046",
-  "type": "tf",
-  "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
-  "difficulty": "dificil",
-  "priority": true,
-  "question": "No tema «introdução aos sistemas operativos», «Modo utilizador» significa: Representação lógica uniforme que oculta detalhes físicos dos dispositivos.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «Abstração de hardware». «Modo utilizador» significa: Modo de execução com privilégios limitados para as aplicações.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «Abstração de hardware». «Modo utilizador» significa: Modo de execução com privilégios limitados para as aplicações.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "01 — Introdução aos Sistemas Operativos"
- },
- {
-  "id": "V047",
-  "type": "tf",
-  "topic": "MONITORES",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Em Sistemas Operativos, «Mesa dos filósofos» corresponde a: Problema clássico de sincronização que ilustra bloqueios na obtenção de recursos.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: Mesa dos filósofos designa problema clássico de sincronização que ilustra bloqueios na obtenção de recursos.",
-  "solution": "A afirmação está correta: Mesa dos filósofos designa problema clássico de sincronização que ilustra bloqueios na obtenção de recursos.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "08 — Monitores"
- },
- {
-  "id": "V048",
-  "type": "tf",
-  "topic": "MEMÓRIA VIRTUAL",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "No tema «memória virtual», «MMU» significa: Estrutura que associa páginas virtuais a frames físicos e guarda metadados.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «Tabela de páginas». «MMU» significa: Unidade de hardware que traduz endereços virtuais em endereços físicos.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «Tabela de páginas». «MMU» significa: Unidade de hardware que traduz endereços virtuais em endereços físicos.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "12 — Memória Virtual"
- },
- {
-  "id": "V049",
-  "type": "tf",
-  "topic": "MONITORES",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "Em Sistemas Operativos, «Monitor Java» corresponde a: Construção associada a synchronized e aos mecanismos wait/notify.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: Monitor Java designa construção associada a synchronized e aos mecanismos wait/notify.",
-  "solution": "A afirmação está correta: Monitor Java designa construção associada a synchronized e aos mecanismos wait/notify.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "08 — Monitores"
- },
- {
-  "id": "V050",
-  "type": "tf",
-  "topic": "SISTEMAS DE FICHEIROS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "No tema «sistemas de ficheiros», «Hard link» significa: Chamada que tenta ler bytes de um descritor para um buffer de memória.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «read()». «Hard link» significa: Outra entrada de diretoria que referencia o mesmo inode de um ficheiro.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «read()». «Hard link» significa: Outra entrada de diretoria que referencia o mesmo inode de um ficheiro.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "15 — Sistemas de Ficheiros"
- },
- {
-  "id": "V051",
-  "type": "tf",
-  "topic": "ENTRADAS/SAÍDAS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Em Sistemas Operativos, «Buffer» corresponde a: Área temporária usada para absorver diferenças de ritmo entre produtor e consumidor de dados.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: Buffer designa área temporária usada para absorver diferenças de ritmo entre produtor e consumidor de dados.",
-  "solution": "A afirmação está correta: Buffer designa área temporária usada para absorver diferenças de ritmo entre produtor e consumidor de dados.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "14 — Entradas/Saídas"
- },
- {
-  "id": "V052",
-  "type": "tf",
-  "topic": "ENTRADAS/SAÍDAS",
-  "difficulty": "dificil",
-  "priority": true,
-  "question": "No tema «entradas/saídas», «Device driver de E/S» significa: Evento que informa o sistema de uma mudança de estado de um periférico.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «Interrupção de E/S». «Device driver de E/S» significa: Camada de software que apresenta operações uniformes sobre um controlador.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «Interrupção de E/S». «Device driver de E/S» significa: Camada de software que apresenta operações uniformes sobre um controlador.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "14 — Entradas/Saídas"
- },
- {
-  "id": "V053",
-  "type": "tf",
-  "topic": "ESCALONAMENTO",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Em Sistemas Operativos, «Escalonamento não preemptivo» corresponde a: Modelo em que a tarefa mantém o CPU até terminar ou bloquear voluntariamente.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: Escalonamento não preemptivo designa modelo em que a tarefa mantém o CPU até terminar ou bloquear voluntariamente.",
-  "solution": "A afirmação está correta: Escalonamento não preemptivo designa modelo em que a tarefa mantém o CPU até terminar ou bloquear voluntariamente.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "09 — Escalonamento"
- },
- {
-  "id": "V054",
-  "type": "tf",
-  "topic": "THREADS",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "No tema «threads», «pthread_exit()» significa: Thread gerida em espaço de utilizador, sem necessariamente ter escalonamento individual pelo núcleo.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «User thread». «pthread_exit()» significa: Função que termina a thread que a invoca.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «User thread». «pthread_exit()» significa: Função que termina a thread que a invoca.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "05 — Threads"
- },
- {
-  "id": "V055",
-  "type": "tf",
-  "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "Em Sistemas Operativos, «Best fit» corresponde a: Algoritmo que procura o menor bloco livre onde o pedido caiba.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: Best fit designa algoritmo que procura o menor bloco livre onde o pedido caiba.",
-  "solution": "A afirmação está correta: Best fit designa algoritmo que procura o menor bloco livre onde o pedido caiba.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "11 — Introdução à Gestão de Memória"
- },
- {
-  "id": "V056",
-  "type": "tf",
-  "topic": "SISTEMAS DE FICHEIROS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "No tema «sistemas de ficheiros», «Caminho relativo» significa: Chamada que abre um ficheiro e devolve um descritor ou um erro.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «open()». «Caminho relativo» significa: Identificação de ficheiro interpretada a partir da diretoria de trabalho atual.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «open()». «Caminho relativo» significa: Identificação de ficheiro interpretada a partir da diretoria de trabalho atual.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "15 — Sistemas de Ficheiros"
- },
- {
-  "id": "V057",
-  "type": "tf",
-  "topic": "PROCESSOS UNIX/LINUX",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Em Sistemas Operativos, «getppid()» corresponde a: Função que devolve o identificador do processo pai.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: getppid() designa função que devolve o identificador do processo pai.",
-  "solution": "A afirmação está correta: getppid() designa função que devolve o identificador do processo pai.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "10 — Gestão de Processos Unix/Linux"
- },
- {
-  "id": "V058",
-  "type": "tf",
-  "topic": "PROCESSOS UNIX/LINUX",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "No tema «processos unix/linux», «Copy-on-write no fork» significa: Operação do pai que espera por uma alteração do estado de um filho e recolhe a sua terminação.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «wait()». «Copy-on-write no fork» significa: Técnica que adia a cópia de páginas partilhadas até uma escrita.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «wait()». «Copy-on-write no fork» significa: Técnica que adia a cópia de páginas partilhadas até uma escrita.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "10 — Gestão de Processos Unix/Linux"
- },
- {
-  "id": "V059",
-  "type": "tf",
-  "topic": "ENTRADAS/SAÍDAS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Em Sistemas Operativos, «Interrupção de E/S» corresponde a: Evento que informa o sistema de uma mudança de estado de um periférico.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: Interrupção de E/S designa evento que informa o sistema de uma mudança de estado de um periférico.",
-  "solution": "A afirmação está correta: Interrupção de E/S designa evento que informa o sistema de uma mudança de estado de um periférico.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "14 — Entradas/Saídas"
- },
- {
-  "id": "V060",
-  "type": "tf",
-  "topic": "SISTEMA COMPUTACIONAL",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "No tema «sistema computacional», «Cache L1» significa: Notificação originada por um dispositivo ou controlador para chamar a atenção do CPU.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «Interrupção de hardware». «Cache L1» significa: Nível de cache normalmente mais próximo do núcleo e com acesso mais rápido.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «Interrupção de hardware». «Cache L1» significa: Nível de cache normalmente mais próximo do núcleo e com acesso mais rápido.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "02 — Sistema Computacional"
- },
- {
-  "id": "V061",
-  "type": "tf",
-  "topic": "ORGANIZAÇÃO DOS SO",
-  "difficulty": "dificil",
-  "priority": true,
-  "question": "Em Sistemas Operativos, «Hard real-time» corresponde a: Modelo em que falhar um prazo temporal constitui falha do sistema.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: Hard real-time designa modelo em que falhar um prazo temporal constitui falha do sistema.",
-  "solution": "A afirmação está correta: Hard real-time designa modelo em que falhar um prazo temporal constitui falha do sistema.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "03 — Organização dos SO"
- },
- {
-  "id": "V062",
-  "type": "tf",
-  "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "No tema «introdução à gestão de memória», «Partição fixa» significa: Transferência de processos ou regiões entre a memória principal e o armazenamento secundário.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «Swapping». «Partição fixa» significa: Divisão da memória em regiões de dimensão previamente determinada.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «Swapping». «Partição fixa» significa: Divisão da memória em regiões de dimensão previamente determinada.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "11 — Introdução à Gestão de Memória"
- },
- {
-  "id": "V063",
-  "type": "tf",
-  "topic": "SISTEMA COMPUTACIONAL",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Em Sistemas Operativos, «Memória não volátil» corresponde a: Armazenamento que conserva os dados mesmo depois de deixar de receber energia.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: Memória não volátil designa armazenamento que conserva os dados mesmo depois de deixar de receber energia.",
-  "solution": "A afirmação está correta: Memória não volátil designa armazenamento que conserva os dados mesmo depois de deixar de receber energia.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "02 — Sistema Computacional"
- },
- {
-  "id": "V064",
-  "type": "tf",
-  "topic": "THREADS",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "No tema «threads», «Contexto de thread» significa: Função que espera pela terminação de uma thread juntável.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «pthread_join()». «Contexto de thread» significa: Estado privado que inclui registos, contador de programa e pilha.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «pthread_join()». «Contexto de thread» significa: Estado privado que inclui registos, contador de programa e pilha.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "05 — Threads"
- },
- {
-  "id": "V065",
-  "type": "tf",
-  "topic": "TRINCOS DE FICHEIROS",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Em Sistemas Operativos, «Descritor herdado após fork» corresponde a: Descritor que no filho referencia a mesma descrição de ficheiro aberta herdada do pai.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: Descritor herdado após fork designa descritor que no filho referencia a mesma descrição de ficheiro aberta herdada do pai.",
-  "solution": "A afirmação está correta: Descritor herdado após fork designa descritor que no filho referencia a mesma descrição de ficheiro aberta herdada do pai.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "13.1 — File Locks"
- },
- {
-  "id": "V066",
-  "type": "tf",
-  "topic": "INTRODUÇÃO A C/POSIX",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "No tema «introdução a c/posix», «-Wall -Wextra» significa: Tipo inteiro sem sinal adequado à representação de dimensões de objetos.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «size_t». «-Wall -Wextra» significa: Opções do compilador que ativam avisos úteis sobre possíveis problemas no código.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «size_t». «-Wall -Wextra» significa: Opções do compilador que ativam avisos úteis sobre possíveis problemas no código.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "05.1 — Introdução à programação em C"
- },
- {
-  "id": "V067",
-  "type": "tf",
-  "topic": "SISTEMA COMPUTACIONAL",
-  "difficulty": "dificil",
-  "priority": true,
-  "question": "Em Sistemas Operativos, «Localidade temporal» corresponde a: Tendência para voltar a aceder a dados utilizados recentemente.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: Localidade temporal designa tendência para voltar a aceder a dados utilizados recentemente.",
-  "solution": "A afirmação está correta: Localidade temporal designa tendência para voltar a aceder a dados utilizados recentemente.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "02 — Sistema Computacional"
- },
- {
-  "id": "V068",
-  "type": "tf",
-  "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "No tema «algoritmos de gestão de memória», «Buddy system» significa: Substituição que escolhe páginas pertencentes ao mesmo processo.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «Page replacement local». «Buddy system» significa: Alocador que divide e junta blocos em potências de dois.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «Page replacement local». «Buddy system» significa: Alocador que divide e junta blocos em potências de dois.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "13 — Algoritmos de Gestão de Memória"
- },
- {
-  "id": "V069",
-  "type": "tf",
-  "topic": "CONCORRÊNCIA",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Em Sistemas Operativos, «Exclusão mútua» corresponde a: Propriedade que impede entradas simultâneas incompatíveis numa secção crítica.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: Exclusão mútua designa propriedade que impede entradas simultâneas incompatíveis numa secção crítica.",
-  "solution": "A afirmação está correta: Exclusão mútua designa propriedade que impede entradas simultâneas incompatíveis numa secção crítica.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "06 — Concorrência"
- },
- {
-  "id": "V070",
-  "type": "tf",
-  "topic": "SISTEMAS DE FICHEIROS",
-  "difficulty": "dificil",
-  "priority": true,
-  "question": "No tema «sistemas de ficheiros», «Journaling» significa: Identificação de ficheiro a partir da raiz do sistema de ficheiros.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «Caminho absoluto». «Journaling» significa: Registo de alterações destinado a facilitar a recuperação de consistência após falhas.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «Caminho absoluto». «Journaling» significa: Registo de alterações destinado a facilitar a recuperação de consistência após falhas.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "15 — Sistemas de Ficheiros"
- },
- {
-  "id": "V071",
-  "type": "tf",
-  "topic": "SISTEMA COMPUTACIONAL",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Em Sistemas Operativos, «Program counter» corresponde a: Registo que identifica a próxima instrução a executar.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: Program counter designa registo que identifica a próxima instrução a executar.",
-  "solution": "A afirmação está correta: Program counter designa registo que identifica a próxima instrução a executar.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "02 — Sistema Computacional"
- },
- {
-  "id": "V072",
-  "type": "tf",
-  "topic": "MONITORES",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "No tema «monitores», «Reverificar condição após wait» significa: Variante em que a tarefa acordada compete novamente pelo monitor antes de continuar.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «Semântica Mesa». «Reverificar condição após wait» significa: Prática necessária porque a condição pode ter mudado quando a tarefa retoma.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «Semântica Mesa». «Reverificar condição após wait» significa: Prática necessária porque a condição pode ter mudado quando a tarefa retoma.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "08 — Monitores"
- },
- {
-  "id": "V073",
-  "type": "tf",
-  "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "Em Sistemas Operativos, «Proteção de memória» corresponde a: Mecanismo que impede acessos não autorizados a regiões de outros processos.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: Proteção de memória designa mecanismo que impede acessos não autorizados a regiões de outros processos.",
-  "solution": "A afirmação está correta: Proteção de memória designa mecanismo que impede acessos não autorizados a regiões de outros processos.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "11 — Introdução à Gestão de Memória"
- },
- {
-  "id": "V074",
-  "type": "tf",
-  "topic": "SINCRONIZAÇÃO",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "No tema «sincronização», «Leitores-escritores» significa: Objeto de sincronização com contador e operações atómicas de espera e sinalização.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «Semáforo». «Leitores-escritores» significa: Problema de coordenação entre leituras simultâneas e modificações exclusivas.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «Semáforo». «Leitores-escritores» significa: Problema de coordenação entre leituras simultâneas e modificações exclusivas.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "07 — Sincronização"
- },
- {
-  "id": "V075",
-  "type": "tf",
-  "topic": "SINCRONIZAÇÃO",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Em Sistemas Operativos, «Produtor-consumidor» corresponde a: Problema de sincronização entre quem acrescenta dados a um buffer e quem os retira.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: Produtor-consumidor designa problema de sincronização entre quem acrescenta dados a um buffer e quem os retira.",
-  "solution": "A afirmação está correta: Produtor-consumidor designa problema de sincronização entre quem acrescenta dados a um buffer e quem os retira.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "07 — Sincronização"
- },
- {
-  "id": "V076",
-  "type": "tf",
-  "topic": "SINCRONIZAÇÃO",
-  "difficulty": "dificil",
-  "priority": true,
-  "question": "No tema «sincronização», «Mutex» significa: Problema de coordenação entre leituras simultâneas e modificações exclusivas.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «Leitores-escritores». «Mutex» significa: Mecanismo de exclusão mútua para proteger uma região crítica.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «Leitores-escritores». «Mutex» significa: Mecanismo de exclusão mútua para proteger uma região crítica.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "07 — Sincronização"
- },
- {
-  "id": "V077",
-  "type": "tf",
-  "topic": "ORGANIZAÇÃO DOS SO",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Em Sistemas Operativos, «Hipervisor» corresponde a: Software responsável por criar e gerir máquinas virtuais.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: Hipervisor designa software responsável por criar e gerir máquinas virtuais.",
-  "solution": "A afirmação está correta: Hipervisor designa software responsável por criar e gerir máquinas virtuais.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "03 — Organização dos SO"
- },
- {
-  "id": "V078",
-  "type": "tf",
-  "topic": "SINCRONIZAÇÃO",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "No tema «sincronização», «Semáforo contador» significa: Problema de sincronização entre quem acrescenta dados a um buffer e quem os retira.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «Produtor-consumidor». «Semáforo contador» significa: Semáforo que permite representar várias unidades disponíveis de um recurso.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «Produtor-consumidor». «Semáforo contador» significa: Semáforo que permite representar várias unidades disponíveis de um recurso.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "07 — Sincronização"
- },
- {
-  "id": "V079",
-  "type": "tf",
-  "topic": "ESCALONAMENTO",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "Em Sistemas Operativos, «Tempo de resposta» corresponde a: Intervalo entre a chegada de um pedido e o primeiro atendimento da CPU.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: Tempo de resposta designa intervalo entre a chegada de um pedido e o primeiro atendimento da CPU.",
-  "solution": "A afirmação está correta: Tempo de resposta designa intervalo entre a chegada de um pedido e o primeiro atendimento da CPU.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "09 — Escalonamento"
- },
- {
-  "id": "V080",
-  "type": "tf",
-  "topic": "SINCRONIZAÇÃO",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "No tema «sincronização», «Inicialização de semáforo a zero» significa: Semáforo cujo estado útil se limita habitualmente a zero ou um.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «Semáforo binário». «Inicialização de semáforo a zero» significa: Configuração útil para sinalização quando uma tarefa deve esperar por um evento futuro.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «Semáforo binário». «Inicialização de semáforo a zero» significa: Configuração útil para sinalização quando uma tarefa deve esperar por um evento futuro.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "07 — Sincronização"
- },
- {
-  "id": "V081",
-  "type": "tf",
-  "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Em Sistemas Operativos, «Modo núcleo» corresponde a: Modo em que se podem executar instruções privilegiadas e controlar o hardware.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: Modo núcleo designa modo em que se podem executar instruções privilegiadas e controlar o hardware.",
-  "solution": "A afirmação está correta: Modo núcleo designa modo em que se podem executar instruções privilegiadas e controlar o hardware.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "01 — Introdução aos Sistemas Operativos"
- },
- {
-  "id": "V082",
-  "type": "tf",
-  "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "No tema «algoritmos de gestão de memória», «FIFO de páginas» significa: Variação de FIFO que consulta o bit de referência antes de expulsar uma página.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «Second chance». «FIFO de páginas» significa: Algoritmo que substitui a página há mais tempo residente segundo a fila de chegada.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «Second chance». «FIFO de páginas» significa: Algoritmo que substitui a página há mais tempo residente segundo a fila de chegada.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "13 — Algoritmos de Gestão de Memória"
- },
- {
-  "id": "V083",
-  "type": "tf",
-  "topic": "CONCORRÊNCIA",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Em Sistemas Operativos, «Troca de mensagens» corresponde a: Modelo de comunicação em que os participantes enviam e recebem mensagens.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: Troca de mensagens designa modelo de comunicação em que os participantes enviam e recebem mensagens.",
-  "solution": "A afirmação está correta: Troca de mensagens designa modelo de comunicação em que os participantes enviam e recebem mensagens.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "06 — Concorrência"
- },
- {
-  "id": "V084",
-  "type": "tf",
-  "topic": "ENTRADAS/SAÍDAS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "No tema «entradas/saídas», «Spooling» significa: Técnica de acesso aos registos do dispositivo através do espaço de endereços de memória.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «Memory-mapped I/O». «Spooling» significa: Colocação de trabalhos numa fila para processamento posterior por um dispositivo.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «Memory-mapped I/O». «Spooling» significa: Colocação de trabalhos numa fila para processamento posterior por um dispositivo.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "14 — Entradas/Saídas"
- },
- {
-  "id": "V085",
-  "type": "tf",
-  "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "Em Sistemas Operativos, «Next fit» corresponde a: Variante de first fit que retoma a procura a partir da posição anterior.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: Next fit designa variante de first fit que retoma a procura a partir da posição anterior.",
-  "solution": "A afirmação está correta: Next fit designa variante de first fit que retoma a procura a partir da posição anterior.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "13 — Algoritmos de Gestão de Memória"
- },
- {
-  "id": "V086",
-  "type": "tf",
-  "topic": "CONCORRÊNCIA",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "No tema «concorrência», «Memória partilhada» significa: Propriedade que impede entradas simultâneas incompatíveis numa secção crítica.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «Exclusão mútua». «Memória partilhada» significa: Região acessível por mais de um processo para comunicação de dados.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «Exclusão mútua». «Memória partilhada» significa: Região acessível por mais de um processo para comunicação de dados.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "06 — Concorrência"
- },
- {
-  "id": "V087",
-  "type": "tf",
-  "topic": "ESCALONAMENTO",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Em Sistemas Operativos, «Tempo de espera» corresponde a: Tempo total em que um processo permanece pronto sem executar.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: Tempo de espera designa tempo total em que um processo permanece pronto sem executar.",
-  "solution": "A afirmação está correta: Tempo de espera designa tempo total em que um processo permanece pronto sem executar.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "09 — Escalonamento"
- },
- {
-  "id": "V088",
-  "type": "tf",
-  "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
-  "difficulty": "dificil",
-  "priority": true,
-  "question": "No tema «introdução aos sistemas operativos», «Shell» significa: Evento que desvia o fluxo de execução para uma rotina de tratamento apropriada.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «Interrupção». «Shell» significa: Interpretador de comandos que permite ao utilizador interagir com o sistema operativo.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «Interrupção». «Shell» significa: Interpretador de comandos que permite ao utilizador interagir com o sistema operativo.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "01 — Introdução aos Sistemas Operativos"
- },
- {
-  "id": "V089",
-  "type": "tf",
-  "topic": "SINCRONIZAÇÃO",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Em Sistemas Operativos, «Espera circular» corresponde a: Condição de deadlock em que tarefas formam um ciclo de dependências por recursos.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: Espera circular designa condição de deadlock em que tarefas formam um ciclo de dependências por recursos.",
-  "solution": "A afirmação está correta: Espera circular designa condição de deadlock em que tarefas formam um ciclo de dependências por recursos.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "07 — Sincronização"
- },
- {
-  "id": "V090",
-  "type": "tf",
-  "topic": "INTRODUÇÃO A C/POSIX",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "No tema «introdução a c/posix», «ssize_t» significa: Número de argumentos recebidos por main, incluindo o nome do programa.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «argc». «ssize_t» significa: Tipo inteiro com sinal usado frequentemente para valores devolvidos por read e write.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «argc». «ssize_t» significa: Tipo inteiro com sinal usado frequentemente para valores devolvidos por read e write.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "05.1 — Introdução à programação em C"
- },
- {
-  "id": "V091",
-  "type": "tf",
-  "topic": "SISTEMA COMPUTACIONAL",
-  "difficulty": "dificil",
-  "priority": true,
-  "question": "Em Sistemas Operativos, «Localidade espacial» corresponde a: Tendência para aceder a endereços próximos dos utilizados recentemente.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: Localidade espacial designa tendência para aceder a endereços próximos dos utilizados recentemente.",
-  "solution": "A afirmação está correta: Localidade espacial designa tendência para aceder a endereços próximos dos utilizados recentemente.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "02 — Sistema Computacional"
- },
- {
-  "id": "V092",
-  "type": "tf",
-  "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "No tema «introdução à gestão de memória», «Partição variável» significa: Algoritmo que coloca um pedido no primeiro bloco livre suficientemente grande.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «First fit». «Partição variável» significa: Divisão da memória em regiões adaptadas ao tamanho dos pedidos.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «First fit». «Partição variável» significa: Divisão da memória em regiões adaptadas ao tamanho dos pedidos.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "11 — Introdução à Gestão de Memória"
- },
- {
-  "id": "V093",
-  "type": "tf",
-  "topic": "SISTEMA COMPUTACIONAL",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Em Sistemas Operativos, «Controlador de dispositivo» corresponde a: Hardware que comanda um periférico e fornece uma interface ao computador.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: Controlador de dispositivo designa hardware que comanda um periférico e fornece uma interface ao computador.",
-  "solution": "A afirmação está correta: Controlador de dispositivo designa hardware que comanda um periférico e fornece uma interface ao computador.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "02 — Sistema Computacional"
- },
- {
-  "id": "V094",
-  "type": "tf",
-  "topic": "PROCESSOS UNIX/LINUX",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "No tema «processos unix/linux», «waitpid()» significa: Sinal cuja ação é terminar o processo e que não pode ser intercetado ou ignorado.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «SIGKILL». «waitpid()» significa: Operação que permite esperar por um processo filho específico e recolher o estado.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «SIGKILL». «waitpid()» significa: Operação que permite esperar por um processo filho específico e recolher o estado.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "10 — Gestão de Processos Unix/Linux"
- },
- {
-  "id": "V095",
-  "type": "tf",
-  "topic": "PROCESSOS UNIX/LINUX",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Em Sistemas Operativos, «execve()» corresponde a: Chamada que substitui a imagem do processo atual por um novo programa.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: execve() designa chamada que substitui a imagem do processo atual por um novo programa.",
-  "solution": "A afirmação está correta: execve() designa chamada que substitui a imagem do processo atual por um novo programa.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "10 — Gestão de Processos Unix/Linux"
- },
- {
-  "id": "V096",
-  "type": "tf",
-  "topic": "SISTEMAS DE FICHEIROS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "No tema «sistemas de ficheiros», «Caminho absoluto» significa: Número usado por um processo para referenciar a sua entrada de ficheiro aberta.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «Descritor de ficheiro aberto». «Caminho absoluto» significa: Identificação de ficheiro a partir da raiz do sistema de ficheiros.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «Descritor de ficheiro aberto». «Caminho absoluto» significa: Identificação de ficheiro a partir da raiz do sistema de ficheiros.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "15 — Sistemas de Ficheiros"
- },
- {
-  "id": "V097",
-  "type": "tf",
-  "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "Em Sistemas Operativos, «Memória principal» corresponde a: RAM na qual residem as instruções e os dados em utilização.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: Memória principal designa rAM na qual residem as instruções e os dados em utilização.",
-  "solution": "A afirmação está correta: Memória principal designa rAM na qual residem as instruções e os dados em utilização.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "11 — Introdução à Gestão de Memória"
- },
- {
-  "id": "V098",
-  "type": "tf",
-  "topic": "ENTRADAS/SAÍDAS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "No tema «entradas/saídas», «E/S síncrona» significa: Quantidade de dados transferidos por unidade de tempo.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «Throughput de E/S». «E/S síncrona» significa: Operação em que a execução aguarda a conclusão antes de prosseguir no ponto de chamada.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «Throughput de E/S». «E/S síncrona» significa: Operação em que a execução aguarda a conclusão antes de prosseguir no ponto de chamada.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "14 — Entradas/Saídas"
- },
- {
-  "id": "V099",
-  "type": "tf",
-  "topic": "PROCESSOS UNIX/LINUX",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Em Sistemas Operativos, «Órfão» corresponde a: Processo cujo pai terminou antes dele, ficando sujeito a adoção por outro processo.",
-  "correct": "V",
-  "explanation": "A afirmação está correta: Órfão designa processo cujo pai terminou antes dele, ficando sujeito a adoção por outro processo.",
-  "solution": "A afirmação está correta: Órfão designa processo cujo pai terminou antes dele, ficando sujeito a adoção por outro processo.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "10 — Gestão de Processos Unix/Linux"
- },
- {
-  "id": "V100",
-  "type": "tf",
-  "topic": "CONCORRÊNCIA",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "No tema «concorrência», «IPC» significa: Trecho de código que manipula recursos partilhados e requer coordenação.",
-  "correct": "F",
-  "explanation": "A afirmação é falsa: essa descrição refere-se a «Secção crítica». «IPC» significa: Mecanismos que permitem aos processos trocar dados e coordenar ações.",
-  "solution": "A afirmação é falsa: essa descrição refere-se a «Secção crítica». «IPC» significa: Mecanismos que permitem aos processos trocar dados e coordenar ações.",
-  "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
-  "source": "06 — Concorrência"
- },
- {
-  "id": "D001",
-  "type": "open",
-  "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
-  "difficulty": "dificil",
-  "priority": true,
-  "question": "Distingue modo utilizador de modo núcleo e explica a vantagem desta separação.",
-  "solution": "No modo utilizador, aplicações executam com privilégios limitados; no modo núcleo, o SO pode realizar instruções privilegiadas. A separação protege o hardware e os recursos contra acessos indevidos.",
-  "rubric": "Identificar os dois modos e justificar a proteção.",
-  "source": "01 — Introdução aos Sistemas Operativos"
- },
- {
-  "id": "D002",
-  "type": "open",
-  "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Explica por que motivo as chamadas ao sistema são necessárias mesmo quando existe uma biblioteca de funções.",
-  "solution": "As aplicações não podem executar diretamente operações privilegiadas. Uma biblioteca pode expor uma API, mas o pedido ao núcleo é feito através de uma chamada ao sistema, sob controlo de permissões e argumentos.",
-  "rubric": "Distinguir API de system call e referir proteção.",
-  "source": "01 — Introdução aos Sistemas Operativos"
- },
- {
-  "id": "D003",
-  "type": "open",
-  "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Explica a diferença entre multiprogramação e time sharing.",
-  "solution": "A multiprogramação mantém vários programas disponíveis para ocupar o CPU quando um fica bloqueado. O time sharing reparte o tempo do CPU por tarefas, promovendo interatividade e resposta rápida.",
-  "rubric": "Definir ambos e explicitar a finalidade.",
-  "source": "01 — Introdução aos Sistemas Operativos"
- },
- {
-  "id": "D004",
-  "type": "open",
-  "topic": "SISTEMA COMPUTACIONAL",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Compara polling e interrupções na comunicação com um periférico.",
-  "solution": "No polling o CPU consulta repetidamente o estado do dispositivo; com interrupções o controlador avisa quando ocorre um evento. Polling pode ser eficiente para esperas muito curtas; interrupções evitam consultas contínuas.",
-  "rubric": "Definições, diferença e pelo menos uma vantagem/limitação.",
-  "source": "02 — Sistema Computacional"
- },
- {
-  "id": "D005",
-  "type": "open",
-  "topic": "SISTEMA COMPUTACIONAL",
-  "difficulty": "dificil",
-  "priority": true,
-  "question": "Explica como o DMA reduz o trabalho do CPU numa transferência de E/S.",
-  "solution": "O CPU prepara a operação, indicando origem, destino e dimensão, e o controlador DMA transfere os dados entre dispositivo e memória. O CPU não precisa copiar cada byte, sendo informado da conclusão.",
-  "rubric": "Descrever preparação, transferência e conclusão.",
-  "source": "02 — Sistema Computacional"
- },
- {
-  "id": "D006",
-  "type": "open",
-  "topic": "SISTEMA COMPUTACIONAL",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Distingue localidade temporal de localidade espacial e relaciona-as com a cache.",
-  "solution": "Localidade temporal: dados usados recentemente tendem a voltar a ser usados. Localidade espacial: endereços próximos tendem a ser acedidos. A cache explora ambas para reduzir acessos à RAM.",
-  "rubric": "Definir ambas e explicar a cache.",
-  "source": "02 — Sistema Computacional"
- },
- {
-  "id": "D007",
-  "type": "open",
-  "topic": "ORGANIZAÇÃO DOS SO",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Compara uma arquitetura monolítica com um microkernel.",
-  "solution": "Núcleo monolítico: muitos serviços executam no espaço privilegiado. Microkernel: mantém mecanismos essenciais no núcleo e desloca mais serviços para processos externos. Há diferenças de isolamento, desempenho e complexidade de comunicação.",
-  "rubric": "Identificar localização dos serviços e uma consequência.",
-  "source": "03 — Organização dos SO"
- },
- {
-  "id": "D008",
-  "type": "open",
-  "topic": "ORGANIZAÇÃO DOS SO",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Distingue hard real-time e soft real-time e dá um exemplo de impacto de falha de prazo.",
-  "solution": "Em hard real-time, falhar um prazo constitui falha do sistema; em soft real-time, atrasos ocasionais degradam o serviço mas podem ser tolerados. Ex.: controlo industrial versus multimédia.",
-  "rubric": "Definição e consequência do prazo.",
-  "source": "03 — Organização dos SO"
- },
- {
-  "id": "D009",
-  "type": "open",
-  "topic": "ORGANIZAÇÃO DOS SO",
-  "difficulty": "dificil",
-  "priority": true,
-  "question": "Explica a função de um hipervisor e distingue anfitrião e convidado.",
-  "solution": "O hipervisor virtualiza recursos para executar máquinas virtuais. O sistema anfitrião fornece a infraestrutura e o convidado é o sistema operativo que corre no ambiente virtualizado.",
-  "rubric": "Explicar virtualização e papéis.",
-  "source": "03 — Organização dos SO"
- },
- {
-  "id": "D010",
-  "type": "open",
-  "topic": "PROCESSOS",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Explica os estados ready, running e blocked de um processo e exemplifica transições.",
-  "solution": "Ready: pronto para receber CPU; running: a executar; blocked: à espera de evento. O escalonador passa de ready para running; uma E/S pode levar de running para blocked; concluída a E/S, regressa a ready.",
-  "rubric": "Três estados e duas transições corretas.",
-  "source": "04 — Processos"
- },
- {
-  "id": "D011",
-  "type": "open",
-  "topic": "PROCESSOS",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Explica o que guarda um PCB e porque é necessário durante uma mudança de contexto.",
-  "solution": "O PCB guarda identificador, estado, registos e contexto do processo. O SO salva o estado da tarefa que sai do CPU e recupera o de outra, permitindo retomar a execução corretamente.",
-  "rubric": "PCB, guardar e restaurar.",
-  "source": "04 — Processos"
- },
- {
-  "id": "D012",
-  "type": "open",
-  "topic": "PROCESSOS",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Distingue processo e programa e explica a razão de poder haver vários processos do mesmo programa.",
-  "solution": "Programa é ficheiro/instruções passivas; processo é instância em execução com estado e recursos. Várias instâncias podem correr o mesmo código, tendo PIDs e estados próprios.",
-  "rubric": "Definições e instâncias.",
-  "source": "04 — Processos"
- },
- {
-  "id": "D013",
-  "type": "open",
-  "topic": "THREADS",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "Compara processos e threads quanto à memória, robustez e custo de criação.",
-  "solution": "Processos têm espaços de endereçamento isolados; threads do mesmo processo partilham memória e recursos, mas têm pilhas e registos próprios. Threads tendem a ser mais leves; uma falha fatal numa thread pode terminar o processo.",
-  "rubric": "Memória, custo e robustez.",
-  "source": "05 — Threads"
- },
- {
-  "id": "D014",
-  "type": "open",
-  "topic": "THREADS",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Qual é a função de pthread_create e pthread_join numa aplicação com duas threads?",
-  "solution": "pthread_create inicia a nova thread com função de entrada e argumento; pthread_join espera pela sua terminação e pode recolher o resultado. O join evita que a thread principal prossiga antes da conclusão exigida.",
-  "rubric": "Indicar criação e sincronização.",
-  "source": "05 — Threads"
- },
- {
-  "id": "D015",
-  "type": "open",
-  "topic": "THREADS",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Explica a diferença entre concorrência e paralelismo, considerando um computador com um e dois núcleos.",
-  "solution": "Concorrência permite progresso de várias tarefas por alternância; paralelismo executa tarefas simultaneamente em núcleos diferentes. Um único núcleo pode oferecer concorrência sem paralelismo real.",
-  "rubric": "Definições e exemplo de núcleos.",
-  "source": "05 — Threads"
- },
- {
-  "id": "D016",
-  "type": "open",
-  "topic": "CONCORRÊNCIA",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Define race condition e apresenta uma situação em que pode ocorrer.",
-  "solution": "Uma race condition surge quando o resultado depende da ordem de acessos concorrentes a dados partilhados. Ex.: duas threads incrementam o mesmo contador sem sincronização e perdem atualizações.",
-  "rubric": "Definição e exemplo.",
-  "source": "06 — Concorrência"
- },
- {
-  "id": "D017",
-  "type": "open",
-  "topic": "CONCORRÊNCIA",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "Indica as três propriedades clássicas de uma solução de secção crítica e explica cada uma.",
-  "solution": "Exclusão mútua: só um fluxo incompatível entra; progresso: não se adia indevidamente a decisão de entrada quando está livre; espera limitada: não ocorre ultrapassagem sem limite para quem espera.",
-  "rubric": "Mencionar e explicar as três.",
-  "source": "06 — Concorrência"
- },
- {
-  "id": "D018",
-  "type": "open",
-  "topic": "CONCORRÊNCIA",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Distingue deadlock de starvation e indica uma medida de mitigação.",
-  "solution": "Deadlock: conjunto de tarefas bloqueado por dependências de espera; starvation: uma tarefa permanece indefinidamente preterida. Ordenar a aquisição de recursos reduz deadlocks; aging pode atenuar starvation.",
-  "rubric": "Definições e mitigação adequada.",
-  "source": "06 — Concorrência"
- },
- {
-  "id": "D019",
-  "type": "open",
-  "topic": "SINCRONIZAÇÃO",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Explica as operações sem_wait e sem_post num semáforo inicializado a zero.",
-  "solution": "sem_wait aguarda até existir unidade disponível e decrementa atomicamente; sem_post acrescenta disponibilidade e pode desbloquear quem espera. Inicialização a zero permite sinalizar a ocorrência futura de um evento.",
-  "rubric": "Operações e efeito do zero.",
-  "source": "07 — Sincronização"
- },
- {
-  "id": "D020",
-  "type": "open",
-  "topic": "SINCRONIZAÇÃO",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Descreve uma solução com semáforos para evitar que um consumidor retire dados de um buffer vazio.",
-  "solution": "Usa semáforo itens iniciado a zero: produtor coloca dados e faz sem_post(itens); consumidor executa sem_wait(itens) antes de retirar. É necessário proteger separadamente o acesso concorrente ao buffer.",
-  "rubric": "Ordem de operações e referência ao mutex.",
-  "source": "07 — Sincronização"
- },
- {
-  "id": "D021",
-  "type": "open",
-  "topic": "SINCRONIZAÇÃO",
-  "difficulty": "dificil",
-  "priority": true,
-  "question": "Explica como uma ordem fixa de aquisição de dois mutexes ajuda a prevenir deadlock.",
-  "solution": "Se todas as threads pedem os mutexes sempre pela mesma ordem, evita-se uma espera circular em que cada uma detém um mutex e espera pelo outro.",
-  "rubric": "Ordem fixa e ausência de espera circular.",
-  "source": "07 — Sincronização"
- },
- {
-  "id": "D022",
-  "type": "open",
-  "topic": "SINCRONIZAÇÃO",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Distingue semáforo contador, semáforo binário e mutex.",
-  "solution": "Semáforo contador gere várias unidades; binário representa disponibilidade 0/1; mutex expressa posse exclusiva com disciplina de bloquear/desbloquear pelo detentor.",
-  "rubric": "Três mecanismos e casos de uso.",
-  "source": "07 — Sincronização"
- },
- {
-  "id": "D023",
-  "type": "open",
-  "topic": "SINCRONIZAÇÃO",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "O que é rendezvous entre duas threads e como se implementa sem criar deadlock?",
-  "solution": "Cada thread assinala a sua chegada num semáforo próprio e depois espera no semáforo da outra. Sinalizar antes de esperar evita que ambas bloqueiem sem produzir sinalização.",
-  "rubric": "Coordenação e ordem signal antes de wait.",
-  "source": "07 — Sincronização"
- },
- {
-  "id": "D024",
-  "type": "open",
-  "topic": "MONITORES",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Define monitor e explica o papel das variáveis de condição.",
-  "solution": "Monitor encapsula dados e operações com exclusão mútua. Variáveis de condição permitem suspender uma thread até haver alteração relevante do estado, evitando espera ocupada.",
-  "rubric": "Definição e condição.",
-  "source": "08 — Monitores"
- },
- {
-  "id": "D025",
-  "type": "open",
-  "topic": "MONITORES",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "Por que deve uma condition.wait aparecer num ciclo while e não apenas num if?",
-  "solution": "Ao acordar, uma thread pode não encontrar a condição verdadeira: outra thread pode ter alterado o estado ou pode ocorrer despertar espúrio. O while volta a verificar a condição antes de prosseguir.",
-  "rubric": "Condição alterada e reverificação.",
-  "source": "08 — Monitores"
- },
- {
-  "id": "D026",
-  "type": "open",
-  "topic": "MONITORES",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Explica o problema dos leitores-escritores e qual o acesso que pode ocorrer em simultâneo.",
-  "solution": "Vários leitores podem ler dados coerentes simultaneamente; um escritor necessita de acesso exclusivo para atualizar os dados. A coordenação impede a leitura de estados parciais.",
-  "rubric": "Leitores simultâneos e escritor exclusivo.",
-  "source": "08 — Monitores"
- },
- {
-  "id": "D027",
-  "type": "open",
-  "topic": "ESCALONAMENTO",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Compara FCFS com Round Robin, referindo o quantum.",
-  "solution": "FCFS atende por ordem de chegada e pode atrasar tarefas curtas atrás de uma longa. Round Robin dá a cada tarefa uma fatia de tempo e preempta ao esgotar o quantum, melhorando a resposta interativa.",
-  "rubric": "Definições e quantum.",
-  "source": "09 — Escalonamento"
- },
- {
-  "id": "D028",
-  "type": "open",
-  "topic": "ESCALONAMENTO",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Distingue tempo de resposta, turnaround time e tempo de espera.",
-  "solution": "Resposta: intervalo até ao primeiro atendimento; turnaround: intervalo desde a chegada até terminar; espera: tempo acumulado na fila de prontos sem CPU.",
-  "rubric": "Definir as três métricas.",
-  "source": "09 — Escalonamento"
- },
- {
-  "id": "D029",
-  "type": "open",
-  "topic": "ESCALONAMENTO",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "Explica como o escalonamento preemptivo difere do não preemptivo.",
-  "solution": "No preemptivo o SO pode retirar o CPU a uma tarefa executável, por exemplo no fim do quantum. No não preemptivo a tarefa só larga o CPU ao terminar ou bloquear voluntariamente.",
-  "rubric": "Distinção e exemplo.",
-  "source": "09 — Escalonamento"
- },
- {
-  "id": "D030",
-  "type": "open",
-  "topic": "PROCESSOS UNIX/LINUX",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Descreve o que acontece depois de fork e antes de exec num esquema pai-filho.",
-  "solution": "fork cria o filho com espaço de endereçamento lógico separado (normalmente por copy-on-write); os dois seguem caminhos distintos segundo o retorno. exec substitui a imagem do processo que a invoca sem criar outro processo.",
-  "rubric": "fork, retorno e exec.",
-  "source": "10 — Gestão de Processos Unix/Linux"
- },
- {
-  "id": "D031",
-  "type": "open",
-  "topic": "PROCESSOS UNIX/LINUX",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Para que serve waitpid e o que acontece se um pai nunca recolher o estado de um filho terminado?",
-  "solution": "waitpid permite aguardar e recolher o estado de terminação de um filho. Antes da recolha, um filho terminado pode permanecer como zombie.",
-  "rubric": "Definição e zombie.",
-  "source": "10 — Gestão de Processos Unix/Linux"
- },
- {
-  "id": "D032",
-  "type": "open",
-  "topic": "PROCESSOS UNIX/LINUX",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Por que é enganador o nome da chamada kill e que restrições tem um utilizador comum?",
-  "solution": "kill envia sinais, não significando necessariamente terminar o processo. Um utilizador comum normalmente só pode enviar sinais a processos para os quais tem permissão, em geral com o mesmo UID.",
-  "rubric": "Sinais e permissões.",
-  "source": "10 — Gestão de Processos Unix/Linux"
- },
- {
-  "id": "D033",
-  "type": "open",
-  "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "Distingue fragmentação interna e externa com exemplos.",
-  "solution": "Interna: espaço desperdiçado dentro de bloco atribuído maior do que o pedido. Externa: blocos livres dispersos que impedem uma alocação contígua apesar de espaço total suficiente.",
-  "rubric": "Definições e exemplos.",
-  "source": "11 — Introdução à Gestão de Memória"
- },
- {
-  "id": "D034",
-  "type": "open",
-  "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Compara first fit e best fit para alocar 15 KB numa lista de blocos livres.",
-  "solution": "First fit escolhe o primeiro bloco livre suficientemente grande; best fit escolhe o menor bloco livre que ainda comporte 15 KB. A escolha depende da ordem e dos tamanhos reais dos blocos.",
-  "rubric": "Definir a regra de cada algoritmo.",
-  "source": "11 — Introdução à Gestão de Memória"
- },
- {
-  "id": "D035",
-  "type": "open",
-  "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Por que é necessária proteção de memória num sistema multiprogramado?",
-  "solution": "Vários processos coexistem na RAM, mas não devem poder alterar livremente dados uns dos outros. A proteção por espaços de endereços e permissões evita interferências e melhora isolamento.",
-  "rubric": "Coexistência e proteção.",
-  "source": "11 — Introdução à Gestão de Memória"
- },
- {
-  "id": "D036",
-  "type": "open",
-  "topic": "MEMÓRIA VIRTUAL",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Distingue página e frame numa arquitetura com paginação.",
-  "solution": "Página é bloco do endereço virtual; frame (moldura) é bloco físico na RAM. A tabela de páginas e a MMU associam páginas a frames.",
-  "rubric": "Definições e tradução.",
-  "source": "12 — Memória Virtual"
- },
- {
-  "id": "D037",
-  "type": "open",
-  "topic": "MEMÓRIA VIRTUAL",
-  "difficulty": "dificil",
-  "priority": true,
-  "question": "Explica passo a passo como pode ser tratada uma page fault legítima.",
-  "solution": "O CPU referencia página ausente, ocorre exceção, o SO valida acesso, obtém frame (eventualmente substitui outra página), carrega a página, atualiza tabela e retoma instrução.",
-  "rubric": "Exceção, carregar e retomar.",
-  "source": "12 — Memória Virtual"
- },
- {
-  "id": "D038",
-  "type": "open",
-  "topic": "MEMÓRIA VIRTUAL",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Explica copy-on-write e as suas vantagens na criação de processos com fork.",
-  "solution": "Pai e filho partilham inicialmente páginas de leitura. Só quando um escreve numa página surge uma cópia privada. Poupa memória e evita copiar todas as páginas no momento do fork.",
-  "rubric": "Partilha, cópia após escrita, vantagem.",
-  "source": "12 — Memória Virtual"
- },
- {
-  "id": "D039",
-  "type": "open",
-  "topic": "MEMÓRIA VIRTUAL",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Qual é a função da TLB e o que acontece num TLB miss?",
-  "solution": "TLB guarda traduções recentes de páginas virtuais para frames, acelerando referências. Num miss procura-se tradução nas tabelas de páginas; miss na TLB não significa necessariamente page fault.",
-  "rubric": "Função, miss e distinção de page fault.",
-  "source": "12 — Memória Virtual"
- },
- {
-  "id": "D040",
-  "type": "open",
-  "topic": "MEMÓRIA VIRTUAL",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "O que é thrashing e como se relaciona com o working set?",
-  "solution": "Thrashing é atividade excessiva de faltas de páginas e transferências que prejudica trabalho útil. Se os frames disponíveis são insuficientes para o working set, as páginas necessárias são expulsas e recarregadas repetidamente.",
-  "rubric": "Conceito, causa e efeito.",
-  "source": "12 — Memória Virtual"
- },
- {
-  "id": "D041",
-  "type": "open",
-  "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "Compara FIFO, LRU e algoritmo ótimo para substituição de páginas.",
-  "solution": "FIFO retira a página mais antiga; LRU a menos recentemente utilizada; ótimo a cujo próximo uso está mais distante no futuro. O ótimo serve de referência teórica, pois requer conhecer o futuro.",
-  "rubric": "Três escolhas e impossibilidade prática do ótimo.",
-  "source": "13 — Algoritmos de Gestão de Memória"
- },
- {
-  "id": "D042",
-  "type": "open",
-  "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Explica a anomalia de Belady e identifica um algoritmo onde pode ocorrer.",
-  "solution": "A anomalia ocorre quando adicionar frames faz aumentar o número de faltas de página para a mesma sequência de referências. Pode ocorrer com FIFO.",
-  "rubric": "Conceito e exemplo FIFO.",
-  "source": "13 — Algoritmos de Gestão de Memória"
- },
- {
-  "id": "D043",
-  "type": "open",
-  "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Como funciona a divisão e reunião de blocos no buddy system?",
-  "solution": "Os pedidos são arredondados a potências de dois; um bloco maior divide-se sucessivamente em dois buddies até caber o pedido; ao libertar, buddies livres podem ser reunidos.",
-  "rubric": "Divisão, arredondamento e merge.",
-  "source": "13 — Algoritmos de Gestão de Memória"
- },
- {
-  "id": "D044",
-  "type": "open",
-  "topic": "ENTRADAS/SAÍDAS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Distingue E/S programada por polling, E/S por interrupções e DMA.",
-  "solution": "Polling faz o CPU consultar o estado; interrupções avisam o CPU do evento; DMA transfere blocos de dados entre periférico e memória sem cópia byte a byte pelo CPU.",
-  "rubric": "Diferenciar os três mecanismos.",
-  "source": "14 — Entradas/Saídas"
- },
- {
-  "id": "D045",
-  "type": "open",
-  "topic": "ENTRADAS/SAÍDAS",
-  "difficulty": "dificil",
-  "priority": true,
-  "question": "Compara dispositivos de bloco com dispositivos de carácter.",
-  "solution": "Bloco: acesso por unidades endereçáveis, como disco; carácter: fluxo sequencial de dados, como teclado e impressora, tipicamente sem seek.",
-  "rubric": "Unidade de transferência e exemplos.",
-  "source": "14 — Entradas/Saídas"
- },
- {
-  "id": "D046",
-  "type": "open",
-  "topic": "ENTRADAS/SAÍDAS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Para que servem buffers e spooling na gestão de E/S?",
-  "solution": "Buffer absorve diferenças de ritmo e permite sobrepor transferências; spooling mantém trabalhos numa fila para processamento posterior por um dispositivo, como uma impressora.",
-  "rubric": "Explicar ambas as técnicas.",
-  "source": "14 — Entradas/Saídas"
- },
- {
-  "id": "D047",
-  "type": "open",
-  "topic": "ENTRADAS/SAÍDAS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Por que motivo o SO usa device drivers em vez de controlar todos os dispositivos diretamente da mesma forma?",
-  "solution": "Controladores têm características específicas. Os drivers conhecem esse hardware e oferecem ao sistema uma interface relativamente uniforme para operações de E/S.",
-  "rubric": "Hardware específico e abstração.",
-  "source": "14 — Entradas/Saídas"
- },
- {
-  "id": "D048",
-  "type": "open",
-  "topic": "SISTEMAS DE FICHEIROS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Distingue nome de ficheiro, inode e conteúdo dos blocos de dados num sistema Unix.",
-  "solution": "Uma entrada de diretoria associa nome ao inode; o inode guarda metadados e referências aos blocos; os blocos guardam os bytes do ficheiro.",
-  "rubric": "Os três componentes e ligação.",
-  "source": "15 — Sistemas de Ficheiros"
- },
- {
-  "id": "D049",
-  "type": "open",
-  "topic": "SISTEMAS DE FICHEIROS",
-  "difficulty": "dificil",
-  "priority": true,
-  "question": "Compara hard link com symbolic link.",
-  "solution": "Hard link é outro nome para o mesmo inode; symbolic link é um objeto separado que guarda caminho. Um symbolic link pode ficar pendente se o destino desaparecer; um hard link mantém referência ao inode.",
-  "rubric": "Distinção estrutural e remoção do destino.",
-  "source": "15 — Sistemas de Ficheiros"
- },
- {
-  "id": "D050",
-  "type": "open",
-  "topic": "SISTEMAS DE FICHEIROS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Descreve o ciclo open, read ou write, lseek e close.",
-  "solution": "open devolve descritor; read/write transferem bytes; lseek altera a posição para ficheiros que suportam seek; close liberta a referência aberta. É necessário verificar retornos.",
-  "rubric": "Funções e sequência.",
-  "source": "15 — Sistemas de Ficheiros"
- },
- {
-  "id": "D051",
-  "type": "open",
-  "topic": "SISTEMAS DE FICHEIROS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Explica o objetivo do journaling num sistema de ficheiros.",
-  "solution": "O journaling regista operações relevantes antes de as aplicar definitivamente, para facilitar recuperação de consistência após falha. Não substitui backups nem garante impedir perda de todos os dados recentes.",
-  "rubric": "Objetivo e limite.",
-  "source": "15 — Sistemas de Ficheiros"
- },
- {
-  "id": "D052",
-  "type": "open",
-  "topic": "TRINCOS DE FICHEIROS",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Compara LOCK_SH, LOCK_EX e LOCK_UN no flock.",
-  "solution": "LOCK_SH concede leitura partilhada; LOCK_EX exige exclusividade; LOCK_UN liberta um trinco. Vários leitores partilhados coexistem, escritor exclusivo não.",
-  "rubric": "Significado de cada operação.",
-  "source": "13.1 — File Locks"
- },
- {
-  "id": "D053",
-  "type": "open",
-  "topic": "TRINCOS DE FICHEIROS",
-  "difficulty": "dificil",
-  "priority": false,
-  "question": "Por que o escritor não deve usar O_TRUNC antes de obter LOCK_EX?",
-  "solution": "O_TRUNC pode apagar o conteúdo assim que open termina, antes de o escritor adquirir exclusividade; um leitor pode observar ficheiro vazio ou parcial. Truncar só após o trinco evita essa janela.",
-  "rubric": "Momento do truncamento e race.",
-  "source": "13.1 — File Locks"
- },
- {
-  "id": "D054",
-  "type": "open",
-  "topic": "TRINCOS DE FICHEIROS",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "Explica por que flock em Linux é advisory e indica uma consequência.",
-  "solution": "O trinco é cooperativo: só protege leitores e escritores que também pedem o trinco. Um programa que ignore flock pode ler/escrever enquanto outro detém um trinco.",
-  "rubric": "Definição e consequência.",
-  "source": "13.1 — File Locks"
- },
- {
-  "id": "D055",
-  "type": "open",
-  "topic": "TRINCOS DE FICHEIROS",
-  "difficulty": "medio",
-  "priority": false,
-  "question": "O que faz LOCK_NB e como deve um programa reagir a EWOULDBLOCK?",
-  "solution": "LOCK_NB evita ficar bloqueado na obtenção de um trinco. EWOULDBLOCK indica que já existe incompatibilidade; o programa pode tratar a espera, tentar depois ou usar chamada bloqueante.",
-  "rubric": "Tentativa não bloqueante e tratamento.",
-  "source": "13.1 — File Locks"
- },
- {
-  "id": "D056",
-  "type": "open",
-  "topic": "MEMÓRIA VIRTUAL",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Um processo tem 4 KiB por página. Qual o número da página e deslocamento do endereço virtual 12345? Justifica.",
-  "solution": "12345 = 3 × 4096 + 57. O número da página é 3 (indexação a partir de zero) e o deslocamento é 57 bytes.",
-  "rubric": "Divisão inteira, resto e unidade.",
-  "source": "12 — Memória Virtual"
- },
- {
-  "id": "D057",
-  "type": "open",
-  "topic": "MEMÓRIA VIRTUAL",
-  "difficulty": "dificil",
-  "priority": true,
-  "question": "Explica porque um TLB miss não obriga a consultar o disco.",
-  "solution": "Uma tradução ausente da TLB pode estar disponível na tabela de páginas, com a página presente na RAM. É uma consulta de tradução, não necessariamente um page fault nem uma operação de disco.",
-  "rubric": "Distinguir TLB de presença de página.",
-  "source": "12 — Memória Virtual"
- },
- {
-  "id": "D058",
-  "type": "open",
-  "topic": "ENTRADAS/SAÍDAS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Um disco transfere grandes blocos de dados. Justifica por que DMA pode ser vantajoso.",
-  "solution": "O DMA evita que o CPU copie individualmente as unidades; o CPU configura a transferência e pode executar outras tarefas enquanto o controlador transfere dados.",
-  "rubric": "Explicar papel do controlador e do CPU.",
-  "source": "14 — Entradas/Saídas"
- },
- {
-  "id": "D059",
-  "type": "open",
-  "topic": "SISTEMAS DE FICHEIROS",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Porque é que apagar o nome de um ficheiro não implica necessariamente libertar imediatamente os seus dados?",
-  "solution": "Um ficheiro pode ter vários hard links ou estar aberto por processos. Só quando deixam de existir referências relevantes é que o sistema pode libertar o inode e os blocos.",
-  "rubric": "Referências do ficheiro e recuperação dos blocos.",
-  "source": "15 — Sistemas de Ficheiros"
- },
- {
-  "id": "D060",
-  "type": "open",
-  "topic": "SINCRONIZAÇÃO",
-  "difficulty": "medio",
-  "priority": true,
-  "question": "Explica a diferença entre proteger uma secção crítica com mutex e ordenar tarefas com semáforo inicializado a zero.",
-  "solution": "Mutex assegura exclusão mútua no acesso a dados; semáforo a zero permite que uma tarefa espere por uma sinalização de outra, estabelecendo uma ordem de execução.",
-  "rubric": "Distinguir exclusão de sinalização.",
-  "source": "07 — Sincronização"
- },
- {
-  "topic": "PROCESSOS UNIX/LINUX",
-  "question": "Completa a condição para que apenas o processo filho execute printf.",
-  "code": "pid_t pid = fork();\nif ( /* COMPLETAR */ ) {\n    printf(\"filho\\n\");\n}",
-  "solution": "pid == 0",
-  "rubric": "No filho fork() devolve 0; no pai devolve o PID do filho; -1 indica erro.",
-  "id": "C001",
-  "type": "code",
-  "difficulty": "facil",
-  "priority": false,
-  "source": "10 — Gestão de Processos Unix/Linux"
- },
- {
-  "topic": "PROCESSOS UNIX/LINUX",
-  "question": "Indica a chamada POSIX que deve substituir /* ESPERAR */ para o pai aguardar pelo filho.",
-  "code": "pid_t pid = fork();\nif (pid == 0) { _exit(0); }\nif (pid > 0) {\n    /* ESPERAR */\n}",
-  "solution": "waitpid(pid, NULL, 0);",
-  "rubric": "Aguardar pelo PID específico usando waitpid com opções 0.",
-  "id": "C002",
-  "type": "code",
-  "difficulty": "medio",
-  "priority": false,
-  "source": "10 — Gestão de Processos Unix/Linux"
- },
- {
-  "topic": "PROCESSOS UNIX/LINUX",
-  "question": "Qual a saída deste programa e porquê? Assume que fork tem sucesso.",
-  "code": "int x = 1;\npid_t p = fork();\nif (p == 0) { ++x; printf(\"%d\", x); _exit(0); }\nwaitpid(p, NULL, 0);\nprintf(\"%d\", x);",
-  "solution": "21. O filho altera a sua cópia para 2; o pai continua com x=1. waitpid fixa a ordem.",
-  "rubric": "1 ponto pela saída, 1 pela independência dos espaços de memória, 1 pela espera.",
-  "id": "C003",
-  "type": "code",
-  "difficulty": "medio",
-  "priority": false,
-  "source": "10 — Gestão de Processos Unix/Linux"
- },
- {
-  "topic": "PROCESSOS UNIX/LINUX",
-  "question": "Completa a linha para obter o PID do processo que está a executar.",
-  "code": "#include <unistd.h>\nint main(void) {\n    pid_t pid = /* COMPLETAR */;\n    return pid < 0;\n}",
-  "solution": "getpid()",
-  "rubric": "Usar getpid sem argumentos.",
-  "id": "C004",
-  "type": "code",
-  "difficulty": "facil",
-  "priority": false,
-  "source": "10 — Gestão de Processos Unix/Linux"
- },
- {
-  "topic": "THREADS",
-  "question": "Completa a criação de uma thread que executa trabalhador e recebe o ponteiro para valor.",
-  "code": "pthread_t tid;\nint valor = 5;\n/* COMPLETAR */\npthread_join(tid, NULL);",
-  "solution": "pthread_create(&tid, NULL, trabalhador, &valor);",
-  "rubric": "Passar endereço do identificador, atributos NULL, função e argumento.",
-  "id": "C005",
-  "type": "code",
-  "difficulty": "medio",
-  "priority": false,
-  "source": "05 — Threads"
- },
- {
-  "topic": "THREADS",
-  "question": "Completa a instrução que aguarda pela terminação da thread.",
-  "code": "pthread_t tid;\npthread_create(&tid, NULL, tarefa, NULL);\n/* COMPLETAR */",
-  "solution": "pthread_join(tid, NULL);",
-  "rubric": "Usar pthread_join sobre tid.",
-  "id": "C006",
-  "type": "code",
-  "difficulty": "medio",
-  "priority": false,
-  "source": "05 — Threads"
- },
- {
-  "topic": "THREADS",
-  "question": "Duas threads incrementam contador. Acrescenta as duas operações de mutex nos locais indicados.",
-  "code": "pthread_mutex_t m = PTHREAD_MUTEX_INITIALIZER;\n/* LOCK */\ncontador++;\n/* UNLOCK */",
-  "solution": "pthread_mutex_lock(&m);\ncontador++;\npthread_mutex_unlock(&m);",
-  "rubric": "Bloquear antes do acesso e desbloquear depois; usar o mesmo mutex.",
-  "id": "C007",
-  "type": "code",
-  "difficulty": "facil",
-  "priority": false,
-  "source": "05 — Threads"
- },
- {
-  "topic": "THREADS",
-  "question": "Que declaração permite iniciar um mutex POSIX estático, sem chamar pthread_mutex_init?",
-  "code": "pthread_mutex_t mutex = /* COMPLETAR */;",
-  "solution": "PTHREAD_MUTEX_INITIALIZER",
-  "rubric": "Usar a macro de inicialização estática.",
-  "id": "C008",
-  "type": "code",
-  "difficulty": "medio",
-  "priority": false,
-  "source": "05 — Threads"
- },
- {
-  "topic": "SINCRONIZAÇÃO",
-  "question": "Completa a operação que faz o consumidor esperar até haver pelo menos um item.",
-  "code": "sem_t itens;\nsem_init(&itens, 0, 0);\n/* CONSUMIDOR: COMPLETAR */\nretirar_item();",
-  "solution": "sem_wait(&itens);",
-  "rubric": "sem_wait deve aparecer antes da retirada de dados.",
-  "id": "C009",
-  "type": "code",
-  "difficulty": "medio",
-  "priority": true,
-  "source": "07 — Sincronização"
- },
- {
-  "topic": "SINCRONIZAÇÃO",
-  "question": "O produtor colocou um elemento num buffer. Que instrução assinala a disponibilidade ao consumidor?",
-  "code": "adicionar_item();\n/* COMPLETAR */",
-  "solution": "sem_post(&itens);",
-  "rubric": "Assinalar o semáforo que contabiliza itens disponíveis.",
-  "id": "C010",
-  "type": "code",
-  "difficulty": "facil",
-  "priority": true,
-  "source": "07 — Sincronização"
- },
- {
-  "topic": "SINCRONIZAÇÃO",
-  "question": "Completa o valor inicial de semáforo para o padrão de sinalização A antes de B.",
-  "code": "sem_t pronto;\nsem_init(&pronto, 0, /* VALOR */);\n/* B: sem_wait(&pronto); */\n/* A: sem_post(&pronto); */",
-  "solution": "0",
-  "rubric": "O valor 0 faz B aguardar pelo sinal de A.",
-  "id": "C011",
-  "type": "code",
-  "difficulty": "medio",
-  "priority": true,
-  "source": "07 — Sincronização"
- },
- {
-  "topic": "SINCRONIZAÇÃO",
-  "question": "Duas tarefas precisam dos mutexes A e B. Que alteração impede a espera circular básica?",
-  "code": "/* T1 */ lock(A); lock(B); ...\n/* T2 */ lock(B); lock(A); ...",
-  "solution": "Fazer ambas adquirir na mesma ordem, por exemplo lock(A) e depois lock(B). Libertar no fim.",
-  "rubric": "Identificar a inversão de ordem como causa do deadlock e impor ordem global.",
-  "id": "C012",
-  "type": "code",
-  "difficulty": "medio",
-  "priority": true,
-  "source": "07 — Sincronização"
- },
- {
-  "topic": "TRINCOS DE FICHEIROS",
-  "question": "Completa a chamada para obter um trinco partilhado no descritor fd.",
-  "code": "int fd = open(\"dados.txt\", O_RDONLY);\n/* COMPLETAR */\nread(fd, buf, sizeof buf);",
-  "solution": "flock(fd, LOCK_SH);",
-  "rubric": "Obter LOCK_SH antes de ler; tratar erros numa solução completa.",
-  "id": "C013",
-  "type": "code",
-  "difficulty": "facil",
-  "priority": false,
-  "source": "13.1 — File Locks"
- },
- {
-  "topic": "TRINCOS DE FICHEIROS",
-  "question": "Completa o trinco necessário para escrever de forma exclusiva.",
-  "code": "int fd = open(\"dados.txt\", O_WRONLY);\nflock(fd, /* COMPLETAR */);\nwrite(fd, buf, n);",
-  "solution": "LOCK_EX",
-  "rubric": "É necessário LOCK_EX para impedir trincos partilhados simultâneos.",
-  "id": "C014",
-  "type": "code",
-  "difficulty": "medio",
-  "priority": false,
-  "source": "13.1 — File Locks"
- },
- {
-  "topic": "TRINCOS DE FICHEIROS",
-  "question": "Que chamada liberta o trinco do descritor antes de close?",
-  "code": "flock(fd, LOCK_SH);\n/* leitura */\n/* COMPLETAR */\nclose(fd);",
-  "solution": "flock(fd, LOCK_UN);",
-  "rubric": "Usar LOCK_UN para libertar o trinco.",
-  "id": "C015",
-  "type": "code",
-  "difficulty": "medio",
-  "priority": false,
-  "source": "13.1 — File Locks"
- },
- {
-  "topic": "SISTEMAS DE FICHEIROS",
-  "question": "Completa a chamada que abre ficheiro.txt apenas para leitura.",
-  "code": "int fd = open(\"ficheiro.txt\", /* COMPLETAR */);",
-  "solution": "O_RDONLY",
-  "rubric": "O_RDONLY especifica abertura só para leitura.",
-  "id": "C016",
-  "type": "code",
-  "difficulty": "facil",
-  "priority": true,
-  "source": "15 — Sistemas de Ficheiros"
- },
- {
-  "topic": "SISTEMAS DE FICHEIROS",
-  "question": "Completa lseek para posicionar o descritor no byte 16 a partir do início.",
-  "code": "off_t pos = lseek(fd, /* offset */, /* whence */);",
-  "solution": "lseek(fd, 16, SEEK_SET);",
-  "rubric": "Offset 16, referência SEEK_SET.",
-  "id": "C017",
-  "type": "code",
-  "difficulty": "medio",
-  "priority": true,
-  "source": "15 — Sistemas de Ficheiros"
- },
- {
-  "topic": "SISTEMAS DE FICHEIROS",
-  "question": "Um read devolve zero. Explica o significado e corrige a condição de paragem.",
-  "code": "ssize_t n = read(fd, buf, 8);\nif (/* COMPLETAR */) break;",
-  "solution": "if (n == 0) break; // EOF. Para n < 0, tratar erro separadamente.",
-  "rubric": "Distinguir EOF de erro (n < 0).",
-  "id": "C018",
-  "type": "code",
-  "difficulty": "medio",
-  "priority": true,
-  "source": "15 — Sistemas de Ficheiros"
- },
- {
-  "topic": "INTRODUÇÃO A C/POSIX",
-  "question": "Completa a expressão que testa se o utilizador passou exatamente um argumento além do nome do programa.",
-  "code": "int main(int argc, char **argv) {\n  if (/* COMPLETAR */) return 2;\n  return 0;\n}",
-  "solution": "argc != 2",
-  "rubric": "O nome do programa conta como argumento em argc.",
-  "id": "C019",
-  "type": "code",
-  "difficulty": "facil",
-  "priority": false,
-  "source": "05.1 — Introdução à programação em C"
- },
- {
-  "topic": "MEMÓRIA VIRTUAL",
-  "question": "Uma página tem 4096 bytes. Calcula o número da página e o deslocamento do endereço virtual 8197.",
-  "code": "/* página = endereco / 4096; deslocamento = endereco % 4096 */",
-  "solution": "Página 2; deslocamento 5 bytes, porque 8197 = 2 × 4096 + 5.",
-  "rubric": "Divisão inteira por 4096 e resto corretos.",
-  "id": "C020",
-  "type": "code",
-  "difficulty": "medio",
-  "priority": true,
-  "source": "12 — Memória Virtual"
- }
+  {
+    "id": "M001",
+    "type": "mcq",
+    "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
+    "difficulty": "facil",
+    "priority": true,
+    "question": "Seleciona a explicação correta para o conceito «Sistema operativo».",
+    "options": [
+      "Evento que desvia o fluxo de execução para uma rotina de tratamento apropriada.",
+      "Interpretador de comandos que permite ao utilizador interagir com o sistema operativo.",
+      "Software que gere os recursos do computador e disponibiliza serviços às aplicações.",
+      "Representação lógica uniforme que oculta detalhes físicos dos dispositivos."
+    ],
+    "correct": 2,
+    "explanation": "«Sistema operativo»: Software que gere os recursos do computador e disponibiliza serviços às aplicações. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "01 — Introdução aos Sistemas Operativos"
+  },
+  {
+    "id": "M002",
+    "type": "mcq",
+    "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Kernel»?",
+    "options": [
+      "Componente central do sistema operativo que executa operações privilegiadas.",
+      "Modo de execução com privilégios limitados para as aplicações.",
+      "Transferência síncrona de controlo para o núcleo, frequentemente causada por uma chamada ao sistema.",
+      "Software que gere os recursos do computador e disponibiliza serviços às aplicações."
+    ],
+    "correct": 0,
+    "explanation": "«Kernel»: Componente central do sistema operativo que executa operações privilegiadas. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "01 — Introdução aos Sistemas Operativos"
+  },
+  {
+    "id": "M003",
+    "type": "mcq",
+    "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Qual é a definição adequada de «Modo utilizador»?",
+    "options": [
+      "Interpretador de comandos que permite ao utilizador interagir com o sistema operativo.",
+      "Modo de execução com privilégios limitados para as aplicações.",
+      "Modo em que se podem executar instruções privilegiadas e controlar o hardware.",
+      "Representação lógica uniforme que oculta detalhes físicos dos dispositivos."
+    ],
+    "correct": 1,
+    "explanation": "«Modo utilizador»: Modo de execução com privilégios limitados para as aplicações. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "01 — Introdução aos Sistemas Operativos"
+  },
+  {
+    "id": "M004",
+    "type": "mcq",
+    "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Ao estudar introdução aos sistemas operativos, como deve ser entendido «Modo núcleo»?",
+    "options": [
+      "Modo em que se podem executar instruções privilegiadas e controlar o hardware.",
+      "Componente central do sistema operativo que executa operações privilegiadas.",
+      "Manutenção de vários programas em memória para aproveitar o CPU quando algum bloqueia.",
+      "Software que gere os recursos do computador e disponibiliza serviços às aplicações."
+    ],
+    "correct": 0,
+    "explanation": "«Modo núcleo»: Modo em que se podem executar instruções privilegiadas e controlar o hardware. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "01 — Introdução aos Sistemas Operativos"
+  },
+  {
+    "id": "M005",
+    "type": "mcq",
+    "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
+    "difficulty": "dificil",
+    "priority": true,
+    "question": "Qual das seguintes descrições corresponde a «System call»?",
+    "options": [
+      "Manutenção de vários programas em memória para aproveitar o CPU quando algum bloqueia.",
+      "Transferência síncrona de controlo para o núcleo, frequentemente causada por uma chamada ao sistema.",
+      "Evento que desvia o fluxo de execução para uma rotina de tratamento apropriada.",
+      "Mecanismo controlado pelo qual uma aplicação solicita um serviço ao sistema operativo."
+    ],
+    "correct": 3,
+    "explanation": "«System call»: Mecanismo controlado pelo qual uma aplicação solicita um serviço ao sistema operativo. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "01 — Introdução aos Sistemas Operativos"
+  },
+  {
+    "id": "M006",
+    "type": "mcq",
+    "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
+    "difficulty": "facil",
+    "priority": true,
+    "question": "Seleciona a explicação correta para o conceito «Shell».",
+    "options": [
+      "Interpretador de comandos que permite ao utilizador interagir com o sistema operativo.",
+      "Representação lógica uniforme que oculta detalhes físicos dos dispositivos.",
+      "Software que gere os recursos do computador e disponibiliza serviços às aplicações.",
+      "Componente central do sistema operativo que executa operações privilegiadas."
+    ],
+    "correct": 0,
+    "explanation": "«Shell»: Interpretador de comandos que permite ao utilizador interagir com o sistema operativo. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "01 — Introdução aos Sistemas Operativos"
+  },
+  {
+    "id": "M007",
+    "type": "mcq",
+    "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Abstração de hardware»?",
+    "options": [
+      "Transferência síncrona de controlo para o núcleo, frequentemente causada por uma chamada ao sistema.",
+      "Distribuição do tempo de CPU entre várias tarefas para permitir uso interativo.",
+      "Representação lógica uniforme que oculta detalhes físicos dos dispositivos.",
+      "Software que gere os recursos do computador e disponibiliza serviços às aplicações."
+    ],
+    "correct": 2,
+    "explanation": "«Abstração de hardware»: Representação lógica uniforme que oculta detalhes físicos dos dispositivos. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "01 — Introdução aos Sistemas Operativos"
+  },
+  {
+    "id": "M008",
+    "type": "mcq",
+    "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Qual é a definição adequada de «Multiprogramação»?",
+    "options": [
+      "Evento que desvia o fluxo de execução para uma rotina de tratamento apropriada.",
+      "Capacidade de manter o funcionamento correto apesar de erros ou falhas.",
+      "Interpretador de comandos que permite ao utilizador interagir com o sistema operativo.",
+      "Manutenção de vários programas em memória para aproveitar o CPU quando algum bloqueia."
+    ],
+    "correct": 3,
+    "explanation": "«Multiprogramação»: Manutenção de vários programas em memória para aproveitar o CPU quando algum bloqueia. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "01 — Introdução aos Sistemas Operativos"
+  },
+  {
+    "id": "M009",
+    "type": "mcq",
+    "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Ao estudar introdução aos sistemas operativos, como deve ser entendido «Time sharing»?",
+    "options": [
+      "Representação lógica uniforme que oculta detalhes físicos dos dispositivos.",
+      "Distribuição do tempo de CPU entre várias tarefas para permitir uso interativo.",
+      "Interpretador de comandos que permite ao utilizador interagir com o sistema operativo.",
+      "Transferência síncrona de controlo para o núcleo, frequentemente causada por uma chamada ao sistema."
+    ],
+    "correct": 1,
+    "explanation": "«Time sharing»: Distribuição do tempo de CPU entre várias tarefas para permitir uso interativo. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "01 — Introdução aos Sistemas Operativos"
+  },
+  {
+    "id": "M010",
+    "type": "mcq",
+    "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
+    "difficulty": "dificil",
+    "priority": true,
+    "question": "Qual das seguintes descrições corresponde a «Interrupção»?",
+    "options": [
+      "Componente central do sistema operativo que executa operações privilegiadas.",
+      "Manutenção de vários programas em memória para aproveitar o CPU quando algum bloqueia.",
+      "Capacidade de manter o funcionamento correto apesar de erros ou falhas.",
+      "Evento que desvia o fluxo de execução para uma rotina de tratamento apropriada."
+    ],
+    "correct": 3,
+    "explanation": "«Interrupção»: Evento que desvia o fluxo de execução para uma rotina de tratamento apropriada. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "01 — Introdução aos Sistemas Operativos"
+  },
+  {
+    "id": "M011",
+    "type": "mcq",
+    "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
+    "difficulty": "facil",
+    "priority": true,
+    "question": "Seleciona a explicação correta para o conceito «Trap».",
+    "options": [
+      "Modo em que se podem executar instruções privilegiadas e controlar o hardware.",
+      "Apresentação de recursos lógicos, como processos e ficheiros, sobre recursos físicos.",
+      "Modo de execução com privilégios limitados para as aplicações.",
+      "Transferência síncrona de controlo para o núcleo, frequentemente causada por uma chamada ao sistema."
+    ],
+    "correct": 3,
+    "explanation": "«Trap»: Transferência síncrona de controlo para o núcleo, frequentemente causada por uma chamada ao sistema. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "01 — Introdução aos Sistemas Operativos"
+  },
+  {
+    "id": "M012",
+    "type": "mcq",
+    "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Virtualização de recursos»?",
+    "options": [
+      "Apresentação de recursos lógicos, como processos e ficheiros, sobre recursos físicos.",
+      "Manutenção de vários programas em memória para aproveitar o CPU quando algum bloqueia.",
+      "Mecanismo controlado pelo qual uma aplicação solicita um serviço ao sistema operativo.",
+      "Componente central do sistema operativo que executa operações privilegiadas."
+    ],
+    "correct": 0,
+    "explanation": "«Virtualização de recursos»: Apresentação de recursos lógicos, como processos e ficheiros, sobre recursos físicos. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "01 — Introdução aos Sistemas Operativos"
+  },
+  {
+    "id": "M013",
+    "type": "mcq",
+    "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Qual é a definição adequada de «Fiabilidade do SO»?",
+    "options": [
+      "Distribuição do tempo de CPU entre várias tarefas para permitir uso interativo.",
+      "Evento que desvia o fluxo de execução para uma rotina de tratamento apropriada.",
+      "Capacidade de manter o funcionamento correto apesar de erros ou falhas.",
+      "Software que gere os recursos do computador e disponibiliza serviços às aplicações."
+    ],
+    "correct": 2,
+    "explanation": "«Fiabilidade do SO»: Capacidade de manter o funcionamento correto apesar de erros ou falhas. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "01 — Introdução aos Sistemas Operativos"
+  },
+  {
+    "id": "M014",
+    "type": "mcq",
+    "topic": "SISTEMA COMPUTACIONAL",
+    "difficulty": "facil",
+    "priority": true,
+    "question": "Qual é a definição adequada de «Barramento»?",
+    "options": [
+      "Nível de cache normalmente mais próximo do núcleo e com acesso mais rápido.",
+      "Canal de comunicação através do qual componentes do sistema trocam dados e sinais.",
+      "Tendência para voltar a aceder a dados utilizados recentemente.",
+      "Transferência direta entre dispositivo e memória sem o CPU copiar cada unidade de dados."
+    ],
+    "correct": 1,
+    "explanation": "«Barramento»: Canal de comunicação através do qual componentes do sistema trocam dados e sinais. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "02 — Sistema Computacional"
+  },
+  {
+    "id": "M015",
+    "type": "mcq",
+    "topic": "SISTEMA COMPUTACIONAL",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Ao estudar sistema computacional, como deve ser entendido «Controlador de dispositivo»?",
+    "options": [
+      "Transferência direta entre dispositivo e memória sem o CPU copiar cada unidade de dados.",
+      "Tendência para aceder a endereços próximos dos utilizados recentemente.",
+      "Hardware que comanda um periférico e fornece uma interface ao computador.",
+      "Registo que aponta para a posição atual do topo da pilha."
+    ],
+    "correct": 2,
+    "explanation": "«Controlador de dispositivo»: Hardware que comanda um periférico e fornece uma interface ao computador. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "02 — Sistema Computacional"
+  },
+  {
+    "id": "M016",
+    "type": "mcq",
+    "topic": "SISTEMA COMPUTACIONAL",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Qual das seguintes descrições corresponde a «Device driver»?",
+    "options": [
+      "Software que comunica com o controlador e apresenta uma interface ao sistema operativo.",
+      "Tendência para voltar a aceder a dados utilizados recentemente.",
+      "Sequência de busca, descodificação e execução de instruções pelo processador.",
+      "Registo que aponta para a posição atual do topo da pilha."
+    ],
+    "correct": 0,
+    "explanation": "«Device driver»: Software que comunica com o controlador e apresenta uma interface ao sistema operativo. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "02 — Sistema Computacional"
+  },
+  {
+    "id": "M017",
+    "type": "mcq",
+    "topic": "SISTEMA COMPUTACIONAL",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Seleciona a explicação correta para o conceito «Program counter».",
+    "options": [
+      "Registo que identifica a próxima instrução a executar.",
+      "Notificação originada por um dispositivo ou controlador para chamar a atenção do CPU.",
+      "Hardware que comanda um periférico e fornece uma interface ao computador.",
+      "Organização de armazenamento por níveis de velocidade, capacidade e custo."
+    ],
+    "correct": 0,
+    "explanation": "«Program counter»: Registo que identifica a próxima instrução a executar. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "02 — Sistema Computacional"
+  },
+  {
+    "id": "M018",
+    "type": "mcq",
+    "topic": "SISTEMA COMPUTACIONAL",
+    "difficulty": "dificil",
+    "priority": true,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Stack pointer»?",
+    "options": [
+      "Tendência para voltar a aceder a dados utilizados recentemente.",
+      "Sequência de busca, descodificação e execução de instruções pelo processador.",
+      "Organização de armazenamento por níveis de velocidade, capacidade e custo.",
+      "Registo que aponta para a posição atual do topo da pilha."
+    ],
+    "correct": 3,
+    "explanation": "«Stack pointer»: Registo que aponta para a posição atual do topo da pilha. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "02 — Sistema Computacional"
+  },
+  {
+    "id": "M019",
+    "type": "mcq",
+    "topic": "SISTEMA COMPUTACIONAL",
+    "difficulty": "facil",
+    "priority": true,
+    "question": "Qual é a definição adequada de «Ciclo de instrução»?",
+    "options": [
+      "Sequência de busca, descodificação e execução de instruções pelo processador.",
+      "Notificação originada por um dispositivo ou controlador para chamar a atenção do CPU.",
+      "Tendência para voltar a aceder a dados utilizados recentemente.",
+      "Transferência direta entre dispositivo e memória sem o CPU copiar cada unidade de dados."
+    ],
+    "correct": 0,
+    "explanation": "«Ciclo de instrução»: Sequência de busca, descodificação e execução de instruções pelo processador. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "02 — Sistema Computacional"
+  },
+  {
+    "id": "M020",
+    "type": "mcq",
+    "topic": "SISTEMA COMPUTACIONAL",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Ao estudar sistema computacional, como deve ser entendido «Cache L1»?",
+    "options": [
+      "Tendência para aceder a endereços próximos dos utilizados recentemente.",
+      "Nível de cache normalmente mais próximo do núcleo e com acesso mais rápido.",
+      "Armazenamento que conserva os dados mesmo depois de deixar de receber energia.",
+      "Organização de armazenamento por níveis de velocidade, capacidade e custo."
+    ],
+    "correct": 1,
+    "explanation": "«Cache L1»: Nível de cache normalmente mais próximo do núcleo e com acesso mais rápido. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "02 — Sistema Computacional"
+  },
+  {
+    "id": "M021",
+    "type": "mcq",
+    "topic": "SISTEMA COMPUTACIONAL",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Qual das seguintes descrições corresponde a «Localidade temporal»?",
+    "options": [
+      "Organização de armazenamento por níveis de velocidade, capacidade e custo.",
+      "Tendência para aceder a endereços próximos dos utilizados recentemente.",
+      "Tendência para voltar a aceder a dados utilizados recentemente.",
+      "Transferência direta entre dispositivo e memória sem o CPU copiar cada unidade de dados."
+    ],
+    "correct": 2,
+    "explanation": "«Localidade temporal»: Tendência para voltar a aceder a dados utilizados recentemente. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "02 — Sistema Computacional"
+  },
+  {
+    "id": "M022",
+    "type": "mcq",
+    "topic": "SISTEMA COMPUTACIONAL",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Seleciona a explicação correta para o conceito «Localidade espacial».",
+    "options": [
+      "Tendência para aceder a endereços próximos dos utilizados recentemente.",
+      "Nível de cache normalmente mais próximo do núcleo e com acesso mais rápido.",
+      "Tendência para voltar a aceder a dados utilizados recentemente.",
+      "Organização de armazenamento por níveis de velocidade, capacidade e custo."
+    ],
+    "correct": 0,
+    "explanation": "«Localidade espacial»: Tendência para aceder a endereços próximos dos utilizados recentemente. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "02 — Sistema Computacional"
+  },
+  {
+    "id": "M023",
+    "type": "mcq",
+    "topic": "SISTEMA COMPUTACIONAL",
+    "difficulty": "dificil",
+    "priority": true,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «DMA»?",
+    "options": [
+      "Nível de cache normalmente mais próximo do núcleo e com acesso mais rápido.",
+      "Transferência direta entre dispositivo e memória sem o CPU copiar cada unidade de dados.",
+      "Canal de comunicação através do qual componentes do sistema trocam dados e sinais.",
+      "Hardware que comanda um periférico e fornece uma interface ao computador."
+    ],
+    "correct": 1,
+    "explanation": "«DMA»: Transferência direta entre dispositivo e memória sem o CPU copiar cada unidade de dados. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "02 — Sistema Computacional"
+  },
+  {
+    "id": "M024",
+    "type": "mcq",
+    "topic": "SISTEMA COMPUTACIONAL",
+    "difficulty": "facil",
+    "priority": true,
+    "question": "Qual é a definição adequada de «Interrupção de hardware»?",
+    "options": [
+      "Transferência direta entre dispositivo e memória sem o CPU copiar cada unidade de dados.",
+      "Notificação originada por um dispositivo ou controlador para chamar a atenção do CPU.",
+      "Armazenamento que conserva os dados mesmo depois de deixar de receber energia.",
+      "Software que comunica com o controlador e apresenta uma interface ao sistema operativo."
+    ],
+    "correct": 1,
+    "explanation": "«Interrupção de hardware»: Notificação originada por um dispositivo ou controlador para chamar a atenção do CPU. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "02 — Sistema Computacional"
+  },
+  {
+    "id": "M025",
+    "type": "mcq",
+    "topic": "SISTEMA COMPUTACIONAL",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Ao estudar sistema computacional, como deve ser entendido «Hierarquia de memória»?",
+    "options": [
+      "Sequência de busca, descodificação e execução de instruções pelo processador.",
+      "Transferência direta entre dispositivo e memória sem o CPU copiar cada unidade de dados.",
+      "Organização de armazenamento por níveis de velocidade, capacidade e custo.",
+      "Hardware que comanda um periférico e fornece uma interface ao computador."
+    ],
+    "correct": 2,
+    "explanation": "«Hierarquia de memória»: Organização de armazenamento por níveis de velocidade, capacidade e custo. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "02 — Sistema Computacional"
+  },
+  {
+    "id": "M026",
+    "type": "mcq",
+    "topic": "SISTEMA COMPUTACIONAL",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Qual das seguintes descrições corresponde a «Memória não volátil»?",
+    "options": [
+      "Sequência de busca, descodificação e execução de instruções pelo processador.",
+      "Nível de cache normalmente mais próximo do núcleo e com acesso mais rápido.",
+      "Armazenamento que conserva os dados mesmo depois de deixar de receber energia.",
+      "Transferência direta entre dispositivo e memória sem o CPU copiar cada unidade de dados."
+    ],
+    "correct": 2,
+    "explanation": "«Memória não volátil»: Armazenamento que conserva os dados mesmo depois de deixar de receber energia. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "02 — Sistema Computacional"
+  },
+  {
+    "id": "M027",
+    "type": "mcq",
+    "topic": "ORGANIZAÇÃO DOS SO",
+    "difficulty": "facil",
+    "priority": true,
+    "question": "Qual das seguintes descrições corresponde a «Núcleo monolítico»?",
+    "options": [
+      "Arquitetura em que muitos serviços do sistema operativo executam no espaço privilegiado.",
+      "Ambiente que apresenta hardware virtualizado a um sistema operativo convidado.",
+      "Software responsável por criar e gerir máquinas virtuais.",
+      "Separação de operações permitidas em função do modo de execução."
+    ],
+    "correct": 0,
+    "explanation": "«Núcleo monolítico»: Arquitetura em que muitos serviços do sistema operativo executam no espaço privilegiado. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "03 — Organização dos SO"
+  },
+  {
+    "id": "M028",
+    "type": "mcq",
+    "topic": "ORGANIZAÇÃO DOS SO",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Seleciona a explicação correta para o conceito «Microkernel».",
+    "options": [
+      "Modelo em que atrasos ocasionais são toleráveis, embora indesejáveis.",
+      "Arquitetura que mantém no núcleo um conjunto reduzido de mecanismos essenciais.",
+      "Sistema que disponibiliza o código-fonte sob condições de licença próprias.",
+      "Ambiente que apresenta hardware virtualizado a um sistema operativo convidado."
+    ],
+    "correct": 1,
+    "explanation": "«Microkernel»: Arquitetura que mantém no núcleo um conjunto reduzido de mecanismos essenciais. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "03 — Organização dos SO"
+  },
+  {
+    "id": "M029",
+    "type": "mcq",
+    "topic": "ORGANIZAÇÃO DOS SO",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «SO em camadas»?",
+    "options": [
+      "Ambiente que apresenta hardware virtualizado a um sistema operativo convidado.",
+      "Modelo em que falhar um prazo temporal constitui falha do sistema.",
+      "Organização de componentes em níveis com interfaces e responsabilidades distintas.",
+      "Arquitetura em que muitos serviços do sistema operativo executam no espaço privilegiado."
+    ],
+    "correct": 2,
+    "explanation": "«SO em camadas»: Organização de componentes em níveis com interfaces e responsabilidades distintas. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "03 — Organização dos SO"
+  },
+  {
+    "id": "M030",
+    "type": "mcq",
+    "topic": "ORGANIZAÇÃO DOS SO",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Qual é a definição adequada de «Módulo de kernel»?",
+    "options": [
+      "Sistema cujo funcionamento correto depende também do cumprimento de prazos.",
+      "Organização de componentes em níveis com interfaces e responsabilidades distintas.",
+      "Componente que pode acrescentar funcionalidades ao núcleo sem recompilar todo o sistema.",
+      "Modelo em que falhar um prazo temporal constitui falha do sistema."
+    ],
+    "correct": 2,
+    "explanation": "«Módulo de kernel»: Componente que pode acrescentar funcionalidades ao núcleo sem recompilar todo o sistema. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "03 — Organização dos SO"
+  },
+  {
+    "id": "M031",
+    "type": "mcq",
+    "topic": "ORGANIZAÇÃO DOS SO",
+    "difficulty": "dificil",
+    "priority": true,
+    "question": "Ao estudar organização dos so, como deve ser entendido «Máquina virtual»?",
+    "options": [
+      "Software responsável por criar e gerir máquinas virtuais.",
+      "Ambiente que apresenta hardware virtualizado a um sistema operativo convidado.",
+      "Arquitetura que mantém no núcleo um conjunto reduzido de mecanismos essenciais.",
+      "Modelo em que falhar um prazo temporal constitui falha do sistema."
+    ],
+    "correct": 1,
+    "explanation": "«Máquina virtual»: Ambiente que apresenta hardware virtualizado a um sistema operativo convidado. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "03 — Organização dos SO"
+  },
+  {
+    "id": "M032",
+    "type": "mcq",
+    "topic": "ORGANIZAÇÃO DOS SO",
+    "difficulty": "facil",
+    "priority": true,
+    "question": "Qual das seguintes descrições corresponde a «Hipervisor»?",
+    "options": [
+      "Ambiente que apresenta hardware virtualizado a um sistema operativo convidado.",
+      "Conjunto de funções que oferece às aplicações uma interface para serviços do sistema.",
+      "Software responsável por criar e gerir máquinas virtuais.",
+      "Componente que pode acrescentar funcionalidades ao núcleo sem recompilar todo o sistema."
+    ],
+    "correct": 2,
+    "explanation": "«Hipervisor»: Software responsável por criar e gerir máquinas virtuais. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "03 — Organização dos SO"
+  },
+  {
+    "id": "M033",
+    "type": "mcq",
+    "topic": "ORGANIZAÇÃO DOS SO",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Seleciona a explicação correta para o conceito «Sistema de tempo real».",
+    "options": [
+      "Componente que pode acrescentar funcionalidades ao núcleo sem recompilar todo o sistema.",
+      "Arquitetura que mantém no núcleo um conjunto reduzido de mecanismos essenciais.",
+      "Conjunto de funções que oferece às aplicações uma interface para serviços do sistema.",
+      "Sistema cujo funcionamento correto depende também do cumprimento de prazos."
+    ],
+    "correct": 3,
+    "explanation": "«Sistema de tempo real»: Sistema cujo funcionamento correto depende também do cumprimento de prazos. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "03 — Organização dos SO"
+  },
+  {
+    "id": "M034",
+    "type": "mcq",
+    "topic": "ORGANIZAÇÃO DOS SO",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Hard real-time»?",
+    "options": [
+      "Componente que pode acrescentar funcionalidades ao núcleo sem recompilar todo o sistema.",
+      "Sistema computacional integrado num equipamento para executar funções específicas.",
+      "Arquitetura em que muitos serviços do sistema operativo executam no espaço privilegiado.",
+      "Modelo em que falhar um prazo temporal constitui falha do sistema."
+    ],
+    "correct": 3,
+    "explanation": "«Hard real-time»: Modelo em que falhar um prazo temporal constitui falha do sistema. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "03 — Organização dos SO"
+  },
+  {
+    "id": "M035",
+    "type": "mcq",
+    "topic": "ORGANIZAÇÃO DOS SO",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Qual é a definição adequada de «Soft real-time»?",
+    "options": [
+      "Separação de operações permitidas em função do modo de execução.",
+      "Arquitetura que mantém no núcleo um conjunto reduzido de mecanismos essenciais.",
+      "Componente que pode acrescentar funcionalidades ao núcleo sem recompilar todo o sistema.",
+      "Modelo em que atrasos ocasionais são toleráveis, embora indesejáveis."
+    ],
+    "correct": 3,
+    "explanation": "«Soft real-time»: Modelo em que atrasos ocasionais são toleráveis, embora indesejáveis. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "03 — Organização dos SO"
+  },
+  {
+    "id": "M036",
+    "type": "mcq",
+    "topic": "ORGANIZAÇÃO DOS SO",
+    "difficulty": "dificil",
+    "priority": true,
+    "question": "Ao estudar organização dos so, como deve ser entendido «Sistema embebido»?",
+    "options": [
+      "Organização de componentes em níveis com interfaces e responsabilidades distintas.",
+      "Sistema computacional integrado num equipamento para executar funções específicas.",
+      "Sistema cujo funcionamento correto depende também do cumprimento de prazos.",
+      "Ambiente que apresenta hardware virtualizado a um sistema operativo convidado."
+    ],
+    "correct": 1,
+    "explanation": "«Sistema embebido»: Sistema computacional integrado num equipamento para executar funções específicas. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "03 — Organização dos SO"
+  },
+  {
+    "id": "M037",
+    "type": "mcq",
+    "topic": "ORGANIZAÇÃO DOS SO",
+    "difficulty": "facil",
+    "priority": true,
+    "question": "Qual das seguintes descrições corresponde a «Sistema aberto»?",
+    "options": [
+      "Conjunto de funções que oferece às aplicações uma interface para serviços do sistema.",
+      "Sistema cujo funcionamento correto depende também do cumprimento de prazos.",
+      "Sistema que disponibiliza o código-fonte sob condições de licença próprias.",
+      "Organização de componentes em níveis com interfaces e responsabilidades distintas."
+    ],
+    "correct": 2,
+    "explanation": "«Sistema aberto»: Sistema que disponibiliza o código-fonte sob condições de licença próprias. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "03 — Organização dos SO"
+  },
+  {
+    "id": "M038",
+    "type": "mcq",
+    "topic": "ORGANIZAÇÃO DOS SO",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Seleciona a explicação correta para o conceito «Biblioteca de sistema».",
+    "options": [
+      "Ambiente que apresenta hardware virtualizado a um sistema operativo convidado.",
+      "Conjunto de funções que oferece às aplicações uma interface para serviços do sistema.",
+      "Separação de operações permitidas em função do modo de execução.",
+      "Modelo em que atrasos ocasionais são toleráveis, embora indesejáveis."
+    ],
+    "correct": 1,
+    "explanation": "«Biblioteca de sistema»: Conjunto de funções que oferece às aplicações uma interface para serviços do sistema. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "03 — Organização dos SO"
+  },
+  {
+    "id": "M039",
+    "type": "mcq",
+    "topic": "ORGANIZAÇÃO DOS SO",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Proteção por privilégios»?",
+    "options": [
+      "Sistema computacional integrado num equipamento para executar funções específicas.",
+      "Separação de operações permitidas em função do modo de execução.",
+      "Sistema cujo funcionamento correto depende também do cumprimento de prazos.",
+      "Software responsável por criar e gerir máquinas virtuais."
+    ],
+    "correct": 1,
+    "explanation": "«Proteção por privilégios»: Separação de operações permitidas em função do modo de execução. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "03 — Organização dos SO"
+  },
+  {
+    "id": "M040",
+    "type": "mcq",
+    "topic": "PROCESSOS",
+    "difficulty": "facil",
+    "priority": false,
+    "question": "Seleciona a explicação correta para o conceito «Programa».",
+    "options": [
+      "Estado de processo cuja execução já terminou.",
+      "Operação de guardar o estado de uma tarefa e restaurar o estado de outra.",
+      "Entidade passiva que contém instruções, normalmente guardada num ficheiro.",
+      "Estado de processo que pode executar mas aguarda atribuição do CPU."
+    ],
+    "correct": 2,
+    "explanation": "«Programa»: Entidade passiva que contém instruções, normalmente guardada num ficheiro. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "04 — Processos"
+  },
+  {
+    "id": "M041",
+    "type": "mcq",
+    "topic": "PROCESSOS",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Processo»?",
+    "options": [
+      "Instância ativa de um programa, com estado e recursos de execução.",
+      "Alternância rápida entre tarefas que dá aparência de simultaneidade num único núcleo.",
+      "Entidade passiva que contém instruções, normalmente guardada num ficheiro.",
+      "Processo criado por outro processo, designado processo pai."
+    ],
+    "correct": 0,
+    "explanation": "«Processo»: Instância ativa de um programa, com estado e recursos de execução. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "04 — Processos"
+  },
+  {
+    "id": "M042",
+    "type": "mcq",
+    "topic": "PROCESSOS",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Qual é a definição adequada de «PCB»?",
+    "options": [
+      "Operação de guardar o estado de uma tarefa e restaurar o estado de outra.",
+      "Estrutura do SO com informação sobre o estado e o contexto de um processo.",
+      "Número que identifica uma tarefa ou processo no sistema.",
+      "Conjunto de endereços de memória que um processo pode referenciar."
+    ],
+    "correct": 1,
+    "explanation": "«PCB»: Estrutura do SO com informação sobre o estado e o contexto de um processo. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "04 — Processos"
+  },
+  {
+    "id": "M043",
+    "type": "mcq",
+    "topic": "PROCESSOS",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Ao estudar processos, como deve ser entendido «Estado ready»?",
+    "options": [
+      "Conjunto de endereços de memória que um processo pode referenciar.",
+      "Estado de processo cujas instruções estão a ser executadas pelo CPU.",
+      "Estado de processo que pode executar mas aguarda atribuição do CPU.",
+      "Estado de processo que aguarda a ocorrência de um evento."
+    ],
+    "correct": 2,
+    "explanation": "«Estado ready»: Estado de processo que pode executar mas aguarda atribuição do CPU. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "04 — Processos"
+  },
+  {
+    "id": "M044",
+    "type": "mcq",
+    "topic": "PROCESSOS",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "Qual das seguintes descrições corresponde a «Estado running»?",
+    "options": [
+      "Estado de processo cujas instruções estão a ser executadas pelo CPU.",
+      "Operação de guardar o estado de uma tarefa e restaurar o estado de outra.",
+      "Instância ativa de um programa, com estado e recursos de execução.",
+      "Estado de processo que aguarda a ocorrência de um evento."
+    ],
+    "correct": 0,
+    "explanation": "«Estado running»: Estado de processo cujas instruções estão a ser executadas pelo CPU. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "04 — Processos"
+  },
+  {
+    "id": "M045",
+    "type": "mcq",
+    "topic": "PROCESSOS",
+    "difficulty": "facil",
+    "priority": false,
+    "question": "Seleciona a explicação correta para o conceito «Estado blocked».",
+    "options": [
+      "Estado de processo cuja execução já terminou.",
+      "Processo criado por outro processo, designado processo pai.",
+      "Número que identifica uma tarefa ou processo no sistema.",
+      "Estado de processo que aguarda a ocorrência de um evento."
+    ],
+    "correct": 3,
+    "explanation": "«Estado blocked»: Estado de processo que aguarda a ocorrência de um evento. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "04 — Processos"
+  },
+  {
+    "id": "M046",
+    "type": "mcq",
+    "topic": "PROCESSOS",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Estado terminated»?",
+    "options": [
+      "Estado de processo cuja execução já terminou.",
+      "Número que identifica uma tarefa ou processo no sistema.",
+      "Componente que decide qual a tarefa pronta que deve executar a seguir.",
+      "Estado de processo que pode executar mas aguarda atribuição do CPU."
+    ],
+    "correct": 0,
+    "explanation": "«Estado terminated»: Estado de processo cuja execução já terminou. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "04 — Processos"
+  },
+  {
+    "id": "M047",
+    "type": "mcq",
+    "topic": "PROCESSOS",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Qual é a definição adequada de «Mudança de contexto»?",
+    "options": [
+      "Componente que decide qual a tarefa pronta que deve executar a seguir.",
+      "Processo criado por outro processo, designado processo pai.",
+      "Estado de processo cujas instruções estão a ser executadas pelo CPU.",
+      "Operação de guardar o estado de uma tarefa e restaurar o estado de outra."
+    ],
+    "correct": 3,
+    "explanation": "«Mudança de contexto»: Operação de guardar o estado de uma tarefa e restaurar o estado de outra. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "04 — Processos"
+  },
+  {
+    "id": "M048",
+    "type": "mcq",
+    "topic": "PROCESSOS",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Ao estudar processos, como deve ser entendido «Escalonador»?",
+    "options": [
+      "Operação de guardar o estado de uma tarefa e restaurar o estado de outra.",
+      "Número que identifica uma tarefa ou processo no sistema.",
+      "Componente que decide qual a tarefa pronta que deve executar a seguir.",
+      "Estado de processo cuja execução já terminou."
+    ],
+    "correct": 2,
+    "explanation": "«Escalonador»: Componente que decide qual a tarefa pronta que deve executar a seguir. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "04 — Processos"
+  },
+  {
+    "id": "M049",
+    "type": "mcq",
+    "topic": "PROCESSOS",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "Qual das seguintes descrições corresponde a «Pseudoconcorrência»?",
+    "options": [
+      "Conjunto de endereços de memória que um processo pode referenciar.",
+      "Estado de processo que aguarda a ocorrência de um evento.",
+      "Entidade passiva que contém instruções, normalmente guardada num ficheiro.",
+      "Alternância rápida entre tarefas que dá aparência de simultaneidade num único núcleo."
+    ],
+    "correct": 3,
+    "explanation": "«Pseudoconcorrência»: Alternância rápida entre tarefas que dá aparência de simultaneidade num único núcleo. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "04 — Processos"
+  },
+  {
+    "id": "M050",
+    "type": "mcq",
+    "topic": "PROCESSOS",
+    "difficulty": "facil",
+    "priority": false,
+    "question": "Seleciona a explicação correta para o conceito «Processo filho».",
+    "options": [
+      "Entidade passiva que contém instruções, normalmente guardada num ficheiro.",
+      "Estrutura do SO com informação sobre o estado e o contexto de um processo.",
+      "Processo criado por outro processo, designado processo pai.",
+      "Estado de processo cujas instruções estão a ser executadas pelo CPU."
+    ],
+    "correct": 2,
+    "explanation": "«Processo filho»: Processo criado por outro processo, designado processo pai. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "04 — Processos"
+  },
+  {
+    "id": "M051",
+    "type": "mcq",
+    "topic": "PROCESSOS",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «PID»?",
+    "options": [
+      "Estrutura do SO com informação sobre o estado e o contexto de um processo.",
+      "Número que identifica uma tarefa ou processo no sistema.",
+      "Estado de processo cuja execução já terminou.",
+      "Processo criado por outro processo, designado processo pai."
+    ],
+    "correct": 1,
+    "explanation": "«PID»: Número que identifica uma tarefa ou processo no sistema. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "04 — Processos"
+  },
+  {
+    "id": "M052",
+    "type": "mcq",
+    "topic": "PROCESSOS",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Qual é a definição adequada de «Espaço de endereçamento»?",
+    "options": [
+      "Instância ativa de um programa, com estado e recursos de execução.",
+      "Conjunto de endereços de memória que um processo pode referenciar.",
+      "Estado de processo cuja execução já terminou.",
+      "Entidade passiva que contém instruções, normalmente guardada num ficheiro."
+    ],
+    "correct": 1,
+    "explanation": "«Espaço de endereçamento»: Conjunto de endereços de memória que um processo pode referenciar. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "04 — Processos"
+  },
+  {
+    "id": "M053",
+    "type": "mcq",
+    "topic": "INTRODUÇÃO A C/POSIX",
+    "difficulty": "facil",
+    "priority": false,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «main()»?",
+    "options": [
+      "Ponto de entrada convencional da execução de um programa C.",
+      "Função que apresenta uma mensagem associada ao erro indicado por errno.",
+      "Opções do compilador que ativam avisos úteis sobre possíveis problemas no código.",
+      "Variável ou macro de acesso ao código de erro de operações do sistema."
+    ],
+    "correct": 0,
+    "explanation": "«main()»: Ponto de entrada convencional da execução de um programa C. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "05.1 — Introdução à programação em C"
+  },
+  {
+    "id": "M054",
+    "type": "mcq",
+    "topic": "INTRODUÇÃO A C/POSIX",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Qual é a definição adequada de «argc»?",
+    "options": [
+      "Número de argumentos recebidos por main, incluindo o nome do programa.",
+      "Ponto de entrada convencional da execução de um programa C.",
+      "Função que apresenta uma mensagem associada ao erro indicado por errno.",
+      "Variável ou macro de acesso ao código de erro de operações do sistema."
+    ],
+    "correct": 0,
+    "explanation": "«argc»: Número de argumentos recebidos por main, incluindo o nome do programa. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "05.1 — Introdução à programação em C"
+  },
+  {
+    "id": "M055",
+    "type": "mcq",
+    "topic": "INTRODUÇÃO A C/POSIX",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Ao estudar introdução a c/posix, como deve ser entendido «argv»?",
+    "options": [
+      "Variável ou macro de acesso ao código de erro de operações do sistema.",
+      "Vetor de strings com os argumentos da linha de comandos.",
+      "Indicação convencional de que o programa terminou com sucesso.",
+      "Ficheiro que agrupa declarações, macros e interfaces reutilizáveis em C."
+    ],
+    "correct": 1,
+    "explanation": "«argv»: Vetor de strings com os argumentos da linha de comandos. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "05.1 — Introdução à programação em C"
+  },
+  {
+    "id": "M056",
+    "type": "mcq",
+    "topic": "INTRODUÇÃO A C/POSIX",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Qual das seguintes descrições corresponde a «printf()»?",
+    "options": [
+      "Tipo inteiro com sinal usado frequentemente para valores devolvidos por read e write.",
+      "Função que apresenta uma mensagem associada ao erro indicado por errno.",
+      "Função de saída formatada para a saída padrão.",
+      "Inteiro usado por um processo para identificar uma entrada da sua tabela de ficheiros abertos."
+    ],
+    "correct": 2,
+    "explanation": "«printf()»: Função de saída formatada para a saída padrão. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "05.1 — Introdução à programação em C"
+  },
+  {
+    "id": "M057",
+    "type": "mcq",
+    "topic": "INTRODUÇÃO A C/POSIX",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "Seleciona a explicação correta para o conceito «perror()».",
+    "options": [
+      "Ponto de entrada convencional da execução de um programa C.",
+      "Tipo inteiro sem sinal adequado à representação de dimensões de objetos.",
+      "Ficheiro que agrupa declarações, macros e interfaces reutilizáveis em C.",
+      "Função que apresenta uma mensagem associada ao erro indicado por errno."
+    ],
+    "correct": 3,
+    "explanation": "«perror()»: Função que apresenta uma mensagem associada ao erro indicado por errno. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "05.1 — Introdução à programação em C"
+  },
+  {
+    "id": "M058",
+    "type": "mcq",
+    "topic": "INTRODUÇÃO A C/POSIX",
+    "difficulty": "facil",
+    "priority": false,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «errno»?",
+    "options": [
+      "Opções do compilador que ativam avisos úteis sobre possíveis problemas no código.",
+      "Variável ou macro de acesso ao código de erro de operações do sistema.",
+      "Número de argumentos recebidos por main, incluindo o nome do programa.",
+      "Ficheiro que agrupa declarações, macros e interfaces reutilizáveis em C."
+    ],
+    "correct": 1,
+    "explanation": "«errno»: Variável ou macro de acesso ao código de erro de operações do sistema. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "05.1 — Introdução à programação em C"
+  },
+  {
+    "id": "M059",
+    "type": "mcq",
+    "topic": "INTRODUÇÃO A C/POSIX",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Qual é a definição adequada de «Compilação com gcc»?",
+    "options": [
+      "Ponto de entrada convencional da execução de um programa C.",
+      "Processo de transformar código-fonte C num executável usando o compilador.",
+      "Ficheiro que agrupa declarações, macros e interfaces reutilizáveis em C.",
+      "Tipo inteiro com sinal usado frequentemente para valores devolvidos por read e write."
+    ],
+    "correct": 1,
+    "explanation": "«Compilação com gcc»: Processo de transformar código-fonte C num executável usando o compilador. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "05.1 — Introdução à programação em C"
+  },
+  {
+    "id": "M060",
+    "type": "mcq",
+    "topic": "INTRODUÇÃO A C/POSIX",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Ao estudar introdução a c/posix, como deve ser entendido «-Wall -Wextra»?",
+    "options": [
+      "Opções do compilador que ativam avisos úteis sobre possíveis problemas no código.",
+      "Inteiro usado por um processo para identificar uma entrada da sua tabela de ficheiros abertos.",
+      "Função que apresenta uma mensagem associada ao erro indicado por errno.",
+      "Processo de transformar código-fonte C num executável usando o compilador."
+    ],
+    "correct": 0,
+    "explanation": "«-Wall -Wextra»: Opções do compilador que ativam avisos úteis sobre possíveis problemas no código. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "05.1 — Introdução à programação em C"
+  },
+  {
+    "id": "M061",
+    "type": "mcq",
+    "topic": "INTRODUÇÃO A C/POSIX",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Qual das seguintes descrições corresponde a «return 0 em main»?",
+    "options": [
+      "Processo de transformar código-fonte C num executável usando o compilador.",
+      "Indicação convencional de que o programa terminou com sucesso.",
+      "Tipo inteiro com sinal usado frequentemente para valores devolvidos por read e write.",
+      "Vetor de strings com os argumentos da linha de comandos."
+    ],
+    "correct": 1,
+    "explanation": "«return 0 em main»: Indicação convencional de que o programa terminou com sucesso. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "05.1 — Introdução à programação em C"
+  },
+  {
+    "id": "M062",
+    "type": "mcq",
+    "topic": "INTRODUÇÃO A C/POSIX",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "Seleciona a explicação correta para o conceito «Descritor de ficheiro».",
+    "options": [
+      "Inteiro usado por um processo para identificar uma entrada da sua tabela de ficheiros abertos.",
+      "Função que apresenta uma mensagem associada ao erro indicado por errno.",
+      "Variável ou macro de acesso ao código de erro de operações do sistema.",
+      "Tipo inteiro sem sinal adequado à representação de dimensões de objetos."
+    ],
+    "correct": 0,
+    "explanation": "«Descritor de ficheiro»: Inteiro usado por um processo para identificar uma entrada da sua tabela de ficheiros abertos. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "05.1 — Introdução à programação em C"
+  },
+  {
+    "id": "M063",
+    "type": "mcq",
+    "topic": "INTRODUÇÃO A C/POSIX",
+    "difficulty": "facil",
+    "priority": false,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «ssize_t»?",
+    "options": [
+      "Processo de transformar código-fonte C num executável usando o compilador.",
+      "Ponto de entrada convencional da execução de um programa C.",
+      "Tipo inteiro com sinal usado frequentemente para valores devolvidos por read e write.",
+      "Ficheiro que agrupa declarações, macros e interfaces reutilizáveis em C."
+    ],
+    "correct": 2,
+    "explanation": "«ssize_t»: Tipo inteiro com sinal usado frequentemente para valores devolvidos por read e write. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "05.1 — Introdução à programação em C"
+  },
+  {
+    "id": "M064",
+    "type": "mcq",
+    "topic": "INTRODUÇÃO A C/POSIX",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Qual é a definição adequada de «size_t»?",
+    "options": [
+      "Número de argumentos recebidos por main, incluindo o nome do programa.",
+      "Função que apresenta uma mensagem associada ao erro indicado por errno.",
+      "Tipo inteiro sem sinal adequado à representação de dimensões de objetos.",
+      "Processo de transformar código-fonte C num executável usando o compilador."
+    ],
+    "correct": 2,
+    "explanation": "«size_t»: Tipo inteiro sem sinal adequado à representação de dimensões de objetos. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "05.1 — Introdução à programação em C"
+  },
+  {
+    "id": "M065",
+    "type": "mcq",
+    "topic": "INTRODUÇÃO A C/POSIX",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Ao estudar introdução a c/posix, como deve ser entendido «Cabeçalho .h»?",
+    "options": [
+      "Ponto de entrada convencional da execução de um programa C.",
+      "Ficheiro que agrupa declarações, macros e interfaces reutilizáveis em C.",
+      "Indicação convencional de que o programa terminou com sucesso.",
+      "Vetor de strings com os argumentos da linha de comandos."
+    ],
+    "correct": 1,
+    "explanation": "«Cabeçalho .h»: Ficheiro que agrupa declarações, macros e interfaces reutilizáveis em C. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "05.1 — Introdução à programação em C"
+  },
+  {
+    "id": "M066",
+    "type": "mcq",
+    "topic": "THREADS",
+    "difficulty": "facil",
+    "priority": false,
+    "question": "Ao estudar threads, como deve ser entendido «Thread»?",
+    "options": [
+      "Fluxo de execução dentro de um processo, com contador de programa e pilha próprios.",
+      "Thread gerida em espaço de utilizador, sem necessariamente ter escalonamento individual pelo núcleo.",
+      "Thread cujos recursos são recuperados automaticamente após terminar, sem join.",
+      "Função que espera pela terminação de uma thread juntável."
+    ],
+    "correct": 0,
+    "explanation": "«Thread»: Fluxo de execução dentro de um processo, com contador de programa e pilha próprios. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "05 — Threads"
+  },
+  {
+    "id": "M067",
+    "type": "mcq",
+    "topic": "THREADS",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Qual das seguintes descrições corresponde a «Pthreads»?",
+    "options": [
+      "Função que espera pela terminação de uma thread juntável.",
+      "Função que inicia a execução de uma nova thread.",
+      "Função que termina a thread que a invoca.",
+      "Interface POSIX para criar e gerir threads."
+    ],
+    "correct": 3,
+    "explanation": "«Pthreads»: Interface POSIX para criar e gerir threads. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "05 — Threads"
+  },
+  {
+    "id": "M068",
+    "type": "mcq",
+    "topic": "THREADS",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Seleciona a explicação correta para o conceito «pthread_create()».",
+    "options": [
+      "Função que inicia a execução de uma nova thread.",
+      "Função que termina a thread que a invoca.",
+      "Estado privado que inclui registos, contador de programa e pilha.",
+      "Thread conhecida e escalonada diretamente pelo núcleo."
+    ],
+    "correct": 0,
+    "explanation": "«pthread_create()»: Função que inicia a execução de uma nova thread. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "05 — Threads"
+  },
+  {
+    "id": "M069",
+    "type": "mcq",
+    "topic": "THREADS",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «pthread_join()»?",
+    "options": [
+      "Erro dependente da ordem de acessos concorrentes a dados comuns.",
+      "Função que termina a thread que a invoca.",
+      "Fluxo de execução dentro de um processo, com contador de programa e pilha próprios.",
+      "Função que espera pela terminação de uma thread juntável."
+    ],
+    "correct": 3,
+    "explanation": "«pthread_join()»: Função que espera pela terminação de uma thread juntável. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "05 — Threads"
+  },
+  {
+    "id": "M070",
+    "type": "mcq",
+    "topic": "THREADS",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "Qual é a definição adequada de «pthread_exit()»?",
+    "options": [
+      "Função que termina a thread que a invoca.",
+      "Área de memória própria de cada thread usada nas chamadas e variáveis automáticas.",
+      "Característica pela qual threads de um processo usam o mesmo espaço de endereços.",
+      "Execução simultânea de instruções em núcleos ou processadores distintos."
+    ],
+    "correct": 0,
+    "explanation": "«pthread_exit()»: Função que termina a thread que a invoca. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "05 — Threads"
+  },
+  {
+    "id": "M071",
+    "type": "mcq",
+    "topic": "THREADS",
+    "difficulty": "facil",
+    "priority": false,
+    "question": "Ao estudar threads, como deve ser entendido «Memória partilhada entre threads»?",
+    "options": [
+      "Erro dependente da ordem de acessos concorrentes a dados comuns.",
+      "Característica pela qual threads de um processo usam o mesmo espaço de endereços.",
+      "Função que espera pela terminação de uma thread juntável.",
+      "Área de memória própria de cada thread usada nas chamadas e variáveis automáticas."
+    ],
+    "correct": 1,
+    "explanation": "«Memória partilhada entre threads»: Característica pela qual threads de um processo usam o mesmo espaço de endereços. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "05 — Threads"
+  },
+  {
+    "id": "M072",
+    "type": "mcq",
+    "topic": "THREADS",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Qual das seguintes descrições corresponde a «Pilha por thread»?",
+    "options": [
+      "Função que inicia a execução de uma nova thread.",
+      "Área de memória própria de cada thread usada nas chamadas e variáveis automáticas.",
+      "Fluxo de execução dentro de um processo, com contador de programa e pilha próprios.",
+      "Função que termina a thread que a invoca."
+    ],
+    "correct": 1,
+    "explanation": "«Pilha por thread»: Área de memória própria de cada thread usada nas chamadas e variáveis automáticas. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "05 — Threads"
+  },
+  {
+    "id": "M073",
+    "type": "mcq",
+    "topic": "THREADS",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Seleciona a explicação correta para o conceito «Kernel thread».",
+    "options": [
+      "Thread cujos recursos são recuperados automaticamente após terminar, sem join.",
+      "Interface POSIX para criar e gerir threads.",
+      "Característica pela qual threads de um processo usam o mesmo espaço de endereços.",
+      "Thread conhecida e escalonada diretamente pelo núcleo."
+    ],
+    "correct": 3,
+    "explanation": "«Kernel thread»: Thread conhecida e escalonada diretamente pelo núcleo. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "05 — Threads"
+  },
+  {
+    "id": "M074",
+    "type": "mcq",
+    "topic": "THREADS",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «User thread»?",
+    "options": [
+      "Thread conhecida e escalonada diretamente pelo núcleo.",
+      "Característica pela qual threads de um processo usam o mesmo espaço de endereços.",
+      "Interface POSIX para criar e gerir threads.",
+      "Thread gerida em espaço de utilizador, sem necessariamente ter escalonamento individual pelo núcleo."
+    ],
+    "correct": 3,
+    "explanation": "«User thread»: Thread gerida em espaço de utilizador, sem necessariamente ter escalonamento individual pelo núcleo. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "05 — Threads"
+  },
+  {
+    "id": "M075",
+    "type": "mcq",
+    "topic": "THREADS",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "Qual é a definição adequada de «Paralelismo real»?",
+    "options": [
+      "Fluxo de execução dentro de um processo, com contador de programa e pilha próprios.",
+      "Estado privado que inclui registos, contador de programa e pilha.",
+      "Execução simultânea de instruções em núcleos ou processadores distintos.",
+      "Função que inicia a execução de uma nova thread."
+    ],
+    "correct": 2,
+    "explanation": "«Paralelismo real»: Execução simultânea de instruções em núcleos ou processadores distintos. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "05 — Threads"
+  },
+  {
+    "id": "M076",
+    "type": "mcq",
+    "topic": "THREADS",
+    "difficulty": "facil",
+    "priority": false,
+    "question": "Ao estudar threads, como deve ser entendido «Condição de corrida entre threads»?",
+    "options": [
+      "Interface POSIX para criar e gerir threads.",
+      "Erro dependente da ordem de acessos concorrentes a dados comuns.",
+      "Estado privado que inclui registos, contador de programa e pilha.",
+      "Execução simultânea de instruções em núcleos ou processadores distintos."
+    ],
+    "correct": 1,
+    "explanation": "«Condição de corrida entre threads»: Erro dependente da ordem de acessos concorrentes a dados comuns. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "05 — Threads"
+  },
+  {
+    "id": "M077",
+    "type": "mcq",
+    "topic": "THREADS",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Qual das seguintes descrições corresponde a «Thread detached»?",
+    "options": [
+      "Thread cujos recursos são recuperados automaticamente após terminar, sem join.",
+      "Estado privado que inclui registos, contador de programa e pilha.",
+      "Função que inicia a execução de uma nova thread.",
+      "Thread gerida em espaço de utilizador, sem necessariamente ter escalonamento individual pelo núcleo."
+    ],
+    "correct": 0,
+    "explanation": "«Thread detached»: Thread cujos recursos são recuperados automaticamente após terminar, sem join. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "05 — Threads"
+  },
+  {
+    "id": "M078",
+    "type": "mcq",
+    "topic": "THREADS",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Seleciona a explicação correta para o conceito «Contexto de thread».",
+    "options": [
+      "Thread cujos recursos são recuperados automaticamente após terminar, sem join.",
+      "Estado privado que inclui registos, contador de programa e pilha.",
+      "Erro dependente da ordem de acessos concorrentes a dados comuns.",
+      "Função que termina a thread que a invoca."
+    ],
+    "correct": 1,
+    "explanation": "«Contexto de thread»: Estado privado que inclui registos, contador de programa e pilha. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "05 — Threads"
+  },
+  {
+    "id": "M079",
+    "type": "mcq",
+    "topic": "CONCORRÊNCIA",
+    "difficulty": "facil",
+    "priority": false,
+    "question": "Ao estudar concorrência, como deve ser entendido «IPC»?",
+    "options": [
+      "Situação em que o resultado depende da ordem imprevisível de operações concorrentes.",
+      "Instrução atómica que pode ser usada na implementação de exclusão mútua.",
+      "Espera por uma condição através de verificações repetidas que consomem CPU.",
+      "Mecanismos que permitem aos processos trocar dados e coordenar ações."
+    ],
+    "correct": 3,
+    "explanation": "«IPC»: Mecanismos que permitem aos processos trocar dados e coordenar ações. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "06 — Concorrência"
+  },
+  {
+    "id": "M080",
+    "type": "mcq",
+    "topic": "CONCORRÊNCIA",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Qual das seguintes descrições corresponde a «Memória partilhada»?",
+    "options": [
+      "Região acessível por mais de um processo para comunicação de dados.",
+      "Bloqueio permanente de tarefas que aguardam condições ou recursos uns dos outros.",
+      "Mecanismos que permitem aos processos trocar dados e coordenar ações.",
+      "Espera por uma condição através de verificações repetidas que consomem CPU."
+    ],
+    "correct": 0,
+    "explanation": "«Memória partilhada»: Região acessível por mais de um processo para comunicação de dados. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "06 — Concorrência"
+  },
+  {
+    "id": "M081",
+    "type": "mcq",
+    "topic": "CONCORRÊNCIA",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Seleciona a explicação correta para o conceito «Troca de mensagens».",
+    "options": [
+      "Modelo de comunicação em que os participantes enviam e recebem mensagens.",
+      "Bloqueio permanente de tarefas que aguardam condições ou recursos uns dos outros.",
+      "Trecho de código que manipula recursos partilhados e requer coordenação.",
+      "Propriedade de que uma decisão de entrada numa região crítica livre não é adiada indefinidamente."
+    ],
+    "correct": 0,
+    "explanation": "«Troca de mensagens»: Modelo de comunicação em que os participantes enviam e recebem mensagens. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "06 — Concorrência"
+  },
+  {
+    "id": "M082",
+    "type": "mcq",
+    "topic": "CONCORRÊNCIA",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Race condition»?",
+    "options": [
+      "Espera por uma condição através de verificações repetidas que consomem CPU.",
+      "Trecho de código que manipula recursos partilhados e requer coordenação.",
+      "Situação em que o resultado depende da ordem imprevisível de operações concorrentes.",
+      "Região acessível por mais de um processo para comunicação de dados."
+    ],
+    "correct": 2,
+    "explanation": "«Race condition»: Situação em que o resultado depende da ordem imprevisível de operações concorrentes. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "06 — Concorrência"
+  },
+  {
+    "id": "M083",
+    "type": "mcq",
+    "topic": "CONCORRÊNCIA",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "Qual é a definição adequada de «Secção crítica»?",
+    "options": [
+      "Trecho de código que manipula recursos partilhados e requer coordenação.",
+      "Espera indefinida de uma tarefa porque outras continuam a ser favorecidas.",
+      "Propriedade de que uma decisão de entrada numa região crítica livre não é adiada indefinidamente.",
+      "Situação em que o resultado depende da ordem imprevisível de operações concorrentes."
+    ],
+    "correct": 0,
+    "explanation": "«Secção crítica»: Trecho de código que manipula recursos partilhados e requer coordenação. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "06 — Concorrência"
+  },
+  {
+    "id": "M084",
+    "type": "mcq",
+    "topic": "CONCORRÊNCIA",
+    "difficulty": "facil",
+    "priority": false,
+    "question": "Ao estudar concorrência, como deve ser entendido «Exclusão mútua»?",
+    "options": [
+      "Espera indefinida de uma tarefa porque outras continuam a ser favorecidas.",
+      "Propriedade que impede entradas simultâneas incompatíveis numa secção crítica.",
+      "Espera por uma condição através de verificações repetidas que consomem CPU.",
+      "Mecanismos que permitem aos processos trocar dados e coordenar ações."
+    ],
+    "correct": 1,
+    "explanation": "«Exclusão mútua»: Propriedade que impede entradas simultâneas incompatíveis numa secção crítica. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "06 — Concorrência"
+  },
+  {
+    "id": "M085",
+    "type": "mcq",
+    "topic": "CONCORRÊNCIA",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Qual das seguintes descrições corresponde a «Busy waiting»?",
+    "options": [
+      "Espera por uma condição através de verificações repetidas que consomem CPU.",
+      "Propriedade de uma operação ser observada como indivisível perante concorrência.",
+      "Propriedade que impede entradas simultâneas incompatíveis numa secção crítica.",
+      "Espera indefinida de uma tarefa porque outras continuam a ser favorecidas."
+    ],
+    "correct": 0,
+    "explanation": "«Busy waiting»: Espera por uma condição através de verificações repetidas que consomem CPU. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "06 — Concorrência"
+  },
+  {
+    "id": "M086",
+    "type": "mcq",
+    "topic": "CONCORRÊNCIA",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Seleciona a explicação correta para o conceito «Starvation».",
+    "options": [
+      "Região acessível por mais de um processo para comunicação de dados.",
+      "Espera indefinida de uma tarefa porque outras continuam a ser favorecidas.",
+      "Espera por uma condição através de verificações repetidas que consomem CPU.",
+      "Propriedade de que uma decisão de entrada numa região crítica livre não é adiada indefinidamente."
+    ],
+    "correct": 1,
+    "explanation": "«Starvation»: Espera indefinida de uma tarefa porque outras continuam a ser favorecidas. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "06 — Concorrência"
+  },
+  {
+    "id": "M087",
+    "type": "mcq",
+    "topic": "CONCORRÊNCIA",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Deadlock»?",
+    "options": [
+      "Espera indefinida de uma tarefa porque outras continuam a ser favorecidas.",
+      "Trecho de código que manipula recursos partilhados e requer coordenação.",
+      "Instrução atómica que pode ser usada na implementação de exclusão mútua.",
+      "Bloqueio permanente de tarefas que aguardam condições ou recursos uns dos outros."
+    ],
+    "correct": 3,
+    "explanation": "«Deadlock»: Bloqueio permanente de tarefas que aguardam condições ou recursos uns dos outros. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "06 — Concorrência"
+  },
+  {
+    "id": "M088",
+    "type": "mcq",
+    "topic": "CONCORRÊNCIA",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "Qual é a definição adequada de «Progresso»?",
+    "options": [
+      "Propriedade de que uma decisão de entrada numa região crítica livre não é adiada indefinidamente.",
+      "Propriedade que impede entradas simultâneas incompatíveis numa secção crítica.",
+      "Situação em que o resultado depende da ordem imprevisível de operações concorrentes.",
+      "Espera indefinida de uma tarefa porque outras continuam a ser favorecidas."
+    ],
+    "correct": 0,
+    "explanation": "«Progresso»: Propriedade de que uma decisão de entrada numa região crítica livre não é adiada indefinidamente. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "06 — Concorrência"
+  },
+  {
+    "id": "M089",
+    "type": "mcq",
+    "topic": "CONCORRÊNCIA",
+    "difficulty": "facil",
+    "priority": false,
+    "question": "Ao estudar concorrência, como deve ser entendido «Espera limitada»?",
+    "options": [
+      "Região acessível por mais de um processo para comunicação de dados.",
+      "Instrução atómica que pode ser usada na implementação de exclusão mútua.",
+      "Trecho de código que manipula recursos partilhados e requer coordenação.",
+      "Propriedade de existir um limite para as ultrapassagens antes de uma tarefa entrar na região crítica."
+    ],
+    "correct": 3,
+    "explanation": "«Espera limitada»: Propriedade de existir um limite para as ultrapassagens antes de uma tarefa entrar na região crítica. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "06 — Concorrência"
+  },
+  {
+    "id": "M090",
+    "type": "mcq",
+    "topic": "CONCORRÊNCIA",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Qual das seguintes descrições corresponde a «Atomicidade»?",
+    "options": [
+      "Situação em que o resultado depende da ordem imprevisível de operações concorrentes.",
+      "Propriedade de existir um limite para as ultrapassagens antes de uma tarefa entrar na região crítica.",
+      "Propriedade de uma operação ser observada como indivisível perante concorrência.",
+      "Bloqueio permanente de tarefas que aguardam condições ou recursos uns dos outros."
+    ],
+    "correct": 2,
+    "explanation": "«Atomicidade»: Propriedade de uma operação ser observada como indivisível perante concorrência. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "06 — Concorrência"
+  },
+  {
+    "id": "M091",
+    "type": "mcq",
+    "topic": "CONCORRÊNCIA",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Seleciona a explicação correta para o conceito «Operação test-and-set».",
+    "options": [
+      "Modelo de comunicação em que os participantes enviam e recebem mensagens.",
+      "Bloqueio permanente de tarefas que aguardam condições ou recursos uns dos outros.",
+      "Espera por uma condição através de verificações repetidas que consomem CPU.",
+      "Instrução atómica que pode ser usada na implementação de exclusão mútua."
+    ],
+    "correct": 3,
+    "explanation": "«Operação test-and-set»: Instrução atómica que pode ser usada na implementação de exclusão mútua. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "06 — Concorrência"
+  },
+  {
+    "id": "M092",
+    "type": "mcq",
+    "topic": "SINCRONIZAÇÃO",
+    "difficulty": "facil",
+    "priority": true,
+    "question": "Qual das seguintes descrições corresponde a «Semáforo»?",
+    "options": [
+      "Semáforo que permite representar várias unidades disponíveis de um recurso.",
+      "Ponto de sincronização onde todas as tarefas do grupo devem chegar antes de avançarem.",
+      "Semáforo cujo estado útil se limita habitualmente a zero ou um.",
+      "Objeto de sincronização com contador e operações atómicas de espera e sinalização."
+    ],
+    "correct": 3,
+    "explanation": "«Semáforo»: Objeto de sincronização com contador e operações atómicas de espera e sinalização. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "07 — Sincronização"
+  },
+  {
+    "id": "M093",
+    "type": "mcq",
+    "topic": "SINCRONIZAÇÃO",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Seleciona a explicação correta para o conceito «sem_wait()».",
+    "options": [
+      "Problema de sincronização entre quem acrescenta dados a um buffer e quem os retira.",
+      "Problema de coordenação entre leituras simultâneas e modificações exclusivas.",
+      "Operação que decrementa o semáforo quando possível ou bloqueia à espera de disponibilidade.",
+      "Semáforo que permite representar várias unidades disponíveis de um recurso."
+    ],
+    "correct": 2,
+    "explanation": "«sem_wait()»: Operação que decrementa o semáforo quando possível ou bloqueia à espera de disponibilidade. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "07 — Sincronização"
+  },
+  {
+    "id": "M094",
+    "type": "mcq",
+    "topic": "SINCRONIZAÇÃO",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «sem_post()»?",
+    "options": [
+      "Semáforo cujo estado útil se limita habitualmente a zero ou um.",
+      "Operação que incrementa ou assinala o semáforo, podendo desbloquear uma tarefa.",
+      "Condição de deadlock em que tarefas formam um ciclo de dependências por recursos.",
+      "Problema de coordenação entre leituras simultâneas e modificações exclusivas."
+    ],
+    "correct": 1,
+    "explanation": "«sem_post()»: Operação que incrementa ou assinala o semáforo, podendo desbloquear uma tarefa. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "07 — Sincronização"
+  },
+  {
+    "id": "M095",
+    "type": "mcq",
+    "topic": "SINCRONIZAÇÃO",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Qual é a definição adequada de «Semáforo binário»?",
+    "options": [
+      "Semáforo cujo estado útil se limita habitualmente a zero ou um.",
+      "Problema de coordenação entre leituras simultâneas e modificações exclusivas.",
+      "Padrão em que duas tarefas se sincronizam antes de prosseguirem além de certos pontos.",
+      "Configuração útil para sinalização quando uma tarefa deve esperar por um evento futuro."
+    ],
+    "correct": 0,
+    "explanation": "«Semáforo binário»: Semáforo cujo estado útil se limita habitualmente a zero ou um. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "07 — Sincronização"
+  },
+  {
+    "id": "M096",
+    "type": "mcq",
+    "topic": "SINCRONIZAÇÃO",
+    "difficulty": "dificil",
+    "priority": true,
+    "question": "Ao estudar sincronização, como deve ser entendido «Semáforo contador»?",
+    "options": [
+      "Operação que incrementa ou assinala o semáforo, podendo desbloquear uma tarefa.",
+      "Semáforo que permite representar várias unidades disponíveis de um recurso.",
+      "Problema de coordenação entre leituras simultâneas e modificações exclusivas.",
+      "Ponto de sincronização onde todas as tarefas do grupo devem chegar antes de avançarem."
+    ],
+    "correct": 1,
+    "explanation": "«Semáforo contador»: Semáforo que permite representar várias unidades disponíveis de um recurso. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "07 — Sincronização"
+  },
+  {
+    "id": "M097",
+    "type": "mcq",
+    "topic": "SINCRONIZAÇÃO",
+    "difficulty": "facil",
+    "priority": true,
+    "question": "Qual das seguintes descrições corresponde a «Mutex»?",
+    "options": [
+      "Semáforo que permite representar várias unidades disponíveis de um recurso.",
+      "Mecanismo de exclusão mútua para proteger uma região crítica.",
+      "Condição de deadlock em que tarefas formam um ciclo de dependências por recursos.",
+      "Operação que decrementa o semáforo quando possível ou bloqueia à espera de disponibilidade."
+    ],
+    "correct": 1,
+    "explanation": "«Mutex»: Mecanismo de exclusão mútua para proteger uma região crítica. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "07 — Sincronização"
+  },
+  {
+    "id": "M098",
+    "type": "mcq",
+    "topic": "SINCRONIZAÇÃO",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Seleciona a explicação correta para o conceito «Rendezvous».",
+    "options": [
+      "Configuração útil para sinalização quando uma tarefa deve esperar por um evento futuro.",
+      "Operação que decrementa o semáforo quando possível ou bloqueia à espera de disponibilidade.",
+      "Padrão em que duas tarefas se sincronizam antes de prosseguirem além de certos pontos.",
+      "Mecanismo de exclusão mútua para proteger uma região crítica."
+    ],
+    "correct": 2,
+    "explanation": "«Rendezvous»: Padrão em que duas tarefas se sincronizam antes de prosseguirem além de certos pontos. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "07 — Sincronização"
+  },
+  {
+    "id": "M099",
+    "type": "mcq",
+    "topic": "SINCRONIZAÇÃO",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Barreira»?",
+    "options": [
+      "Operação que decrementa o semáforo quando possível ou bloqueia à espera de disponibilidade.",
+      "Condição de deadlock em que tarefas formam um ciclo de dependências por recursos.",
+      "Semáforo cujo estado útil se limita habitualmente a zero ou um.",
+      "Ponto de sincronização onde todas as tarefas do grupo devem chegar antes de avançarem."
+    ],
+    "correct": 3,
+    "explanation": "«Barreira»: Ponto de sincronização onde todas as tarefas do grupo devem chegar antes de avançarem. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "07 — Sincronização"
+  },
+  {
+    "id": "M100",
+    "type": "mcq",
+    "topic": "SINCRONIZAÇÃO",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Qual é a definição adequada de «Produtor-consumidor»?",
+    "options": [
+      "Semáforo cujo estado útil se limita habitualmente a zero ou um.",
+      "Operação que incrementa ou assinala o semáforo, podendo desbloquear uma tarefa.",
+      "Objeto de sincronização com contador e operações atómicas de espera e sinalização.",
+      "Problema de sincronização entre quem acrescenta dados a um buffer e quem os retira."
+    ],
+    "correct": 3,
+    "explanation": "«Produtor-consumidor»: Problema de sincronização entre quem acrescenta dados a um buffer e quem os retira. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "07 — Sincronização"
+  },
+  {
+    "id": "M101",
+    "type": "mcq",
+    "topic": "SINCRONIZAÇÃO",
+    "difficulty": "dificil",
+    "priority": true,
+    "question": "Ao estudar sincronização, como deve ser entendido «Leitores-escritores»?",
+    "options": [
+      "Semáforo que permite representar várias unidades disponíveis de um recurso.",
+      "Configuração útil para sinalização quando uma tarefa deve esperar por um evento futuro.",
+      "Problema de coordenação entre leituras simultâneas e modificações exclusivas.",
+      "Problema de sincronização entre quem acrescenta dados a um buffer e quem os retira."
+    ],
+    "correct": 2,
+    "explanation": "«Leitores-escritores»: Problema de coordenação entre leituras simultâneas e modificações exclusivas. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "07 — Sincronização"
+  },
+  {
+    "id": "M102",
+    "type": "mcq",
+    "topic": "SINCRONIZAÇÃO",
+    "difficulty": "facil",
+    "priority": true,
+    "question": "Qual das seguintes descrições corresponde a «Inversão de prioridades»?",
+    "options": [
+      "Situação em que uma tarefa prioritária espera por recurso detido por outra menos prioritária.",
+      "Objeto de sincronização com contador e operações atómicas de espera e sinalização.",
+      "Problema de coordenação entre leituras simultâneas e modificações exclusivas.",
+      "Padrão em que duas tarefas se sincronizam antes de prosseguirem além de certos pontos."
+    ],
+    "correct": 0,
+    "explanation": "«Inversão de prioridades»: Situação em que uma tarefa prioritária espera por recurso detido por outra menos prioritária. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "07 — Sincronização"
+  },
+  {
+    "id": "M103",
+    "type": "mcq",
+    "topic": "SINCRONIZAÇÃO",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Seleciona a explicação correta para o conceito «Espera circular».",
+    "options": [
+      "Condição de deadlock em que tarefas formam um ciclo de dependências por recursos.",
+      "Semáforo cujo estado útil se limita habitualmente a zero ou um.",
+      "Mecanismo de exclusão mútua para proteger uma região crítica.",
+      "Operação que incrementa ou assinala o semáforo, podendo desbloquear uma tarefa."
+    ],
+    "correct": 0,
+    "explanation": "«Espera circular»: Condição de deadlock em que tarefas formam um ciclo de dependências por recursos. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "07 — Sincronização"
+  },
+  {
+    "id": "M104",
+    "type": "mcq",
+    "topic": "SINCRONIZAÇÃO",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Inicialização de semáforo a zero»?",
+    "options": [
+      "Padrão em que duas tarefas se sincronizam antes de prosseguirem além de certos pontos.",
+      "Configuração útil para sinalização quando uma tarefa deve esperar por um evento futuro.",
+      "Problema de sincronização entre quem acrescenta dados a um buffer e quem os retira.",
+      "Condição de deadlock em que tarefas formam um ciclo de dependências por recursos."
+    ],
+    "correct": 1,
+    "explanation": "«Inicialização de semáforo a zero»: Configuração útil para sinalização quando uma tarefa deve esperar por um evento futuro. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "07 — Sincronização"
+  },
+  {
+    "id": "M105",
+    "type": "mcq",
+    "topic": "MONITORES",
+    "difficulty": "facil",
+    "priority": false,
+    "question": "Seleciona a explicação correta para o conceito «Monitor».",
+    "options": [
+      "Problema clássico que modela um prestador de serviço, clientes e espera limitada.",
+      "Operação que avisa uma tarefa que aguarda numa variável de condição.",
+      "Estrutura com capacidade fixa que exige coordenação entre produção e consumo.",
+      "Abstração que encapsula estado partilhado e procedimentos protegidos por exclusão mútua."
+    ],
+    "correct": 3,
+    "explanation": "«Monitor»: Abstração que encapsula estado partilhado e procedimentos protegidos por exclusão mútua. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "08 — Monitores"
+  },
+  {
+    "id": "M106",
+    "type": "mcq",
+    "topic": "MONITORES",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Variável de condição»?",
+    "options": [
+      "Prática necessária porque a condição pode ter mudado quando a tarefa retoma.",
+      "Operação que avisa uma tarefa que aguarda numa variável de condição.",
+      "Mecanismo para esperar até que um estado relevante possa ser satisfeito.",
+      "Abstração que encapsula estado partilhado e procedimentos protegidos por exclusão mútua."
+    ],
+    "correct": 2,
+    "explanation": "«Variável de condição»: Mecanismo para esperar até que um estado relevante possa ser satisfeito. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "08 — Monitores"
+  },
+  {
+    "id": "M107",
+    "type": "mcq",
+    "topic": "MONITORES",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Qual é a definição adequada de «condition.wait()»?",
+    "options": [
+      "Operação que coloca a tarefa em espera e liberta temporariamente o acesso ao monitor.",
+      "Garantia de que somente uma thread executa procedimentos protegidos de cada vez.",
+      "Variante em que a tarefa acordada compete novamente pelo monitor antes de continuar.",
+      "Construção associada a synchronized e aos mecanismos wait/notify."
+    ],
+    "correct": 0,
+    "explanation": "«condition.wait()»: Operação que coloca a tarefa em espera e liberta temporariamente o acesso ao monitor. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "08 — Monitores"
+  },
+  {
+    "id": "M108",
+    "type": "mcq",
+    "topic": "MONITORES",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Ao estudar monitores, como deve ser entendido «condition.signal()»?",
+    "options": [
+      "Operação que avisa uma tarefa que aguarda numa variável de condição.",
+      "Variante em que a tarefa acordada compete novamente pelo monitor antes de continuar.",
+      "Variante em que uma sinalização transfere imediatamente o controlo para a tarefa acordada.",
+      "Situação que se evita mantendo o estado da condição explicitamente e verificando-o num ciclo."
+    ],
+    "correct": 0,
+    "explanation": "«condition.signal()»: Operação que avisa uma tarefa que aguarda numa variável de condição. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "08 — Monitores"
+  },
+  {
+    "id": "M109",
+    "type": "mcq",
+    "topic": "MONITORES",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "Qual das seguintes descrições corresponde a «Reverificar condição após wait»?",
+    "options": [
+      "Variante em que a tarefa acordada compete novamente pelo monitor antes de continuar.",
+      "Variante em que uma sinalização transfere imediatamente o controlo para a tarefa acordada.",
+      "Abstração que encapsula estado partilhado e procedimentos protegidos por exclusão mútua.",
+      "Prática necessária porque a condição pode ter mudado quando a tarefa retoma."
+    ],
+    "correct": 3,
+    "explanation": "«Reverificar condição após wait»: Prática necessária porque a condição pode ter mudado quando a tarefa retoma. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "08 — Monitores"
+  },
+  {
+    "id": "M110",
+    "type": "mcq",
+    "topic": "MONITORES",
+    "difficulty": "facil",
+    "priority": false,
+    "question": "Seleciona a explicação correta para o conceito «Mesa dos filósofos».",
+    "options": [
+      "Problema clássico que modela um prestador de serviço, clientes e espera limitada.",
+      "Prática necessária porque a condição pode ter mudado quando a tarefa retoma.",
+      "Problema clássico de sincronização que ilustra bloqueios na obtenção de recursos.",
+      "Variante em que a tarefa acordada compete novamente pelo monitor antes de continuar."
+    ],
+    "correct": 2,
+    "explanation": "«Mesa dos filósofos»: Problema clássico de sincronização que ilustra bloqueios na obtenção de recursos. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "08 — Monitores"
+  },
+  {
+    "id": "M111",
+    "type": "mcq",
+    "topic": "MONITORES",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Barbeiro adormecido»?",
+    "options": [
+      "Mecanismo para esperar até que um estado relevante possa ser satisfeito.",
+      "Situação que se evita mantendo o estado da condição explicitamente e verificando-o num ciclo.",
+      "Problema clássico que modela um prestador de serviço, clientes e espera limitada.",
+      "Problema clássico de sincronização que ilustra bloqueios na obtenção de recursos."
+    ],
+    "correct": 2,
+    "explanation": "«Barbeiro adormecido»: Problema clássico que modela um prestador de serviço, clientes e espera limitada. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "08 — Monitores"
+  },
+  {
+    "id": "M112",
+    "type": "mcq",
+    "topic": "MONITORES",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Qual é a definição adequada de «Buffer limitado»?",
+    "options": [
+      "Mecanismo para esperar até que um estado relevante possa ser satisfeito.",
+      "Abstração que encapsula estado partilhado e procedimentos protegidos por exclusão mútua.",
+      "Variante em que a tarefa acordada compete novamente pelo monitor antes de continuar.",
+      "Estrutura com capacidade fixa que exige coordenação entre produção e consumo."
+    ],
+    "correct": 3,
+    "explanation": "«Buffer limitado»: Estrutura com capacidade fixa que exige coordenação entre produção e consumo. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "08 — Monitores"
+  },
+  {
+    "id": "M113",
+    "type": "mcq",
+    "topic": "MONITORES",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Ao estudar monitores, como deve ser entendido «Semântica Mesa»?",
+    "options": [
+      "Prática necessária porque a condição pode ter mudado quando a tarefa retoma.",
+      "Problema clássico que modela um prestador de serviço, clientes e espera limitada.",
+      "Abstração que encapsula estado partilhado e procedimentos protegidos por exclusão mútua.",
+      "Variante em que a tarefa acordada compete novamente pelo monitor antes de continuar."
+    ],
+    "correct": 3,
+    "explanation": "«Semântica Mesa»: Variante em que a tarefa acordada compete novamente pelo monitor antes de continuar. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "08 — Monitores"
+  },
+  {
+    "id": "M114",
+    "type": "mcq",
+    "topic": "MONITORES",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "Qual das seguintes descrições corresponde a «Semântica Hoare»?",
+    "options": [
+      "Operação que avisa uma tarefa que aguarda numa variável de condição.",
+      "Garantia de que somente uma thread executa procedimentos protegidos de cada vez.",
+      "Estrutura com capacidade fixa que exige coordenação entre produção e consumo.",
+      "Variante em que uma sinalização transfere imediatamente o controlo para a tarefa acordada."
+    ],
+    "correct": 3,
+    "explanation": "«Semântica Hoare»: Variante em que uma sinalização transfere imediatamente o controlo para a tarefa acordada. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "08 — Monitores"
+  },
+  {
+    "id": "M115",
+    "type": "mcq",
+    "topic": "MONITORES",
+    "difficulty": "facil",
+    "priority": false,
+    "question": "Seleciona a explicação correta para o conceito «Monitor Java».",
+    "options": [
+      "Garantia de que somente uma thread executa procedimentos protegidos de cada vez.",
+      "Construção associada a synchronized e aos mecanismos wait/notify.",
+      "Mecanismo para esperar até que um estado relevante possa ser satisfeito.",
+      "Problema clássico de sincronização que ilustra bloqueios na obtenção de recursos."
+    ],
+    "correct": 1,
+    "explanation": "«Monitor Java»: Construção associada a synchronized e aos mecanismos wait/notify. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "08 — Monitores"
+  },
+  {
+    "id": "M116",
+    "type": "mcq",
+    "topic": "MONITORES",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Sinalização perdida»?",
+    "options": [
+      "Operação que avisa uma tarefa que aguarda numa variável de condição.",
+      "Variante em que uma sinalização transfere imediatamente o controlo para a tarefa acordada.",
+      "Garantia de que somente uma thread executa procedimentos protegidos de cada vez.",
+      "Situação que se evita mantendo o estado da condição explicitamente e verificando-o num ciclo."
+    ],
+    "correct": 3,
+    "explanation": "«Sinalização perdida»: Situação que se evita mantendo o estado da condição explicitamente e verificando-o num ciclo. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "08 — Monitores"
+  },
+  {
+    "id": "M117",
+    "type": "mcq",
+    "topic": "MONITORES",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Qual é a definição adequada de «Exclusividade no monitor»?",
+    "options": [
+      "Problema clássico que modela um prestador de serviço, clientes e espera limitada.",
+      "Garantia de que somente uma thread executa procedimentos protegidos de cada vez.",
+      "Operação que avisa uma tarefa que aguarda numa variável de condição.",
+      "Problema clássico de sincronização que ilustra bloqueios na obtenção de recursos."
+    ],
+    "correct": 1,
+    "explanation": "«Exclusividade no monitor»: Garantia de que somente uma thread executa procedimentos protegidos de cada vez. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "08 — Monitores"
+  },
+  {
+    "id": "M118",
+    "type": "mcq",
+    "topic": "ESCALONAMENTO",
+    "difficulty": "facil",
+    "priority": false,
+    "question": "Qual das seguintes descrições corresponde a «FCFS»?",
+    "options": [
+      "Tempo total em que um processo permanece pronto sem executar.",
+      "Intervalo entre a chegada de um pedido e o primeiro atendimento da CPU.",
+      "Tempo desde a chegada de um trabalho até à sua conclusão.",
+      "Algoritmo de escalonamento que serve processos pela ordem de chegada."
+    ],
+    "correct": 3,
+    "explanation": "«FCFS»: Algoritmo de escalonamento que serve processos pela ordem de chegada. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "09 — Escalonamento"
+  },
+  {
+    "id": "M119",
+    "type": "mcq",
+    "topic": "ESCALONAMENTO",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Seleciona a explicação correta para o conceito «SJF».",
+    "options": [
+      "Intervalo entre a chegada de um pedido e o primeiro atendimento da CPU.",
+      "Algoritmo que escolhe primeiro o trabalho com menor duração estimada.",
+      "Modelo em que a tarefa mantém o CPU até terminar ou bloquear voluntariamente.",
+      "Técnica que aumenta gradualmente a prioridade de tarefas à espera para reduzir starvation."
+    ],
+    "correct": 1,
+    "explanation": "«SJF»: Algoritmo que escolhe primeiro o trabalho com menor duração estimada. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "09 — Escalonamento"
+  },
+  {
+    "id": "M120",
+    "type": "mcq",
+    "topic": "ESCALONAMENTO",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «SRTF»?",
+    "options": [
+      "Mecanismo que efetua a passagem do CPU para a tarefa escolhida pelo escalonador.",
+      "Versão preemptiva de menor trabalho restante.",
+      "Modelo em que a tarefa mantém o CPU até terminar ou bloquear voluntariamente.",
+      "Intervalo entre a chegada de um pedido e o primeiro atendimento da CPU."
+    ],
+    "correct": 1,
+    "explanation": "«SRTF»: Versão preemptiva de menor trabalho restante. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "09 — Escalonamento"
+  },
+  {
+    "id": "M121",
+    "type": "mcq",
+    "topic": "ESCALONAMENTO",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Qual é a definição adequada de «Round Robin»?",
+    "options": [
+      "Número de trabalhos concluídos por unidade de tempo.",
+      "Algoritmo que atribui um quantum de CPU e roda pelos processos prontos.",
+      "Tempo desde a chegada de um trabalho até à sua conclusão.",
+      "Algoritmo de escalonamento que serve processos pela ordem de chegada."
+    ],
+    "correct": 1,
+    "explanation": "«Round Robin»: Algoritmo que atribui um quantum de CPU e roda pelos processos prontos. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "09 — Escalonamento"
+  },
+  {
+    "id": "M122",
+    "type": "mcq",
+    "topic": "ESCALONAMENTO",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "Ao estudar escalonamento, como deve ser entendido «Quantum»?",
+    "options": [
+      "Técnica que aumenta gradualmente a prioridade de tarefas à espera para reduzir starvation.",
+      "Mecanismo que efetua a passagem do CPU para a tarefa escolhida pelo escalonador.",
+      "Intervalo máximo de execução contínua concedido antes de uma preempção por tempo.",
+      "Tempo total em que um processo permanece pronto sem executar."
+    ],
+    "correct": 2,
+    "explanation": "«Quantum»: Intervalo máximo de execução contínua concedido antes de uma preempção por tempo. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "09 — Escalonamento"
+  },
+  {
+    "id": "M123",
+    "type": "mcq",
+    "topic": "ESCALONAMENTO",
+    "difficulty": "facil",
+    "priority": false,
+    "question": "Qual das seguintes descrições corresponde a «Escalonamento preemptivo»?",
+    "options": [
+      "Algoritmo de escalonamento que serve processos pela ordem de chegada.",
+      "Intervalo entre a chegada de um pedido e o primeiro atendimento da CPU.",
+      "Modelo em que a tarefa mantém o CPU até terminar ou bloquear voluntariamente.",
+      "Modelo em que o sistema pode retirar o CPU a uma tarefa executável."
+    ],
+    "correct": 3,
+    "explanation": "«Escalonamento preemptivo»: Modelo em que o sistema pode retirar o CPU a uma tarefa executável. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "09 — Escalonamento"
+  },
+  {
+    "id": "M124",
+    "type": "mcq",
+    "topic": "ESCALONAMENTO",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Seleciona a explicação correta para o conceito «Escalonamento não preemptivo».",
+    "options": [
+      "Intervalo máximo de execução contínua concedido antes de uma preempção por tempo.",
+      "Técnica que aumenta gradualmente a prioridade de tarefas à espera para reduzir starvation.",
+      "Modelo em que a tarefa mantém o CPU até terminar ou bloquear voluntariamente.",
+      "Tempo total em que um processo permanece pronto sem executar."
+    ],
+    "correct": 2,
+    "explanation": "«Escalonamento não preemptivo»: Modelo em que a tarefa mantém o CPU até terminar ou bloquear voluntariamente. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "09 — Escalonamento"
+  },
+  {
+    "id": "M125",
+    "type": "mcq",
+    "topic": "ESCALONAMENTO",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Throughput»?",
+    "options": [
+      "Intervalo entre a chegada de um pedido e o primeiro atendimento da CPU.",
+      "Número de trabalhos concluídos por unidade de tempo.",
+      "Intervalo máximo de execução contínua concedido antes de uma preempção por tempo.",
+      "Modelo em que a tarefa mantém o CPU até terminar ou bloquear voluntariamente."
+    ],
+    "correct": 1,
+    "explanation": "«Throughput»: Número de trabalhos concluídos por unidade de tempo. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "09 — Escalonamento"
+  },
+  {
+    "id": "M126",
+    "type": "mcq",
+    "topic": "ESCALONAMENTO",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Qual é a definição adequada de «Turnaround time»?",
+    "options": [
+      "Algoritmo que escolhe primeiro o trabalho com menor duração estimada.",
+      "Mecanismo que efetua a passagem do CPU para a tarefa escolhida pelo escalonador.",
+      "Intervalo máximo de execução contínua concedido antes de uma preempção por tempo.",
+      "Tempo desde a chegada de um trabalho até à sua conclusão."
+    ],
+    "correct": 3,
+    "explanation": "«Turnaround time»: Tempo desde a chegada de um trabalho até à sua conclusão. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "09 — Escalonamento"
+  },
+  {
+    "id": "M127",
+    "type": "mcq",
+    "topic": "ESCALONAMENTO",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "Ao estudar escalonamento, como deve ser entendido «Tempo de espera»?",
+    "options": [
+      "Tempo total em que um processo permanece pronto sem executar.",
+      "Tempo desde a chegada de um trabalho até à sua conclusão.",
+      "Mecanismo que efetua a passagem do CPU para a tarefa escolhida pelo escalonador.",
+      "Intervalo máximo de execução contínua concedido antes de uma preempção por tempo."
+    ],
+    "correct": 0,
+    "explanation": "«Tempo de espera»: Tempo total em que um processo permanece pronto sem executar. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "09 — Escalonamento"
+  },
+  {
+    "id": "M128",
+    "type": "mcq",
+    "topic": "ESCALONAMENTO",
+    "difficulty": "facil",
+    "priority": false,
+    "question": "Qual das seguintes descrições corresponde a «Tempo de resposta»?",
+    "options": [
+      "Algoritmo que escolhe primeiro o trabalho com menor duração estimada.",
+      "Intervalo entre a chegada de um pedido e o primeiro atendimento da CPU.",
+      "Intervalo máximo de execução contínua concedido antes de uma preempção por tempo.",
+      "Algoritmo que atribui um quantum de CPU e roda pelos processos prontos."
+    ],
+    "correct": 1,
+    "explanation": "«Tempo de resposta»: Intervalo entre a chegada de um pedido e o primeiro atendimento da CPU. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "09 — Escalonamento"
+  },
+  {
+    "id": "M129",
+    "type": "mcq",
+    "topic": "ESCALONAMENTO",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Seleciona a explicação correta para o conceito «Aging».",
+    "options": [
+      "Mecanismo que efetua a passagem do CPU para a tarefa escolhida pelo escalonador.",
+      "Técnica que aumenta gradualmente a prioridade de tarefas à espera para reduzir starvation.",
+      "Intervalo máximo de execução contínua concedido antes de uma preempção por tempo.",
+      "Intervalo entre a chegada de um pedido e o primeiro atendimento da CPU."
+    ],
+    "correct": 1,
+    "explanation": "«Aging»: Técnica que aumenta gradualmente a prioridade de tarefas à espera para reduzir starvation. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "09 — Escalonamento"
+  },
+  {
+    "id": "M130",
+    "type": "mcq",
+    "topic": "ESCALONAMENTO",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Dispatcher»?",
+    "options": [
+      "Algoritmo que escolhe primeiro o trabalho com menor duração estimada.",
+      "Mecanismo que efetua a passagem do CPU para a tarefa escolhida pelo escalonador.",
+      "Versão preemptiva de menor trabalho restante.",
+      "Tempo total em que um processo permanece pronto sem executar."
+    ],
+    "correct": 1,
+    "explanation": "«Dispatcher»: Mecanismo que efetua a passagem do CPU para a tarefa escolhida pelo escalonador. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "09 — Escalonamento"
+  },
+  {
+    "id": "M131",
+    "type": "mcq",
+    "topic": "PROCESSOS UNIX/LINUX",
+    "difficulty": "facil",
+    "priority": false,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «fork()»?",
+    "options": [
+      "Operação do pai que espera por uma alteração do estado de um filho e recolhe a sua terminação.",
+      "Valor que comunica ao processo pai o resultado da terminação de um filho.",
+      "Chamada ao sistema que cria um processo filho.",
+      "Função que devolve o identificador do processo pai."
+    ],
+    "correct": 2,
+    "explanation": "«fork()»: Chamada ao sistema que cria um processo filho. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "10 — Gestão de Processos Unix/Linux"
+  },
+  {
+    "id": "M132",
+    "type": "mcq",
+    "topic": "PROCESSOS UNIX/LINUX",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Qual é a definição adequada de «execve()»?",
+    "options": [
+      "Processo cujo pai terminou antes dele, ficando sujeito a adoção por outro processo.",
+      "Chamada que substitui a imagem do processo atual por um novo programa.",
+      "Técnica que adia a cópia de páginas partilhadas até uma escrita.",
+      "Sinal cuja ação é terminar o processo e que não pode ser intercetado ou ignorado."
+    ],
+    "correct": 1,
+    "explanation": "«execve()»: Chamada que substitui a imagem do processo atual por um novo programa. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "10 — Gestão de Processos Unix/Linux"
+  },
+  {
+    "id": "M133",
+    "type": "mcq",
+    "topic": "PROCESSOS UNIX/LINUX",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Ao estudar processos unix/linux, como deve ser entendido «wait()»?",
+    "options": [
+      "Chamada que substitui a imagem do processo atual por um novo programa.",
+      "Valor que comunica ao processo pai o resultado da terminação de um filho.",
+      "Sinal que solicita a terminação e que pode ser tratado pela aplicação.",
+      "Operação do pai que espera por uma alteração do estado de um filho e recolhe a sua terminação."
+    ],
+    "correct": 3,
+    "explanation": "«wait()»: Operação do pai que espera por uma alteração do estado de um filho e recolhe a sua terminação. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "10 — Gestão de Processos Unix/Linux"
+  },
+  {
+    "id": "M134",
+    "type": "mcq",
+    "topic": "PROCESSOS UNIX/LINUX",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Qual das seguintes descrições corresponde a «waitpid()»?",
+    "options": [
+      "Técnica que adia a cópia de páginas partilhadas até uma escrita.",
+      "Função que devolve o identificador do processo que a invoca.",
+      "Operação que permite esperar por um processo filho específico e recolher o estado.",
+      "Valor que comunica ao processo pai o resultado da terminação de um filho."
+    ],
+    "correct": 2,
+    "explanation": "«waitpid()»: Operação que permite esperar por um processo filho específico e recolher o estado. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "10 — Gestão de Processos Unix/Linux"
+  },
+  {
+    "id": "M135",
+    "type": "mcq",
+    "topic": "PROCESSOS UNIX/LINUX",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "Seleciona a explicação correta para o conceito «getpid()».",
+    "options": [
+      "Função que devolve o identificador do processo que a invoca.",
+      "Chamada ao sistema que envia um sinal a um processo ou grupo de processos.",
+      "Sinal cuja ação é terminar o processo e que não pode ser intercetado ou ignorado.",
+      "Operação que permite esperar por um processo filho específico e recolher o estado."
+    ],
+    "correct": 0,
+    "explanation": "«getpid()»: Função que devolve o identificador do processo que a invoca. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "10 — Gestão de Processos Unix/Linux"
+  },
+  {
+    "id": "M136",
+    "type": "mcq",
+    "topic": "PROCESSOS UNIX/LINUX",
+    "difficulty": "facil",
+    "priority": false,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «getppid()»?",
+    "options": [
+      "Sinal que solicita a terminação e que pode ser tratado pela aplicação.",
+      "Operação que permite esperar por um processo filho específico e recolher o estado.",
+      "Função que devolve o identificador do processo pai.",
+      "Técnica que adia a cópia de páginas partilhadas até uma escrita."
+    ],
+    "correct": 2,
+    "explanation": "«getppid()»: Função que devolve o identificador do processo pai. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "10 — Gestão de Processos Unix/Linux"
+  },
+  {
+    "id": "M137",
+    "type": "mcq",
+    "topic": "PROCESSOS UNIX/LINUX",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Qual é a definição adequada de «kill()»?",
+    "options": [
+      "Operação que permite esperar por um processo filho específico e recolher o estado.",
+      "Chamada ao sistema que cria um processo filho.",
+      "Chamada ao sistema que envia um sinal a um processo ou grupo de processos.",
+      "Sinal cuja ação é terminar o processo e que não pode ser intercetado ou ignorado."
+    ],
+    "correct": 2,
+    "explanation": "«kill()»: Chamada ao sistema que envia um sinal a um processo ou grupo de processos. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "10 — Gestão de Processos Unix/Linux"
+  },
+  {
+    "id": "M138",
+    "type": "mcq",
+    "topic": "PROCESSOS UNIX/LINUX",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Ao estudar processos unix/linux, como deve ser entendido «SIGKILL»?",
+    "options": [
+      "Sinal cuja ação é terminar o processo e que não pode ser intercetado ou ignorado.",
+      "Técnica que adia a cópia de páginas partilhadas até uma escrita.",
+      "Sinal que solicita a terminação e que pode ser tratado pela aplicação.",
+      "Operação do pai que espera por uma alteração do estado de um filho e recolhe a sua terminação."
+    ],
+    "correct": 0,
+    "explanation": "«SIGKILL»: Sinal cuja ação é terminar o processo e que não pode ser intercetado ou ignorado. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "10 — Gestão de Processos Unix/Linux"
+  },
+  {
+    "id": "M139",
+    "type": "mcq",
+    "topic": "PROCESSOS UNIX/LINUX",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Qual das seguintes descrições corresponde a «SIGTERM»?",
+    "options": [
+      "Operação que permite esperar por um processo filho específico e recolher o estado.",
+      "Função que devolve o identificador do processo que a invoca.",
+      "Chamada ao sistema que cria um processo filho.",
+      "Sinal que solicita a terminação e que pode ser tratado pela aplicação."
+    ],
+    "correct": 3,
+    "explanation": "«SIGTERM»: Sinal que solicita a terminação e que pode ser tratado pela aplicação. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "10 — Gestão de Processos Unix/Linux"
+  },
+  {
+    "id": "M140",
+    "type": "mcq",
+    "topic": "PROCESSOS UNIX/LINUX",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "Seleciona a explicação correta para o conceito «Zombie».",
+    "options": [
+      "Função que devolve o identificador do processo pai.",
+      "Operação que permite esperar por um processo filho específico e recolher o estado.",
+      "Função que devolve o identificador do processo que a invoca.",
+      "Processo terminado cujo estado de saída ainda não foi recolhido pelo pai."
+    ],
+    "correct": 3,
+    "explanation": "«Zombie»: Processo terminado cujo estado de saída ainda não foi recolhido pelo pai. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "10 — Gestão de Processos Unix/Linux"
+  },
+  {
+    "id": "M141",
+    "type": "mcq",
+    "topic": "PROCESSOS UNIX/LINUX",
+    "difficulty": "facil",
+    "priority": false,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Órfão»?",
+    "options": [
+      "Processo cujo pai terminou antes dele, ficando sujeito a adoção por outro processo.",
+      "Sinal que solicita a terminação e que pode ser tratado pela aplicação.",
+      "Sinal cuja ação é terminar o processo e que não pode ser intercetado ou ignorado.",
+      "Chamada ao sistema que envia um sinal a um processo ou grupo de processos."
+    ],
+    "correct": 0,
+    "explanation": "«Órfão»: Processo cujo pai terminou antes dele, ficando sujeito a adoção por outro processo. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "10 — Gestão de Processos Unix/Linux"
+  },
+  {
+    "id": "M142",
+    "type": "mcq",
+    "topic": "PROCESSOS UNIX/LINUX",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Qual é a definição adequada de «Copy-on-write no fork»?",
+    "options": [
+      "Valor que comunica ao processo pai o resultado da terminação de um filho.",
+      "Chamada que substitui a imagem do processo atual por um novo programa.",
+      "Chamada ao sistema que envia um sinal a um processo ou grupo de processos.",
+      "Técnica que adia a cópia de páginas partilhadas até uma escrita."
+    ],
+    "correct": 3,
+    "explanation": "«Copy-on-write no fork»: Técnica que adia a cópia de páginas partilhadas até uma escrita. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "10 — Gestão de Processos Unix/Linux"
+  },
+  {
+    "id": "M143",
+    "type": "mcq",
+    "topic": "PROCESSOS UNIX/LINUX",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Ao estudar processos unix/linux, como deve ser entendido «Exit status»?",
+    "options": [
+      "Sinal que solicita a terminação e que pode ser tratado pela aplicação.",
+      "Sinal cuja ação é terminar o processo e que não pode ser intercetado ou ignorado.",
+      "Valor que comunica ao processo pai o resultado da terminação de um filho.",
+      "Processo cujo pai terminou antes dele, ficando sujeito a adoção por outro processo."
+    ],
+    "correct": 2,
+    "explanation": "«Exit status»: Valor que comunica ao processo pai o resultado da terminação de um filho. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "10 — Gestão de Processos Unix/Linux"
+  },
+  {
+    "id": "M144",
+    "type": "mcq",
+    "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
+    "difficulty": "facil",
+    "priority": false,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Memória principal»?",
+    "options": [
+      "Algoritmo que procura o menor bloco livre onde o pedido caiba.",
+      "RAM na qual residem as instruções e os dados em utilização.",
+      "Divisão da memória em regiões de dimensão previamente determinada.",
+      "Divisão da memória em regiões adaptadas ao tamanho dos pedidos."
+    ],
+    "correct": 1,
+    "explanation": "«Memória principal»: RAM na qual residem as instruções e os dados em utilização. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "11 — Introdução à Gestão de Memória"
+  },
+  {
+    "id": "M145",
+    "type": "mcq",
+    "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Qual é a definição adequada de «Memória secundária»?",
+    "options": [
+      "Algoritmo que procura o menor bloco livre onde o pedido caiba.",
+      "Divisão da memória em regiões adaptadas ao tamanho dos pedidos.",
+      "Armazenamento persistente, como SSD ou disco, normalmente acedido por blocos.",
+      "Mecanismo que impede acessos não autorizados a regiões de outros processos."
+    ],
+    "correct": 2,
+    "explanation": "«Memória secundária»: Armazenamento persistente, como SSD ou disco, normalmente acedido por blocos. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "11 — Introdução à Gestão de Memória"
+  },
+  {
+    "id": "M146",
+    "type": "mcq",
+    "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Ao estudar introdução à gestão de memória, como deve ser entendido «Endereço físico»?",
+    "options": [
+      "Memória livre dispersa em blocos pequenos, potencialmente insuficientes para um pedido contíguo.",
+      "Capacidade de executar um programa em endereços diferentes dos originalmente previstos.",
+      "Localização efetiva na memória principal.",
+      "Divisão da memória em regiões adaptadas ao tamanho dos pedidos."
+    ],
+    "correct": 2,
+    "explanation": "«Endereço físico»: Localização efetiva na memória principal. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "11 — Introdução à Gestão de Memória"
+  },
+  {
+    "id": "M147",
+    "type": "mcq",
+    "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Qual das seguintes descrições corresponde a «Endereço lógico»?",
+    "options": [
+      "Capacidade de executar um programa em endereços diferentes dos originalmente previstos.",
+      "Localização efetiva na memória principal.",
+      "Divisão da memória em regiões adaptadas ao tamanho dos pedidos.",
+      "Endereço gerado pelo processo e sujeito a tradução conforme o esquema de memória."
+    ],
+    "correct": 3,
+    "explanation": "«Endereço lógico»: Endereço gerado pelo processo e sujeito a tradução conforme o esquema de memória. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "11 — Introdução à Gestão de Memória"
+  },
+  {
+    "id": "M148",
+    "type": "mcq",
+    "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "Seleciona a explicação correta para o conceito «Proteção de memória».",
+    "options": [
+      "Divisão da memória em regiões de dimensão previamente determinada.",
+      "Transferência de processos ou regiões entre a memória principal e o armazenamento secundário.",
+      "Capacidade de executar um programa em endereços diferentes dos originalmente previstos.",
+      "Mecanismo que impede acessos não autorizados a regiões de outros processos."
+    ],
+    "correct": 3,
+    "explanation": "«Proteção de memória»: Mecanismo que impede acessos não autorizados a regiões de outros processos. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "11 — Introdução à Gestão de Memória"
+  },
+  {
+    "id": "M149",
+    "type": "mcq",
+    "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
+    "difficulty": "facil",
+    "priority": false,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Relocação»?",
+    "options": [
+      "Divisão da memória em regiões de dimensão previamente determinada.",
+      "Armazenamento persistente, como SSD ou disco, normalmente acedido por blocos.",
+      "Divisão da memória em regiões adaptadas ao tamanho dos pedidos.",
+      "Capacidade de executar um programa em endereços diferentes dos originalmente previstos."
+    ],
+    "correct": 3,
+    "explanation": "«Relocação»: Capacidade de executar um programa em endereços diferentes dos originalmente previstos. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "11 — Introdução à Gestão de Memória"
+  },
+  {
+    "id": "M150",
+    "type": "mcq",
+    "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Qual é a definição adequada de «Partição fixa»?",
+    "options": [
+      "Divisão da memória em regiões de dimensão previamente determinada.",
+      "Algoritmo que coloca um pedido no primeiro bloco livre suficientemente grande.",
+      "RAM na qual residem as instruções e os dados em utilização.",
+      "Transferência de processos ou regiões entre a memória principal e o armazenamento secundário."
+    ],
+    "correct": 0,
+    "explanation": "«Partição fixa»: Divisão da memória em regiões de dimensão previamente determinada. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "11 — Introdução à Gestão de Memória"
+  },
+  {
+    "id": "M151",
+    "type": "mcq",
+    "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Ao estudar introdução à gestão de memória, como deve ser entendido «Partição variável»?",
+    "options": [
+      "Divisão da memória em regiões adaptadas ao tamanho dos pedidos.",
+      "Mecanismo que impede acessos não autorizados a regiões de outros processos.",
+      "Memória livre dispersa em blocos pequenos, potencialmente insuficientes para um pedido contíguo.",
+      "Transferência de processos ou regiões entre a memória principal e o armazenamento secundário."
+    ],
+    "correct": 0,
+    "explanation": "«Partição variável»: Divisão da memória em regiões adaptadas ao tamanho dos pedidos. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "11 — Introdução à Gestão de Memória"
+  },
+  {
+    "id": "M152",
+    "type": "mcq",
+    "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Qual das seguintes descrições corresponde a «Fragmentação interna»?",
+    "options": [
+      "Memória livre dispersa em blocos pequenos, potencialmente insuficientes para um pedido contíguo.",
+      "RAM na qual residem as instruções e os dados em utilização.",
+      "Espaço desperdiçado dentro de uma região já alocada.",
+      "Capacidade de executar um programa em endereços diferentes dos originalmente previstos."
+    ],
+    "correct": 2,
+    "explanation": "«Fragmentação interna»: Espaço desperdiçado dentro de uma região já alocada. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "11 — Introdução à Gestão de Memória"
+  },
+  {
+    "id": "M153",
+    "type": "mcq",
+    "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "Seleciona a explicação correta para o conceito «Fragmentação externa».",
+    "options": [
+      "Divisão da memória em regiões de dimensão previamente determinada.",
+      "Algoritmo que coloca um pedido no primeiro bloco livre suficientemente grande.",
+      "Memória livre dispersa em blocos pequenos, potencialmente insuficientes para um pedido contíguo.",
+      "Espaço desperdiçado dentro de uma região já alocada."
+    ],
+    "correct": 2,
+    "explanation": "«Fragmentação externa»: Memória livre dispersa em blocos pequenos, potencialmente insuficientes para um pedido contíguo. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "11 — Introdução à Gestão de Memória"
+  },
+  {
+    "id": "M154",
+    "type": "mcq",
+    "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
+    "difficulty": "facil",
+    "priority": false,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Swapping»?",
+    "options": [
+      "Divisão da memória em regiões adaptadas ao tamanho dos pedidos.",
+      "Transferência de processos ou regiões entre a memória principal e o armazenamento secundário.",
+      "Endereço gerado pelo processo e sujeito a tradução conforme o esquema de memória.",
+      "Espaço desperdiçado dentro de uma região já alocada."
+    ],
+    "correct": 1,
+    "explanation": "«Swapping»: Transferência de processos ou regiões entre a memória principal e o armazenamento secundário. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "11 — Introdução à Gestão de Memória"
+  },
+  {
+    "id": "M155",
+    "type": "mcq",
+    "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Qual é a definição adequada de «First fit»?",
+    "options": [
+      "Algoritmo que coloca um pedido no primeiro bloco livre suficientemente grande.",
+      "Capacidade de executar um programa em endereços diferentes dos originalmente previstos.",
+      "Divisão da memória em regiões de dimensão previamente determinada.",
+      "Transferência de processos ou regiões entre a memória principal e o armazenamento secundário."
+    ],
+    "correct": 0,
+    "explanation": "«First fit»: Algoritmo que coloca um pedido no primeiro bloco livre suficientemente grande. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "11 — Introdução à Gestão de Memória"
+  },
+  {
+    "id": "M156",
+    "type": "mcq",
+    "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Ao estudar introdução à gestão de memória, como deve ser entendido «Best fit»?",
+    "options": [
+      "Algoritmo que procura o menor bloco livre onde o pedido caiba.",
+      "Divisão da memória em regiões adaptadas ao tamanho dos pedidos.",
+      "Capacidade de executar um programa em endereços diferentes dos originalmente previstos.",
+      "Divisão da memória em regiões de dimensão previamente determinada."
+    ],
+    "correct": 0,
+    "explanation": "«Best fit»: Algoritmo que procura o menor bloco livre onde o pedido caiba. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "11 — Introdução à Gestão de Memória"
+  },
+  {
+    "id": "M157",
+    "type": "mcq",
+    "topic": "MEMÓRIA VIRTUAL",
+    "difficulty": "facil",
+    "priority": true,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «MMU»?",
+    "options": [
+      "Estrutura que associa páginas virtuais a frames físicos e guarda metadados.",
+      "Bloco de dimensão fixa da memória física destinado a receber uma página.",
+      "Unidade de hardware que traduz endereços virtuais em endereços físicos.",
+      "Técnica que carrega páginas apenas quando são efetivamente necessárias."
+    ],
+    "correct": 2,
+    "explanation": "«MMU»: Unidade de hardware que traduz endereços virtuais em endereços físicos. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "12 — Memória Virtual"
+  },
+  {
+    "id": "M158",
+    "type": "mcq",
+    "topic": "MEMÓRIA VIRTUAL",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Qual é a definição adequada de «Memória virtual»?",
+    "options": [
+      "Indicador de que uma página foi alterada e pode precisar de escrita antes da substituição.",
+      "Estrutura que associa páginas virtuais a frames físicos e guarda metadados.",
+      "Bloco de dimensão fixa do espaço de endereçamento virtual.",
+      "Abstração que separa os endereços usados pelos processos da organização da RAM física."
+    ],
+    "correct": 3,
+    "explanation": "«Memória virtual»: Abstração que separa os endereços usados pelos processos da organização da RAM física. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "12 — Memória Virtual"
+  },
+  {
+    "id": "M159",
+    "type": "mcq",
+    "topic": "MEMÓRIA VIRTUAL",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Ao estudar memória virtual, como deve ser entendido «Página»?",
+    "options": [
+      "Bloco de dimensão fixa do espaço de endereçamento virtual.",
+      "Unidade de hardware que traduz endereços virtuais em endereços físicos.",
+      "Bloco de dimensão fixa da memória física destinado a receber uma página.",
+      "Exceção desencadeada quando uma referência exige intervenção do sistema de memória."
+    ],
+    "correct": 0,
+    "explanation": "«Página»: Bloco de dimensão fixa do espaço de endereçamento virtual. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "12 — Memória Virtual"
+  },
+  {
+    "id": "M160",
+    "type": "mcq",
+    "topic": "MEMÓRIA VIRTUAL",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Qual das seguintes descrições corresponde a «Frame»?",
+    "options": [
+      "Conjunto de páginas utilizadas recentemente por um processo numa janela temporal.",
+      "Unidade de hardware que traduz endereços virtuais em endereços físicos.",
+      "Bloco de dimensão fixa da memória física destinado a receber uma página.",
+      "Indicador de que uma página foi alterada e pode precisar de escrita antes da substituição."
+    ],
+    "correct": 2,
+    "explanation": "«Frame»: Bloco de dimensão fixa da memória física destinado a receber uma página. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "12 — Memória Virtual"
+  },
+  {
+    "id": "M161",
+    "type": "mcq",
+    "topic": "MEMÓRIA VIRTUAL",
+    "difficulty": "dificil",
+    "priority": true,
+    "question": "Seleciona a explicação correta para o conceito «Tabela de páginas».",
+    "options": [
+      "Bloco de dimensão fixa do espaço de endereçamento virtual.",
+      "Degradação em que o sistema gasta demasiado tempo em faltas e transferências de páginas.",
+      "Estrutura que associa páginas virtuais a frames físicos e guarda metadados.",
+      "Indicador de que uma página foi alterada e pode precisar de escrita antes da substituição."
+    ],
+    "correct": 2,
+    "explanation": "«Tabela de páginas»: Estrutura que associa páginas virtuais a frames físicos e guarda metadados. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "12 — Memória Virtual"
+  },
+  {
+    "id": "M162",
+    "type": "mcq",
+    "topic": "MEMÓRIA VIRTUAL",
+    "difficulty": "facil",
+    "priority": true,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «TLB»?",
+    "options": [
+      "Escolha de uma página para expulsar quando é preciso libertar um frame.",
+      "Cache de traduções recentes de endereços virtuais para físicos.",
+      "Técnica que carrega páginas apenas quando são efetivamente necessárias.",
+      "Estrutura que associa páginas virtuais a frames físicos e guarda metadados."
+    ],
+    "correct": 1,
+    "explanation": "«TLB»: Cache de traduções recentes de endereços virtuais para físicos. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "12 — Memória Virtual"
+  },
+  {
+    "id": "M163",
+    "type": "mcq",
+    "topic": "MEMÓRIA VIRTUAL",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Qual é a definição adequada de «Page fault»?",
+    "options": [
+      "Partilha de páginas de leitura até que uma escrita exija criar uma cópia privada.",
+      "Exceção desencadeada quando uma referência exige intervenção do sistema de memória.",
+      "Bloco de dimensão fixa do espaço de endereçamento virtual.",
+      "Indicador de que uma página foi alterada e pode precisar de escrita antes da substituição."
+    ],
+    "correct": 1,
+    "explanation": "«Page fault»: Exceção desencadeada quando uma referência exige intervenção do sistema de memória. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "12 — Memória Virtual"
+  },
+  {
+    "id": "M164",
+    "type": "mcq",
+    "topic": "MEMÓRIA VIRTUAL",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Ao estudar memória virtual, como deve ser entendido «Demand paging»?",
+    "options": [
+      "Partilha de páginas de leitura até que uma escrita exija criar uma cópia privada.",
+      "Técnica que carrega páginas apenas quando são efetivamente necessárias.",
+      "Cache de traduções recentes de endereços virtuais para físicos.",
+      "Bloco de dimensão fixa do espaço de endereçamento virtual."
+    ],
+    "correct": 1,
+    "explanation": "«Demand paging»: Técnica que carrega páginas apenas quando são efetivamente necessárias. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "12 — Memória Virtual"
+  },
+  {
+    "id": "M165",
+    "type": "mcq",
+    "topic": "MEMÓRIA VIRTUAL",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Qual das seguintes descrições corresponde a «Page replacement»?",
+    "options": [
+      "Bloco de dimensão fixa da memória física destinado a receber uma página.",
+      "Escolha de uma página para expulsar quando é preciso libertar um frame.",
+      "Bloco de dimensão fixa do espaço de endereçamento virtual.",
+      "Degradação em que o sistema gasta demasiado tempo em faltas e transferências de páginas."
+    ],
+    "correct": 1,
+    "explanation": "«Page replacement»: Escolha de uma página para expulsar quando é preciso libertar um frame. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "12 — Memória Virtual"
+  },
+  {
+    "id": "M166",
+    "type": "mcq",
+    "topic": "MEMÓRIA VIRTUAL",
+    "difficulty": "dificil",
+    "priority": true,
+    "question": "Seleciona a explicação correta para o conceito «Copy-on-write».",
+    "options": [
+      "Partilha de páginas de leitura até que uma escrita exija criar uma cópia privada.",
+      "Abstração que separa os endereços usados pelos processos da organização da RAM física.",
+      "Estrutura que associa páginas virtuais a frames físicos e guarda metadados.",
+      "Técnica que carrega páginas apenas quando são efetivamente necessárias."
+    ],
+    "correct": 0,
+    "explanation": "«Copy-on-write»: Partilha de páginas de leitura até que uma escrita exija criar uma cópia privada. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "12 — Memória Virtual"
+  },
+  {
+    "id": "M167",
+    "type": "mcq",
+    "topic": "MEMÓRIA VIRTUAL",
+    "difficulty": "facil",
+    "priority": true,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Thrashing»?",
+    "options": [
+      "Indicador de que uma página foi alterada e pode precisar de escrita antes da substituição.",
+      "Conjunto de páginas utilizadas recentemente por um processo numa janela temporal.",
+      "Degradação em que o sistema gasta demasiado tempo em faltas e transferências de páginas.",
+      "Abstração que separa os endereços usados pelos processos da organização da RAM física."
+    ],
+    "correct": 2,
+    "explanation": "«Thrashing»: Degradação em que o sistema gasta demasiado tempo em faltas e transferências de páginas. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "12 — Memória Virtual"
+  },
+  {
+    "id": "M168",
+    "type": "mcq",
+    "topic": "MEMÓRIA VIRTUAL",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Qual é a definição adequada de «Working set»?",
+    "options": [
+      "Técnica que carrega páginas apenas quando são efetivamente necessárias.",
+      "Cache de traduções recentes de endereços virtuais para físicos.",
+      "Conjunto de páginas utilizadas recentemente por um processo numa janela temporal.",
+      "Bloco de dimensão fixa do espaço de endereçamento virtual."
+    ],
+    "correct": 2,
+    "explanation": "«Working set»: Conjunto de páginas utilizadas recentemente por um processo numa janela temporal. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "12 — Memória Virtual"
+  },
+  {
+    "id": "M169",
+    "type": "mcq",
+    "topic": "MEMÓRIA VIRTUAL",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Ao estudar memória virtual, como deve ser entendido «Bit dirty»?",
+    "options": [
+      "Indicador de que uma página foi alterada e pode precisar de escrita antes da substituição.",
+      "Técnica que carrega páginas apenas quando são efetivamente necessárias.",
+      "Degradação em que o sistema gasta demasiado tempo em faltas e transferências de páginas.",
+      "Unidade de hardware que traduz endereços virtuais em endereços físicos."
+    ],
+    "correct": 0,
+    "explanation": "«Bit dirty»: Indicador de que uma página foi alterada e pode precisar de escrita antes da substituição. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "12 — Memória Virtual"
+  },
+  {
+    "id": "M170",
+    "type": "mcq",
+    "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
+    "difficulty": "facil",
+    "priority": false,
+    "question": "Qual é a definição adequada de «FIFO de páginas»?",
+    "options": [
+      "Algoritmo teórico que expulsa a página cujo próximo uso está mais distante no futuro.",
+      "Algoritmo que substitui a página há mais tempo residente segundo a fila de chegada.",
+      "Substituição que escolhe páginas pertencentes ao mesmo processo.",
+      "Algoritmo que escolhe para substituição a página menos recentemente utilizada."
+    ],
+    "correct": 1,
+    "explanation": "«FIFO de páginas»: Algoritmo que substitui a página há mais tempo residente segundo a fila de chegada. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "13 — Algoritmos de Gestão de Memória"
+  },
+  {
+    "id": "M171",
+    "type": "mcq",
+    "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Ao estudar algoritmos de gestão de memória, como deve ser entendido «LRU»?",
+    "options": [
+      "Algoritmo teórico que expulsa a página cujo próximo uso está mais distante no futuro.",
+      "Implementação circular de segunda oportunidade para escolher páginas a substituir.",
+      "Algoritmo que escolhe para substituição a página menos recentemente utilizada.",
+      "Substituição que escolhe páginas pertencentes ao mesmo processo."
+    ],
+    "correct": 2,
+    "explanation": "«LRU»: Algoritmo que escolhe para substituição a página menos recentemente utilizada. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "13 — Algoritmos de Gestão de Memória"
+  },
+  {
+    "id": "M172",
+    "type": "mcq",
+    "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Qual das seguintes descrições corresponde a «Ótimo de Belady»?",
+    "options": [
+      "Algoritmo de alocação que escolhe o maior bloco livre disponível.",
+      "Algoritmo teórico que expulsa a página cujo próximo uso está mais distante no futuro.",
+      "Possibilidade de mais frames provocarem mais falhas de página em certos algoritmos como FIFO.",
+      "Variante de first fit que retoma a procura a partir da posição anterior."
+    ],
+    "correct": 1,
+    "explanation": "«Ótimo de Belady»: Algoritmo teórico que expulsa a página cujo próximo uso está mais distante no futuro. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "13 — Algoritmos de Gestão de Memória"
+  },
+  {
+    "id": "M173",
+    "type": "mcq",
+    "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Seleciona a explicação correta para o conceito «Anomalia de Belady».",
+    "options": [
+      "Possibilidade de mais frames provocarem mais falhas de página em certos algoritmos como FIFO.",
+      "Alocador que divide e junta blocos em potências de dois.",
+      "Substituição que pode escolher páginas de diferentes processos.",
+      "Algoritmo teórico que expulsa a página cujo próximo uso está mais distante no futuro."
+    ],
+    "correct": 0,
+    "explanation": "«Anomalia de Belady»: Possibilidade de mais frames provocarem mais falhas de página em certos algoritmos como FIFO. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "13 — Algoritmos de Gestão de Memória"
+  },
+  {
+    "id": "M174",
+    "type": "mcq",
+    "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Second chance»?",
+    "options": [
+      "Algoritmo teórico que expulsa a página cujo próximo uso está mais distante no futuro.",
+      "Algoritmo que escolhe para substituição a página menos recentemente utilizada.",
+      "Alocador que divide e junta blocos em potências de dois.",
+      "Variação de FIFO que consulta o bit de referência antes de expulsar uma página."
+    ],
+    "correct": 3,
+    "explanation": "«Second chance»: Variação de FIFO que consulta o bit de referência antes de expulsar uma página. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "13 — Algoritmos de Gestão de Memória"
+  },
+  {
+    "id": "M175",
+    "type": "mcq",
+    "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
+    "difficulty": "facil",
+    "priority": false,
+    "question": "Qual é a definição adequada de «Clock»?",
+    "options": [
+      "Implementação circular de segunda oportunidade para escolher páginas a substituir.",
+      "Alocador que divide e junta blocos em potências de dois.",
+      "Possibilidade de mais frames provocarem mais falhas de página em certos algoritmos como FIFO.",
+      "Substituição que escolhe páginas pertencentes ao mesmo processo."
+    ],
+    "correct": 0,
+    "explanation": "«Clock»: Implementação circular de segunda oportunidade para escolher páginas a substituir. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "13 — Algoritmos de Gestão de Memória"
+  },
+  {
+    "id": "M176",
+    "type": "mcq",
+    "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Ao estudar algoritmos de gestão de memória, como deve ser entendido «Buddy system»?",
+    "options": [
+      "Possibilidade de mais frames provocarem mais falhas de página em certos algoritmos como FIFO.",
+      "Desperdício possível quando um pedido é arredondado para uma potência de dois.",
+      "Implementação circular de segunda oportunidade para escolher páginas a substituir.",
+      "Alocador que divide e junta blocos em potências de dois."
+    ],
+    "correct": 3,
+    "explanation": "«Buddy system»: Alocador que divide e junta blocos em potências de dois. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "13 — Algoritmos de Gestão de Memória"
+  },
+  {
+    "id": "M177",
+    "type": "mcq",
+    "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Qual das seguintes descrições corresponde a «Worst fit»?",
+    "options": [
+      "Variação de FIFO que consulta o bit de referência antes de expulsar uma página.",
+      "Carregamento antecipado de páginas que se prevê virem a ser utilizadas.",
+      "Algoritmo de alocação que escolhe o maior bloco livre disponível.",
+      "Desperdício possível quando um pedido é arredondado para uma potência de dois."
+    ],
+    "correct": 2,
+    "explanation": "«Worst fit»: Algoritmo de alocação que escolhe o maior bloco livre disponível. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "13 — Algoritmos de Gestão de Memória"
+  },
+  {
+    "id": "M178",
+    "type": "mcq",
+    "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Seleciona a explicação correta para o conceito «Next fit».",
+    "options": [
+      "Algoritmo que escolhe para substituição a página menos recentemente utilizada.",
+      "Algoritmo que substitui a página há mais tempo residente segundo a fila de chegada.",
+      "Algoritmo de alocação que escolhe o maior bloco livre disponível.",
+      "Variante de first fit que retoma a procura a partir da posição anterior."
+    ],
+    "correct": 3,
+    "explanation": "«Next fit»: Variante de first fit que retoma a procura a partir da posição anterior. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "13 — Algoritmos de Gestão de Memória"
+  },
+  {
+    "id": "M179",
+    "type": "mcq",
+    "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Fragmentação no buddy»?",
+    "options": [
+      "Algoritmo que escolhe para substituição a página menos recentemente utilizada.",
+      "Alocador que divide e junta blocos em potências de dois.",
+      "Desperdício possível quando um pedido é arredondado para uma potência de dois.",
+      "Substituição que escolhe páginas pertencentes ao mesmo processo."
+    ],
+    "correct": 2,
+    "explanation": "«Fragmentação no buddy»: Desperdício possível quando um pedido é arredondado para uma potência de dois. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "13 — Algoritmos de Gestão de Memória"
+  },
+  {
+    "id": "M180",
+    "type": "mcq",
+    "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
+    "difficulty": "facil",
+    "priority": false,
+    "question": "Qual é a definição adequada de «Page replacement local»?",
+    "options": [
+      "Variação de FIFO que consulta o bit de referência antes de expulsar uma página.",
+      "Algoritmo teórico que expulsa a página cujo próximo uso está mais distante no futuro.",
+      "Desperdício possível quando um pedido é arredondado para uma potência de dois.",
+      "Substituição que escolhe páginas pertencentes ao mesmo processo."
+    ],
+    "correct": 3,
+    "explanation": "«Page replacement local»: Substituição que escolhe páginas pertencentes ao mesmo processo. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "13 — Algoritmos de Gestão de Memória"
+  },
+  {
+    "id": "M181",
+    "type": "mcq",
+    "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Ao estudar algoritmos de gestão de memória, como deve ser entendido «Page replacement global»?",
+    "options": [
+      "Substituição que pode escolher páginas de diferentes processos.",
+      "Algoritmo teórico que expulsa a página cujo próximo uso está mais distante no futuro.",
+      "Variação de FIFO que consulta o bit de referência antes de expulsar uma página.",
+      "Desperdício possível quando um pedido é arredondado para uma potência de dois."
+    ],
+    "correct": 0,
+    "explanation": "«Page replacement global»: Substituição que pode escolher páginas de diferentes processos. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "13 — Algoritmos de Gestão de Memória"
+  },
+  {
+    "id": "M182",
+    "type": "mcq",
+    "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Qual das seguintes descrições corresponde a «Pré-paginação»?",
+    "options": [
+      "Alocador que divide e junta blocos em potências de dois.",
+      "Carregamento antecipado de páginas que se prevê virem a ser utilizadas.",
+      "Algoritmo teórico que expulsa a página cujo próximo uso está mais distante no futuro.",
+      "Variante de first fit que retoma a procura a partir da posição anterior."
+    ],
+    "correct": 1,
+    "explanation": "«Pré-paginação»: Carregamento antecipado de páginas que se prevê virem a ser utilizadas. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "13 — Algoritmos de Gestão de Memória"
+  },
+  {
+    "id": "M183",
+    "type": "mcq",
+    "topic": "ENTRADAS/SAÍDAS",
+    "difficulty": "facil",
+    "priority": true,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Dispositivo de bloco»?",
+    "options": [
+      "Técnica de acesso aos registos do dispositivo através do espaço de endereços de memória.",
+      "Quantidade de dados transferidos por unidade de tempo.",
+      "Dispositivo que transfere unidades endereçáveis de dados, como um disco.",
+      "Modelo em que o controlador sinaliza ao CPU que um evento ou operação ocorreu."
+    ],
+    "correct": 2,
+    "explanation": "«Dispositivo de bloco»: Dispositivo que transfere unidades endereçáveis de dados, como um disco. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "14 — Entradas/Saídas"
+  },
+  {
+    "id": "M184",
+    "type": "mcq",
+    "topic": "ENTRADAS/SAÍDAS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Qual é a definição adequada de «Dispositivo de carácter»?",
+    "options": [
+      "Operação em que a execução aguarda a conclusão antes de prosseguir no ponto de chamada.",
+      "Quantidade de dados transferidos por unidade de tempo.",
+      "Dispositivo que comunica um fluxo de caracteres, normalmente sem seek.",
+      "Modelo em que o controlador sinaliza ao CPU que um evento ou operação ocorreu."
+    ],
+    "correct": 2,
+    "explanation": "«Dispositivo de carácter»: Dispositivo que comunica um fluxo de caracteres, normalmente sem seek. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "14 — Entradas/Saídas"
+  },
+  {
+    "id": "M185",
+    "type": "mcq",
+    "topic": "ENTRADAS/SAÍDAS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Ao estudar entradas/saídas, como deve ser entendido «Polling»?",
+    "options": [
+      "Operação que permite prosseguir e receber indicação da conclusão mais tarde.",
+      "Modelo em que o controlador sinaliza ao CPU que um evento ou operação ocorreu.",
+      "Técnica de acesso aos registos do dispositivo através do espaço de endereços de memória.",
+      "Consulta repetida do estado de um dispositivo para detetar disponibilidade."
+    ],
+    "correct": 3,
+    "explanation": "«Polling»: Consulta repetida do estado de um dispositivo para detetar disponibilidade. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "14 — Entradas/Saídas"
+  },
+  {
+    "id": "M186",
+    "type": "mcq",
+    "topic": "ENTRADAS/SAÍDAS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Qual das seguintes descrições corresponde a «E/S orientada a interrupções»?",
+    "options": [
+      "Quantidade de dados transferidos por unidade de tempo.",
+      "Operação em que a execução aguarda a conclusão antes de prosseguir no ponto de chamada.",
+      "Dispositivo que comunica um fluxo de caracteres, normalmente sem seek.",
+      "Modelo em que o controlador sinaliza ao CPU que um evento ou operação ocorreu."
+    ],
+    "correct": 3,
+    "explanation": "«E/S orientada a interrupções»: Modelo em que o controlador sinaliza ao CPU que um evento ou operação ocorreu. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "14 — Entradas/Saídas"
+  },
+  {
+    "id": "M187",
+    "type": "mcq",
+    "topic": "ENTRADAS/SAÍDAS",
+    "difficulty": "dificil",
+    "priority": true,
+    "question": "Seleciona a explicação correta para o conceito «DMA em E/S».",
+    "options": [
+      "Mecanismo para mover dados entre dispositivo e memória com intervenção reduzida do CPU.",
+      "Modelo em que o controlador sinaliza ao CPU que um evento ou operação ocorreu.",
+      "Técnica de acesso aos registos do dispositivo através do espaço de endereços de memória.",
+      "Colocação de trabalhos numa fila para processamento posterior por um dispositivo."
+    ],
+    "correct": 0,
+    "explanation": "«DMA em E/S»: Mecanismo para mover dados entre dispositivo e memória com intervenção reduzida do CPU. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "14 — Entradas/Saídas"
+  },
+  {
+    "id": "M188",
+    "type": "mcq",
+    "topic": "ENTRADAS/SAÍDAS",
+    "difficulty": "facil",
+    "priority": true,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Buffer»?",
+    "options": [
+      "Colocação de trabalhos numa fila para processamento posterior por um dispositivo.",
+      "Técnica de acesso aos registos do dispositivo através do espaço de endereços de memória.",
+      "Área temporária usada para absorver diferenças de ritmo entre produtor e consumidor de dados.",
+      "Quantidade de dados transferidos por unidade de tempo."
+    ],
+    "correct": 2,
+    "explanation": "«Buffer»: Área temporária usada para absorver diferenças de ritmo entre produtor e consumidor de dados. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "14 — Entradas/Saídas"
+  },
+  {
+    "id": "M189",
+    "type": "mcq",
+    "topic": "ENTRADAS/SAÍDAS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Qual é a definição adequada de «Spooling»?",
+    "options": [
+      "Quantidade de dados transferidos por unidade de tempo.",
+      "Colocação de trabalhos numa fila para processamento posterior por um dispositivo.",
+      "Operação em que a execução aguarda a conclusão antes de prosseguir no ponto de chamada.",
+      "Consulta repetida do estado de um dispositivo para detetar disponibilidade."
+    ],
+    "correct": 1,
+    "explanation": "«Spooling»: Colocação de trabalhos numa fila para processamento posterior por um dispositivo. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "14 — Entradas/Saídas"
+  },
+  {
+    "id": "M190",
+    "type": "mcq",
+    "topic": "ENTRADAS/SAÍDAS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Ao estudar entradas/saídas, como deve ser entendido «Device driver de E/S»?",
+    "options": [
+      "Área temporária usada para absorver diferenças de ritmo entre produtor e consumidor de dados.",
+      "Operação que permite prosseguir e receber indicação da conclusão mais tarde.",
+      "Quantidade de dados transferidos por unidade de tempo.",
+      "Camada de software que apresenta operações uniformes sobre um controlador."
+    ],
+    "correct": 3,
+    "explanation": "«Device driver de E/S»: Camada de software que apresenta operações uniformes sobre um controlador. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "14 — Entradas/Saídas"
+  },
+  {
+    "id": "M191",
+    "type": "mcq",
+    "topic": "ENTRADAS/SAÍDAS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Qual das seguintes descrições corresponde a «E/S síncrona»?",
+    "options": [
+      "Operação em que a execução aguarda a conclusão antes de prosseguir no ponto de chamada.",
+      "Modelo em que o controlador sinaliza ao CPU que um evento ou operação ocorreu.",
+      "Dispositivo que comunica um fluxo de caracteres, normalmente sem seek.",
+      "Operação que permite prosseguir e receber indicação da conclusão mais tarde."
+    ],
+    "correct": 0,
+    "explanation": "«E/S síncrona»: Operação em que a execução aguarda a conclusão antes de prosseguir no ponto de chamada. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "14 — Entradas/Saídas"
+  },
+  {
+    "id": "M192",
+    "type": "mcq",
+    "topic": "ENTRADAS/SAÍDAS",
+    "difficulty": "dificil",
+    "priority": true,
+    "question": "Seleciona a explicação correta para o conceito «E/S assíncrona».",
+    "options": [
+      "Evento que informa o sistema de uma mudança de estado de um periférico.",
+      "Operação em que a execução aguarda a conclusão antes de prosseguir no ponto de chamada.",
+      "Operação que permite prosseguir e receber indicação da conclusão mais tarde.",
+      "Camada de software que apresenta operações uniformes sobre um controlador."
+    ],
+    "correct": 2,
+    "explanation": "«E/S assíncrona»: Operação que permite prosseguir e receber indicação da conclusão mais tarde. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "14 — Entradas/Saídas"
+  },
+  {
+    "id": "M193",
+    "type": "mcq",
+    "topic": "ENTRADAS/SAÍDAS",
+    "difficulty": "facil",
+    "priority": true,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Memory-mapped I/O»?",
+    "options": [
+      "Camada de software que apresenta operações uniformes sobre um controlador.",
+      "Modelo em que o controlador sinaliza ao CPU que um evento ou operação ocorreu.",
+      "Operação em que a execução aguarda a conclusão antes de prosseguir no ponto de chamada.",
+      "Técnica de acesso aos registos do dispositivo através do espaço de endereços de memória."
+    ],
+    "correct": 3,
+    "explanation": "«Memory-mapped I/O»: Técnica de acesso aos registos do dispositivo através do espaço de endereços de memória. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "14 — Entradas/Saídas"
+  },
+  {
+    "id": "M194",
+    "type": "mcq",
+    "topic": "ENTRADAS/SAÍDAS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Qual é a definição adequada de «Interrupção de E/S»?",
+    "options": [
+      "Quantidade de dados transferidos por unidade de tempo.",
+      "Operação que permite prosseguir e receber indicação da conclusão mais tarde.",
+      "Evento que informa o sistema de uma mudança de estado de um periférico.",
+      "Colocação de trabalhos numa fila para processamento posterior por um dispositivo."
+    ],
+    "correct": 2,
+    "explanation": "«Interrupção de E/S»: Evento que informa o sistema de uma mudança de estado de um periférico. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "14 — Entradas/Saídas"
+  },
+  {
+    "id": "M195",
+    "type": "mcq",
+    "topic": "ENTRADAS/SAÍDAS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Ao estudar entradas/saídas, como deve ser entendido «Throughput de E/S»?",
+    "options": [
+      "Quantidade de dados transferidos por unidade de tempo.",
+      "Mecanismo para mover dados entre dispositivo e memória com intervenção reduzida do CPU.",
+      "Camada de software que apresenta operações uniformes sobre um controlador.",
+      "Colocação de trabalhos numa fila para processamento posterior por um dispositivo."
+    ],
+    "correct": 0,
+    "explanation": "«Throughput de E/S»: Quantidade de dados transferidos por unidade de tempo. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "14 — Entradas/Saídas"
+  },
+  {
+    "id": "M196",
+    "type": "mcq",
+    "topic": "SISTEMAS DE FICHEIROS",
+    "difficulty": "facil",
+    "priority": true,
+    "question": "Qual é a definição adequada de «Ficheiro»?",
+    "options": [
+      "Registo de alterações destinado a facilitar a recuperação de consistência após falhas.",
+      "Chamada que tenta ler bytes de um descritor para um buffer de memória.",
+      "Abstração de dados persistentes identificados por um nome e metadados.",
+      "Número usado por um processo para referenciar a sua entrada de ficheiro aberta."
+    ],
+    "correct": 2,
+    "explanation": "«Ficheiro»: Abstração de dados persistentes identificados por um nome e metadados. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "15 — Sistemas de Ficheiros"
+  },
+  {
+    "id": "M197",
+    "type": "mcq",
+    "topic": "SISTEMAS DE FICHEIROS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Ao estudar sistemas de ficheiros, como deve ser entendido «Diretoria»?",
+    "options": [
+      "Outra entrada de diretoria que referencia o mesmo inode de um ficheiro.",
+      "Estrutura que associa nomes a entradas de ficheiros e organiza o espaço de nomes.",
+      "Registo de alterações destinado a facilitar a recuperação de consistência após falhas.",
+      "Chamada que tenta ler bytes de um descritor para um buffer de memória."
+    ],
+    "correct": 1,
+    "explanation": "«Diretoria»: Estrutura que associa nomes a entradas de ficheiros e organiza o espaço de nomes. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "15 — Sistemas de Ficheiros"
+  },
+  {
+    "id": "M198",
+    "type": "mcq",
+    "topic": "SISTEMAS DE FICHEIROS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Qual das seguintes descrições corresponde a «Inode»?",
+    "options": [
+      "Estrutura Unix que guarda metadados do ficheiro e referências aos blocos de dados.",
+      "Identificação de ficheiro a partir da raiz do sistema de ficheiros.",
+      "Chamada que tenta ler bytes de um descritor para um buffer de memória.",
+      "Chamada que tenta enviar bytes de um buffer para um descritor."
+    ],
+    "correct": 0,
+    "explanation": "«Inode»: Estrutura Unix que guarda metadados do ficheiro e referências aos blocos de dados. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "15 — Sistemas de Ficheiros"
+  },
+  {
+    "id": "M199",
+    "type": "mcq",
+    "topic": "SISTEMAS DE FICHEIROS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Seleciona a explicação correta para o conceito «Caminho absoluto».",
+    "options": [
+      "Chamada que altera a posição de leitura ou escrita de um ficheiro com seek.",
+      "Número usado por um processo para referenciar a sua entrada de ficheiro aberta.",
+      "Estrutura que associa nomes a entradas de ficheiros e organiza o espaço de nomes.",
+      "Identificação de ficheiro a partir da raiz do sistema de ficheiros."
+    ],
+    "correct": 3,
+    "explanation": "«Caminho absoluto»: Identificação de ficheiro a partir da raiz do sistema de ficheiros. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "15 — Sistemas de Ficheiros"
+  },
+  {
+    "id": "M200",
+    "type": "mcq",
+    "topic": "SISTEMAS DE FICHEIROS",
+    "difficulty": "dificil",
+    "priority": true,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «Caminho relativo»?",
+    "options": [
+      "Chamada que tenta enviar bytes de um buffer para um descritor.",
+      "Identificação de ficheiro a partir da raiz do sistema de ficheiros.",
+      "Estrutura que associa nomes a entradas de ficheiros e organiza o espaço de nomes.",
+      "Identificação de ficheiro interpretada a partir da diretoria de trabalho atual."
+    ],
+    "correct": 3,
+    "explanation": "«Caminho relativo»: Identificação de ficheiro interpretada a partir da diretoria de trabalho atual. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "15 — Sistemas de Ficheiros"
+  },
+  {
+    "id": "M201",
+    "type": "mcq",
+    "topic": "SISTEMAS DE FICHEIROS",
+    "difficulty": "facil",
+    "priority": true,
+    "question": "Qual é a definição adequada de «Hard link»?",
+    "options": [
+      "Chamada que abre um ficheiro e devolve um descritor ou um erro.",
+      "Estrutura que associa nomes a entradas de ficheiros e organiza o espaço de nomes.",
+      "Ficheiro especial que contém um caminho para outro objeto.",
+      "Outra entrada de diretoria que referencia o mesmo inode de um ficheiro."
+    ],
+    "correct": 3,
+    "explanation": "«Hard link»: Outra entrada de diretoria que referencia o mesmo inode de um ficheiro. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "15 — Sistemas de Ficheiros"
+  },
+  {
+    "id": "M202",
+    "type": "mcq",
+    "topic": "SISTEMAS DE FICHEIROS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Ao estudar sistemas de ficheiros, como deve ser entendido «Symbolic link»?",
+    "options": [
+      "Identificação de ficheiro a partir da raiz do sistema de ficheiros.",
+      "Ficheiro especial que contém um caminho para outro objeto.",
+      "Chamada que tenta ler bytes de um descritor para um buffer de memória.",
+      "Outra entrada de diretoria que referencia o mesmo inode de um ficheiro."
+    ],
+    "correct": 1,
+    "explanation": "«Symbolic link»: Ficheiro especial que contém um caminho para outro objeto. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "15 — Sistemas de Ficheiros"
+  },
+  {
+    "id": "M203",
+    "type": "mcq",
+    "topic": "SISTEMAS DE FICHEIROS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Qual das seguintes descrições corresponde a «Descritor de ficheiro aberto»?",
+    "options": [
+      "Ficheiro especial que contém um caminho para outro objeto.",
+      "Chamada que abre um ficheiro e devolve um descritor ou um erro.",
+      "Número usado por um processo para referenciar a sua entrada de ficheiro aberta.",
+      "Chamada que altera a posição de leitura ou escrita de um ficheiro com seek."
+    ],
+    "correct": 2,
+    "explanation": "«Descritor de ficheiro aberto»: Número usado por um processo para referenciar a sua entrada de ficheiro aberta. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "15 — Sistemas de Ficheiros"
+  },
+  {
+    "id": "M204",
+    "type": "mcq",
+    "topic": "SISTEMAS DE FICHEIROS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Seleciona a explicação correta para o conceito «open()».",
+    "options": [
+      "Chamada que altera a posição de leitura ou escrita de um ficheiro com seek.",
+      "Chamada que abre um ficheiro e devolve um descritor ou um erro.",
+      "Identificação de ficheiro a partir da raiz do sistema de ficheiros.",
+      "Outra entrada de diretoria que referencia o mesmo inode de um ficheiro."
+    ],
+    "correct": 1,
+    "explanation": "«open()»: Chamada que abre um ficheiro e devolve um descritor ou um erro. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "15 — Sistemas de Ficheiros"
+  },
+  {
+    "id": "M205",
+    "type": "mcq",
+    "topic": "SISTEMAS DE FICHEIROS",
+    "difficulty": "dificil",
+    "priority": true,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «read()»?",
+    "options": [
+      "Estrutura que associa nomes a entradas de ficheiros e organiza o espaço de nomes.",
+      "Chamada que tenta ler bytes de um descritor para um buffer de memória.",
+      "Identificação de ficheiro interpretada a partir da diretoria de trabalho atual.",
+      "Chamada que altera a posição de leitura ou escrita de um ficheiro com seek."
+    ],
+    "correct": 1,
+    "explanation": "«read()»: Chamada que tenta ler bytes de um descritor para um buffer de memória. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "15 — Sistemas de Ficheiros"
+  },
+  {
+    "id": "M206",
+    "type": "mcq",
+    "topic": "SISTEMAS DE FICHEIROS",
+    "difficulty": "facil",
+    "priority": true,
+    "question": "Qual é a definição adequada de «write()»?",
+    "options": [
+      "Chamada que tenta enviar bytes de um buffer para um descritor.",
+      "Identificação de ficheiro a partir da raiz do sistema de ficheiros.",
+      "Registo de alterações destinado a facilitar a recuperação de consistência após falhas.",
+      "Identificação de ficheiro interpretada a partir da diretoria de trabalho atual."
+    ],
+    "correct": 0,
+    "explanation": "«write()»: Chamada que tenta enviar bytes de um buffer para um descritor. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "15 — Sistemas de Ficheiros"
+  },
+  {
+    "id": "M207",
+    "type": "mcq",
+    "topic": "SISTEMAS DE FICHEIROS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Ao estudar sistemas de ficheiros, como deve ser entendido «lseek()»?",
+    "options": [
+      "Chamada que altera a posição de leitura ou escrita de um ficheiro com seek.",
+      "Número usado por um processo para referenciar a sua entrada de ficheiro aberta.",
+      "Identificação de ficheiro interpretada a partir da diretoria de trabalho atual.",
+      "Estrutura Unix que guarda metadados do ficheiro e referências aos blocos de dados."
+    ],
+    "correct": 0,
+    "explanation": "«lseek()»: Chamada que altera a posição de leitura ou escrita de um ficheiro com seek. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "15 — Sistemas de Ficheiros"
+  },
+  {
+    "id": "M208",
+    "type": "mcq",
+    "topic": "SISTEMAS DE FICHEIROS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Qual das seguintes descrições corresponde a «Journaling»?",
+    "options": [
+      "Registo de alterações destinado a facilitar a recuperação de consistência após falhas.",
+      "Chamada que altera a posição de leitura ou escrita de um ficheiro com seek.",
+      "Chamada que tenta enviar bytes de um buffer para um descritor.",
+      "Abstração de dados persistentes identificados por um nome e metadados."
+    ],
+    "correct": 0,
+    "explanation": "«Journaling»: Registo de alterações destinado a facilitar a recuperação de consistência após falhas. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "15 — Sistemas de Ficheiros"
+  },
+  {
+    "id": "M209",
+    "type": "mcq",
+    "topic": "TRINCOS DE FICHEIROS",
+    "difficulty": "facil",
+    "priority": false,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «flock()»?",
+    "options": [
+      "Chamada Linux para aplicar e libertar trincos advisory em ficheiros.",
+      "Descritor que no filho referencia a mesma descrição de ficheiro aberta herdada do pai.",
+      "Pedido de trinco partilhado que permite vários leitores simultâneos.",
+      "Trinco que deve abranger toda a atualização para impedir leituras parciais."
+    ],
+    "correct": 0,
+    "explanation": "«flock()»: Chamada Linux para aplicar e libertar trincos advisory em ficheiros. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "13.1 — File Locks"
+  },
+  {
+    "id": "M210",
+    "type": "mcq",
+    "topic": "TRINCOS DE FICHEIROS",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Qual é a definição adequada de «LOCK_SH»?",
+    "options": [
+      "Trinco que deve abranger toda a atualização para impedir leituras parciais.",
+      "Erro que indica que uma operação não bloqueante teria de aguardar.",
+      "Pedido de trinco partilhado que permite vários leitores simultâneos.",
+      "Sequência de acesso protegido que obtém o trinco antes de ler o ficheiro."
+    ],
+    "correct": 2,
+    "explanation": "«LOCK_SH»: Pedido de trinco partilhado que permite vários leitores simultâneos. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "13.1 — File Locks"
+  },
+  {
+    "id": "M211",
+    "type": "mcq",
+    "topic": "TRINCOS DE FICHEIROS",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Ao estudar trincos de ficheiros, como deve ser entendido «LOCK_EX»?",
+    "options": [
+      "Descritor que no filho referencia a mesma descrição de ficheiro aberta herdada do pai.",
+      "Tentativa de obter exclusividade imediatamente, falhando se houver trincos incompatíveis.",
+      "Pedido de trinco exclusivo que impede outros trincos incompatíveis.",
+      "Chamada Linux para aplicar e libertar trincos advisory em ficheiros."
+    ],
+    "correct": 2,
+    "explanation": "«LOCK_EX»: Pedido de trinco exclusivo que impede outros trincos incompatíveis. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "13.1 — File Locks"
+  },
+  {
+    "id": "M212",
+    "type": "mcq",
+    "topic": "TRINCOS DE FICHEIROS",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Qual das seguintes descrições corresponde a «LOCK_UN»?",
+    "options": [
+      "Descritor que no filho referencia a mesma descrição de ficheiro aberta herdada do pai.",
+      "Pedido que liberta um trinco anteriormente adquirido.",
+      "Erro de desenho que pode truncar dados antes da aquisição do trinco exclusivo.",
+      "Pedido de trinco exclusivo que impede outros trincos incompatíveis."
+    ],
+    "correct": 1,
+    "explanation": "«LOCK_UN»: Pedido que liberta um trinco anteriormente adquirido. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "13.1 — File Locks"
+  },
+  {
+    "id": "M213",
+    "type": "mcq",
+    "topic": "TRINCOS DE FICHEIROS",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "Seleciona a explicação correta para o conceito «LOCK_NB».",
+    "options": [
+      "Modificador que solicita tentativa sem ficar à espera do trinco.",
+      "Mecanismo cooperativo que só protege os acessos de programas que respeitam os trincos.",
+      "Pedido de trinco exclusivo que impede outros trincos incompatíveis.",
+      "Descritor que no filho referencia a mesma descrição de ficheiro aberta herdada do pai."
+    ],
+    "correct": 0,
+    "explanation": "«LOCK_NB»: Modificador que solicita tentativa sem ficar à espera do trinco. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "13.1 — File Locks"
+  },
+  {
+    "id": "M214",
+    "type": "mcq",
+    "topic": "TRINCOS DE FICHEIROS",
+    "difficulty": "facil",
+    "priority": false,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «EWOULDBLOCK»?",
+    "options": [
+      "Descritor que no filho referencia a mesma descrição de ficheiro aberta herdada do pai.",
+      "Erro que indica que uma operação não bloqueante teria de aguardar.",
+      "Trinco que deve abranger toda a atualização para impedir leituras parciais.",
+      "Pedido de trinco partilhado que permite vários leitores simultâneos."
+    ],
+    "correct": 1,
+    "explanation": "«EWOULDBLOCK»: Erro que indica que uma operação não bloqueante teria de aguardar. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "13.1 — File Locks"
+  },
+  {
+    "id": "M215",
+    "type": "mcq",
+    "topic": "TRINCOS DE FICHEIROS",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Qual é a definição adequada de «Trinco advisory»?",
+    "options": [
+      "Pedido que liberta um trinco anteriormente adquirido.",
+      "Chamada Linux para aplicar e libertar trincos advisory em ficheiros.",
+      "Mecanismo cooperativo que só protege os acessos de programas que respeitam os trincos.",
+      "Tentativa de obter exclusividade imediatamente, falhando se houver trincos incompatíveis."
+    ],
+    "correct": 2,
+    "explanation": "«Trinco advisory»: Mecanismo cooperativo que só protege os acessos de programas que respeitam os trincos. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "13.1 — File Locks"
+  },
+  {
+    "id": "M216",
+    "type": "mcq",
+    "topic": "TRINCOS DE FICHEIROS",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Ao estudar trincos de ficheiros, como deve ser entendido «Trinco exclusivo de escrita»?",
+    "options": [
+      "Trinco que permite verificações concorrentes, mas espera por escritores exclusivos.",
+      "Trinco que deve abranger toda a atualização para impedir leituras parciais.",
+      "Descritor que no filho referencia a mesma descrição de ficheiro aberta herdada do pai.",
+      "Pedido de trinco partilhado que permite vários leitores simultâneos."
+    ],
+    "correct": 1,
+    "explanation": "«Trinco exclusivo de escrita»: Trinco que deve abranger toda a atualização para impedir leituras parciais. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "13.1 — File Locks"
+  },
+  {
+    "id": "M217",
+    "type": "mcq",
+    "topic": "TRINCOS DE FICHEIROS",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Qual das seguintes descrições corresponde a «Trinco partilhado de leitura»?",
+    "options": [
+      "Trinco que permite verificações concorrentes, mas espera por escritores exclusivos.",
+      "Mecanismo cooperativo que só protege os acessos de programas que respeitam os trincos.",
+      "Chamada Linux para aplicar e libertar trincos advisory em ficheiros.",
+      "Erro que indica que uma operação não bloqueante teria de aguardar."
+    ],
+    "correct": 0,
+    "explanation": "«Trinco partilhado de leitura»: Trinco que permite verificações concorrentes, mas espera por escritores exclusivos. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "13.1 — File Locks"
+  },
+  {
+    "id": "M218",
+    "type": "mcq",
+    "topic": "TRINCOS DE FICHEIROS",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "Seleciona a explicação correta para o conceito «Ordem open-lock-read-unlock-close».",
+    "options": [
+      "Sequência de acesso protegido que obtém o trinco antes de ler o ficheiro.",
+      "Descritor que no filho referencia a mesma descrição de ficheiro aberta herdada do pai.",
+      "Pedido de trinco partilhado que permite vários leitores simultâneos.",
+      "Trinco que permite verificações concorrentes, mas espera por escritores exclusivos."
+    ],
+    "correct": 0,
+    "explanation": "«Ordem open-lock-read-unlock-close»: Sequência de acesso protegido que obtém o trinco antes de ler o ficheiro. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "13.1 — File Locks"
+  },
+  {
+    "id": "M219",
+    "type": "mcq",
+    "topic": "TRINCOS DE FICHEIROS",
+    "difficulty": "facil",
+    "priority": false,
+    "question": "No contexto de Sistemas Operativos, qual das afirmações descreve corretamente «O_TRUNC antes de LOCK_EX»?",
+    "options": [
+      "Chamada Linux para aplicar e libertar trincos advisory em ficheiros.",
+      "Trinco que permite verificações concorrentes, mas espera por escritores exclusivos.",
+      "Sequência de acesso protegido que obtém o trinco antes de ler o ficheiro.",
+      "Erro de desenho que pode truncar dados antes da aquisição do trinco exclusivo."
+    ],
+    "correct": 3,
+    "explanation": "«O_TRUNC antes de LOCK_EX»: Erro de desenho que pode truncar dados antes da aquisição do trinco exclusivo. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "13.1 — File Locks"
+  },
+  {
+    "id": "M220",
+    "type": "mcq",
+    "topic": "TRINCOS DE FICHEIROS",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Qual é a definição adequada de «Descritor herdado após fork»?",
+    "options": [
+      "Pedido de trinco exclusivo que impede outros trincos incompatíveis.",
+      "Descritor que no filho referencia a mesma descrição de ficheiro aberta herdada do pai.",
+      "Chamada Linux para aplicar e libertar trincos advisory em ficheiros.",
+      "Trinco que permite verificações concorrentes, mas espera por escritores exclusivos."
+    ],
+    "correct": 1,
+    "explanation": "«Descritor herdado após fork»: Descritor que no filho referencia a mesma descrição de ficheiro aberta herdada do pai. A distinção em relação às restantes opções é importante neste tema.",
+    "source": "13.1 — File Locks"
+  },
+  {
+    "id": "V001",
+    "type": "tf",
+    "topic": "MONITORES",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "No problema do barbeiro adormecido, um barbeiro pode dormir quando não há clientes e ser acordado quando chega um cliente.",
+    "correct": "V",
+    "explanation": "Verdadeiro. O problema modela um prestador de serviço e clientes que aguardam num número limitado de cadeiras. É necessário sincronizar as chegadas com a disponibilidade do barbeiro, evitando a perda de pedidos e acessos simultâneos incorretos ao estado da sala de espera.",
+    "solution": "Verdadeiro. O problema modela um prestador de serviço e clientes que aguardam num número limitado de cadeiras. É necessário sincronizar as chegadas com a disponibilidade do barbeiro, evitando a perda de pedidos e acessos simultâneos incorretos ao estado da sala de espera.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "08 — Monitores"
+  },
+  {
+    "id": "V002",
+    "type": "tf",
+    "topic": "MONITORES",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Num monitor, duas threads podem executar simultaneamente procedimentos protegidos do mesmo monitor sem qualquer mecanismo adicional de exclusão mútua.",
+    "correct": "F",
+    "explanation": "Falso. Um monitor encapsula estado partilhado e garante exclusão mútua na execução dos seus procedimentos protegidos: tipicamente só uma thread está ativa no monitor de cada vez. As variáveis de condição permitem libertar temporariamente o monitor enquanto se espera.",
+    "solution": "Falso. Um monitor encapsula estado partilhado e garante exclusão mútua na execução dos seus procedimentos protegidos: tipicamente só uma thread está ativa no monitor de cada vez. As variáveis de condição permitem libertar temporariamente o monitor enquanto se espera.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "08 — Monitores"
+  },
+  {
+    "id": "V003",
+    "type": "tf",
+    "topic": "ORGANIZAÇÃO DOS SO",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Um sistema pode acrescentar certas funcionalidades ao núcleo através de módulos carregáveis, sem recompilar todo o kernel.",
+    "correct": "V",
+    "explanation": "Verdadeiro. Os módulos do kernel permitem incorporar funcionalidades, por exemplo controladores, no núcleo já em execução. Como estes módulos executam com privilégios elevados, um erro pode comprometer a estabilidade de todo o sistema.",
+    "solution": "Verdadeiro. Os módulos do kernel permitem incorporar funcionalidades, por exemplo controladores, no núcleo já em execução. Como estes módulos executam com privilégios elevados, um erro pode comprometer a estabilidade de todo o sistema.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "03 — Organização dos SO"
+  },
+  {
+    "id": "V004",
+    "type": "tf",
+    "topic": "INTRODUÇÃO A C/POSIX",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "Quando perror() é chamada num programa C, ela inicia a execução da função main() e define o código de saída do programa.",
+    "correct": "F",
+    "explanation": "Falso. main() é o ponto de entrada convencional de um programa C. perror() escreve uma mensagem de diagnóstico associada ao valor atual de errno; não inicia main() nem define automaticamente o código de saída.",
+    "solution": "Falso. main() é o ponto de entrada convencional de um programa C. perror() escreve uma mensagem de diagnóstico associada ao valor atual de errno; não inicia main() nem define automaticamente o código de saída.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "05.1 — Introdução à programação em C"
+  },
+  {
+    "id": "V005",
+    "type": "tf",
+    "topic": "INTRODUÇÃO A C/POSIX",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Em C, terminar main() com return 0 indica convencionalmente ao sistema operativo que o programa terminou com sucesso.",
+    "correct": "V",
+    "explanation": "Verdadeiro. O valor devolvido por main() é usado como estado de terminação. Zero indica normalmente sucesso; valores diferentes de zero podem sinalizar falhas. Um processo pai pode consultar esse estado com mecanismos como waitpid().",
+    "solution": "Verdadeiro. O valor devolvido por main() é usado como estado de terminação. Zero indica normalmente sucesso; valores diferentes de zero podem sinalizar falhas. Um processo pai pode consultar esse estado com mecanismos como waitpid().",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "05.1 — Introdução à programação em C"
+  },
+  {
+    "id": "V006",
+    "type": "tf",
+    "topic": "CONCORRÊNCIA",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Uma operação sobre uma variável partilhada é atómica apenas porque está escrita numa única linha de código C.",
+    "correct": "F",
+    "explanation": "Falso. Uma expressão simples pode ser traduzida em várias instruções de leitura, cálculo e escrita. Se duas threads executarem uma atualização sem sincronização, podem perder alterações. A atomicidade requer garantias adequadas da operação ou mecanismos de sincronização.",
+    "solution": "Falso. Uma expressão simples pode ser traduzida em várias instruções de leitura, cálculo e escrita. Se duas threads executarem uma atualização sem sincronização, podem perder alterações. A atomicidade requer garantias adequadas da operação ou mecanismos de sincronização.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "06 — Concorrência"
+  },
+  {
+    "id": "V007",
+    "type": "tf",
+    "topic": "PROCESSOS",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "O sistema operativo precisa de guardar o estado de execução de um processo para o poder suspender e retomar posteriormente.",
+    "correct": "V",
+    "explanation": "Verdadeiro. O PCB reúne informações como estado, identificador e contexto de execução, incluindo dados necessários à mudança de contexto. Assim, o escalonador pode interromper um processo e retomá-lo mantendo a sua continuidade lógica.",
+    "solution": "Verdadeiro. O PCB reúne informações como estado, identificador e contexto de execução, incluindo dados necessários à mudança de contexto. Assim, o escalonador pode interromper um processo e retomá-lo mantendo a sua continuidade lógica.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "04 — Processos"
+  },
+  {
+    "id": "V008",
+    "type": "tf",
+    "topic": "ENTRADAS/SAÍDAS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Num sistema de E/S orientado a interrupções, o processador tem de verificar continuamente o estado do dispositivo num ciclo de espera ativa.",
+    "correct": "F",
+    "explanation": "Falso. Essa técnica é a E/S programada por polling. Na E/S por interrupções, o dispositivo ou controlador sinaliza um evento quando necessita de atenção; o CPU pode executar outras tarefas enquanto aguarda, embora exista um custo de tratamento da interrupção.",
+    "solution": "Falso. Essa técnica é a E/S programada por polling. Na E/S por interrupções, o dispositivo ou controlador sinaliza um evento quando necessita de atenção; o CPU pode executar outras tarefas enquanto aguarda, embora exista um custo de tratamento da interrupção.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "14 — Entradas/Saídas"
+  },
+  {
+    "id": "V009",
+    "type": "tf",
+    "topic": "SISTEMA COMPUTACIONAL",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "O ciclo básico de uma instrução no processador inclui a sua busca, descodificação e execução.",
+    "correct": "V",
+    "explanation": "Verdadeiro. O processador obtém a instrução indicada pelo contador de programa, interpreta a operação e executa-a. Interrupções e exceções podem alterar o fluxo normal, transferindo o controlo para uma rotina apropriada.",
+    "solution": "Verdadeiro. O processador obtém a instrução indicada pelo contador de programa, interpreta a operação e executa-a. Interrupções e exceções podem alterar o fluxo normal, transferindo o controlo para uma rotina apropriada.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "02 — Sistema Computacional"
+  },
+  {
+    "id": "V010",
+    "type": "tf",
+    "topic": "THREADS",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "Duas threads do mesmo processo executam necessariamente ao mesmo tempo em CPUs diferentes, mesmo num computador com apenas um núcleo.",
+    "correct": "F",
+    "explanation": "Falso. Concorrência não implica paralelismo real. Num único núcleo, o escalonador pode alternar rapidamente entre threads, criando interleaving; para executar instruções simultaneamente é necessário haver recursos de processamento disponíveis.",
+    "solution": "Falso. Concorrência não implica paralelismo real. Num único núcleo, o escalonador pode alternar rapidamente entre threads, criando interleaving; para executar instruções simultaneamente é necessário haver recursos de processamento disponíveis.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "05 — Threads"
+  },
+  {
+    "id": "V011",
+    "type": "tf",
+    "topic": "SISTEMAS DE FICHEIROS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Uma chamada read() pode devolver menos bytes do que os pedidos, mesmo sem indicar um erro.",
+    "correct": "V",
+    "explanation": "Verdadeiro. read() devolve o número de bytes efetivamente lidos, zero no fim de ficheiro e -1 em erro. Em programas robustos, a leitura de um número exato de bytes pode exigir várias chamadas, especialmente em pipes ou outros descritores.",
+    "solution": "Verdadeiro. read() devolve o número de bytes efetivamente lidos, zero no fim de ficheiro e -1 em erro. Em programas robustos, a leitura de um número exato de bytes pode exigir várias chamadas, especialmente em pipes ou outros descritores.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "15 — Sistemas de Ficheiros"
+  },
+  {
+    "id": "V012",
+    "type": "tf",
+    "topic": "MEMÓRIA VIRTUAL",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Com demand paging, todas as páginas de um processo são obrigatoriamente carregadas para a RAM antes de começar a sua execução.",
+    "correct": "F",
+    "explanation": "Falso. A paginação a pedido carrega páginas quando passam a ser necessárias, frequentemente após uma falta de página. Isso evita ocupar memória com páginas nunca utilizadas, embora a primeira referência a uma página ausente possa provocar atraso.",
+    "solution": "Falso. A paginação a pedido carrega páginas quando passam a ser necessárias, frequentemente após uma falta de página. Isso evita ocupar memória com páginas nunca utilizadas, embora a primeira referência a uma página ausente possa provocar atraso.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "12 — Memória Virtual"
+  },
+  {
+    "id": "V013",
+    "type": "tf",
+    "topic": "MONITORES",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "Ao usar variáveis de condição num monitor, verificar a condição num ciclo while ajuda a evitar erros causados por sinais perdidos ou alterações do estado antes de a thread retomar.",
+    "correct": "V",
+    "explanation": "Verdadeiro. Um notify/signal não fica guardado quando ninguém está à espera; a condição real deve estar representada em variáveis de estado. Ao acordar, a thread volta a testar o predicado, pois o estado pode entretanto ter mudado.",
+    "solution": "Verdadeiro. Um notify/signal não fica guardado quando ninguém está à espera; a condição real deve estar representada em variáveis de estado. Ao acordar, a thread volta a testar o predicado, pois o estado pode entretanto ter mudado.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "08 — Monitores"
+  },
+  {
+    "id": "V014",
+    "type": "tf",
+    "topic": "ORGANIZAÇÃO DOS SO",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Num sistema de arquitetura aberta, todos os serviços são obrigatoriamente executados dentro de um microkernel mínimo.",
+    "correct": "F",
+    "explanation": "Falso. Um sistema aberto privilegia interfaces e padrões que favorecem interoperabilidade e portabilidade. Um microkernel é uma opção de arquitetura que mantém no núcleo mecanismos essenciais e desloca outros serviços para espaço de utilizador.",
+    "solution": "Falso. Um sistema aberto privilegia interfaces e padrões que favorecem interoperabilidade e portabilidade. Um microkernel é uma opção de arquitetura que mantém no núcleo mecanismos essenciais e desloca outros serviços para espaço de utilizador.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "03 — Organização dos SO"
+  },
+  {
+    "id": "V015",
+    "type": "tf",
+    "topic": "ORGANIZAÇÃO DOS SO",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Um controlador eletrónico dedicado de um equipamento pode utilizar um sistema operativo embebido para realizar funções específicas.",
+    "correct": "V",
+    "explanation": "Verdadeiro. Um sistema embebido integra computação num dispositivo com objetivos definidos, como controlo ou monitorização. Pode ter restrições de memória, energia e tempo de resposta diferentes das de um computador de uso geral.",
+    "solution": "Verdadeiro. Um sistema embebido integra computação num dispositivo com objetivos definidos, como controlo ou monitorização. Pode ter restrições de memória, energia e tempo de resposta diferentes das de um computador de uso geral.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "03 — Organização dos SO"
+  },
+  {
+    "id": "V016",
+    "type": "tf",
+    "topic": "PROCESSOS",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "Quando um processo está bloqueado à espera de uma operação de E/S, ele continua a utilizar continuamente o CPU até a operação terminar.",
+    "correct": "F",
+    "explanation": "Falso. O processo bloqueado aguarda a conclusão de um evento e não está elegível para executar enquanto essa condição persistir. O escalonador pode atribuir o CPU a outros processos prontos, melhorando a utilização do sistema.",
+    "solution": "Falso. O processo bloqueado aguarda a conclusão de um evento e não está elegível para executar enquanto essa condição persistir. O escalonador pode atribuir o CPU a outros processos prontos, melhorando a utilização do sistema.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "04 — Processos"
+  },
+  {
+    "id": "V017",
+    "type": "tf",
+    "topic": "ORGANIZAÇÃO DOS SO",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Uma biblioteca de sistema pode disponibilizar funções que facilitam a utilização de serviços do sistema operativo pelas aplicações.",
+    "correct": "V",
+    "explanation": "Verdadeiro. Bibliotecas como a biblioteca C expõem interfaces convenientes para operações sobre ficheiros, processos e memória. Algumas funções fazem chamadas ao sistema; outras realizam trabalho inteiramente no espaço de utilizador.",
+    "solution": "Verdadeiro. Bibliotecas como a biblioteca C expõem interfaces convenientes para operações sobre ficheiros, processos e memória. Algumas funções fazem chamadas ao sistema; outras realizam trabalho inteiramente no espaço de utilizador.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "03 — Organização dos SO"
+  },
+  {
+    "id": "V018",
+    "type": "tf",
+    "topic": "CONCORRÊNCIA",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "A propriedade de progresso na solução da secção crítica significa que a escolha de quem entra pode ser adiada indefinidamente, mesmo quando a secção está livre.",
+    "correct": "F",
+    "explanation": "Falso. O progresso exige que, havendo processos interessados e estando a secção crítica livre, a decisão de entrada não seja adiada sem motivo indefinidamente. É distinta da exclusão mútua e da espera limitada.",
+    "solution": "Falso. O progresso exige que, havendo processos interessados e estando a secção crítica livre, a decisão de entrada não seja adiada sem motivo indefinidamente. É distinta da exclusão mútua e da espera limitada.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "06 — Concorrência"
+  },
+  {
+    "id": "V019",
+    "type": "tf",
+    "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "Na substituição local de páginas, um processo escolhe para substituição páginas atribuídas ao seu próprio conjunto de frames.",
+    "correct": "V",
+    "explanation": "Verdadeiro. A política local limita as vítimas às páginas do processo, ao contrário da substituição global, que pode retirar frames de outros processos. A escolha afeta a previsibilidade do desempenho e a distribuição da memória.",
+    "solution": "Verdadeiro. A política local limita as vítimas às páginas do processo, ao contrário da substituição global, que pode retirar frames de outros processos. A escolha afeta a previsibilidade do desempenho e a distribuição da memória.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "13 — Algoritmos de Gestão de Memória"
+  },
+  {
+    "id": "V020",
+    "type": "tf",
+    "topic": "THREADS",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "As threads de um mesmo processo partilham necessariamente a mesma pilha, porque partilham o espaço de endereçamento.",
+    "correct": "F",
+    "explanation": "Falso. As threads partilham o espaço de endereçamento e recursos do processo, mas cada uma tem normalmente a sua própria pilha, contador de programa e registos. Essa separação permite chamadas de funções independentes durante execuções concorrentes.",
+    "solution": "Falso. As threads partilham o espaço de endereçamento e recursos do processo, mas cada uma tem normalmente a sua própria pilha, contador de programa e registos. Essa separação permite chamadas de funções independentes durante execuções concorrentes.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "05 — Threads"
+  },
+  {
+    "id": "V021",
+    "type": "tf",
+    "topic": "TRINCOS DE FICHEIROS",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Um LOCK_EX obtido com flock() impede que outro processo obtenha simultaneamente um LOCK_SH incompatível sobre o mesmo ficheiro.",
+    "correct": "V",
+    "explanation": "Verdadeiro. O LOCK_EX representa um trinco exclusivo e o LOCK_SH permite partilha entre leitores. Estes trincos são advisory em Linux: a proteção depende de os processos participantes respeitarem o protocolo de sincronização.",
+    "solution": "Verdadeiro. O LOCK_EX representa um trinco exclusivo e o LOCK_SH permite partilha entre leitores. Estes trincos são advisory em Linux: a proteção depende de os processos participantes respeitarem o protocolo de sincronização.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "13.1 — File Locks"
+  },
+  {
+    "id": "V022",
+    "type": "tf",
+    "topic": "INTRODUÇÃO A C/POSIX",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "Em Unix/Linux, um descritor de ficheiro identifica diretamente um nome de ficheiro e nunca pode referir um pipe ou socket.",
+    "correct": "F",
+    "explanation": "Falso. O descritor é um pequeno inteiro usado pelo processo para aceder a uma entrada da sua tabela de descritores. Pode referir ficheiros regulares, pipes, sockets e outros objetos de E/S, não apenas caminhos no sistema de ficheiros.",
+    "solution": "Falso. O descritor é um pequeno inteiro usado pelo processo para aceder a uma entrada da sua tabela de descritores. Pode referir ficheiros regulares, pipes, sockets e outros objetos de E/S, não apenas caminhos no sistema de ficheiros.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "05.1 — Introdução à programação em C"
+  },
+  {
+    "id": "V023",
+    "type": "tf",
+    "topic": "TRINCOS DE FICHEIROS",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Em Linux, flock() pode ser usado para coordenar leitores e escritores através de trincos advisory sobre ficheiros.",
+    "correct": "V",
+    "explanation": "Verdadeiro. Um leitor pode pedir LOCK_SH e um escritor LOCK_EX, evitando leituras enquanto há escrita exclusiva quando todos respeitam o protocolo. LOCK_UN liberta o trinco; sem cooperação dos processos, o mecanismo não garante proteção universal.",
+    "solution": "Verdadeiro. Um leitor pode pedir LOCK_SH e um escritor LOCK_EX, evitando leituras enquanto há escrita exclusiva quando todos respeitam o protocolo. LOCK_UN liberta o trinco; sem cooperação dos processos, o mecanismo não garante proteção universal.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "13.1 — File Locks"
+  },
+  {
+    "id": "V024",
+    "type": "tf",
+    "topic": "CONCORRÊNCIA",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Se uma tarefa ficar indefinidamente sem CPU porque outras são continuamente favorecidas, isso é um exemplo de atomicidade.",
+    "correct": "F",
+    "explanation": "Falso. Trata-se de starvation, ou fome: a tarefa pode continuar pronta, mas não recebe recursos suficientes para progredir. Atomicidade significa que uma operação é observada como indivisível relativamente a outras operações concorrentes.",
+    "solution": "Falso. Trata-se de starvation, ou fome: a tarefa pode continuar pronta, mas não recebe recursos suficientes para progredir. Atomicidade significa que uma operação é observada como indivisível relativamente a outras operações concorrentes.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "06 — Concorrência"
+  },
+  {
+    "id": "V025",
+    "type": "tf",
+    "topic": "SINCRONIZAÇÃO",
+    "difficulty": "dificil",
+    "priority": true,
+    "question": "Um semáforo binário pode ser usado para controlar o acesso a um recurso com capacidade unitária.",
+    "correct": "V",
+    "explanation": "Verdadeiro. O semáforo binário trabalha normalmente com os estados 0 e 1, e operações de espera/sinalização coordenam as tarefas. A correção exige utilizar essas operações na ordem certa e respeitar o protocolo de acesso ao recurso.",
+    "solution": "Verdadeiro. O semáforo binário trabalha normalmente com os estados 0 e 1, e operações de espera/sinalização coordenam as tarefas. A correção exige utilizar essas operações na ordem certa e respeitar o protocolo de acesso ao recurso.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "07 — Sincronização"
+  },
+  {
+    "id": "V026",
+    "type": "tf",
+    "topic": "ENTRADAS/SAÍDAS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "No tema «entradas/saídas», «Dispositivo de bloco» significa: Mecanismo para mover dados entre dispositivo e memória com intervenção reduzida do CPU.",
+    "correct": "F",
+    "explanation": "A afirmação é falsa: essa descrição refere-se a «DMA em E/S». «Dispositivo de bloco» significa: Dispositivo que transfere unidades endereçáveis de dados, como um disco.",
+    "solution": "A afirmação é falsa: essa descrição refere-se a «DMA em E/S». «Dispositivo de bloco» significa: Dispositivo que transfere unidades endereçáveis de dados, como um disco.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "14 — Entradas/Saídas"
+  },
+  {
+    "id": "V027",
+    "type": "tf",
+    "topic": "THREADS",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Em Sistemas Operativos, «pthread_join()» corresponde a: Função que espera pela terminação de uma thread juntável.",
+    "correct": "V",
+    "explanation": "A afirmação está correta: pthread_join() designa função que espera pela terminação de uma thread juntável.",
+    "solution": "A afirmação está correta: pthread_join() designa função que espera pela terminação de uma thread juntável.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "05 — Threads"
+  },
+  {
+    "id": "V028",
+    "type": "tf",
+    "topic": "CONCORRÊNCIA",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "No tema «concorrência», «Operação test-and-set» significa: Situação em que o resultado depende da ordem imprevisível de operações concorrentes.",
+    "correct": "F",
+    "explanation": "A afirmação é falsa: essa descrição refere-se a «Race condition». «Operação test-and-set» significa: Instrução atómica que pode ser usada na implementação de exclusão mútua.",
+    "solution": "A afirmação é falsa: essa descrição refere-se a «Race condition». «Operação test-and-set» significa: Instrução atómica que pode ser usada na implementação de exclusão mútua.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "06 — Concorrência"
+  },
+  {
+    "id": "V029",
+    "type": "tf",
+    "topic": "MEMÓRIA VIRTUAL",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Em Sistemas Operativos, «Frame» corresponde a: Bloco de dimensão fixa da memória física destinado a receber uma página.",
+    "correct": "V",
+    "explanation": "A afirmação está correta: Frame designa bloco de dimensão fixa da memória física destinado a receber uma página.",
+    "solution": "A afirmação está correta: Frame designa bloco de dimensão fixa da memória física destinado a receber uma página.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "12 — Memória Virtual"
+  },
+  {
+    "id": "V030",
+    "type": "tf",
+    "topic": "INTRODUÇÃO A C/POSIX",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "No tema «introdução a c/posix», «Compilação com gcc» significa: Tipo inteiro com sinal usado frequentemente para valores devolvidos por read e write.",
+    "correct": "F",
+    "explanation": "A afirmação é falsa: essa descrição refere-se a «ssize_t». «Compilação com gcc» significa: Processo de transformar código-fonte C num executável usando o compilador.",
+    "solution": "A afirmação é falsa: essa descrição refere-se a «ssize_t». «Compilação com gcc» significa: Processo de transformar código-fonte C num executável usando o compilador.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "05.1 — Introdução à programação em C"
+  },
+  {
+    "id": "V031",
+    "type": "tf",
+    "topic": "MEMÓRIA VIRTUAL",
+    "difficulty": "dificil",
+    "priority": true,
+    "question": "Em Sistemas Operativos, «Tabela de páginas» corresponde a: Estrutura que associa páginas virtuais a frames físicos e guarda metadados.",
+    "correct": "V",
+    "explanation": "A afirmação está correta: Tabela de páginas designa estrutura que associa páginas virtuais a frames físicos e guarda metadados.",
+    "solution": "A afirmação está correta: Tabela de páginas designa estrutura que associa páginas virtuais a frames físicos e guarda metadados.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "12 — Memória Virtual"
+  },
+  {
+    "id": "V032",
+    "type": "tf",
+    "topic": "INTRODUÇÃO A C/POSIX",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "No tema «introdução a c/posix», «Cabeçalho .h» significa: Função de saída formatada para a saída padrão.",
+    "correct": "F",
+    "explanation": "A afirmação é falsa: essa descrição refere-se a «printf()». «Cabeçalho .h» significa: Ficheiro que agrupa declarações, macros e interfaces reutilizáveis em C.",
+    "solution": "A afirmação é falsa: essa descrição refere-se a «printf()». «Cabeçalho .h» significa: Ficheiro que agrupa declarações, macros e interfaces reutilizáveis em C.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "05.1 — Introdução à programação em C"
+  },
+  {
+    "id": "V033",
+    "type": "tf",
+    "topic": "TRINCOS DE FICHEIROS",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Em Sistemas Operativos, «Ordem open-lock-read-unlock-close» corresponde a: Sequência de acesso protegido que obtém o trinco antes de ler o ficheiro.",
+    "correct": "V",
+    "explanation": "A afirmação está correta: Ordem open-lock-read-unlock-close designa sequência de acesso protegido que obtém o trinco antes de ler o ficheiro.",
+    "solution": "A afirmação está correta: Ordem open-lock-read-unlock-close designa sequência de acesso protegido que obtém o trinco antes de ler o ficheiro.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "13.1 — File Locks"
+  },
+  {
+    "id": "V034",
+    "type": "tf",
+    "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "No tema «algoritmos de gestão de memória», «Clock» significa: Desperdício possível quando um pedido é arredondado para uma potência de dois.",
+    "correct": "F",
+    "explanation": "A afirmação é falsa: essa descrição refere-se a «Fragmentação no buddy». «Clock» significa: Implementação circular de segunda oportunidade para escolher páginas a substituir.",
+    "solution": "A afirmação é falsa: essa descrição refere-se a «Fragmentação no buddy». «Clock» significa: Implementação circular de segunda oportunidade para escolher páginas a substituir.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "13 — Algoritmos de Gestão de Memória"
+  },
+  {
+    "id": "V035",
+    "type": "tf",
+    "topic": "SISTEMAS DE FICHEIROS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Em Sistemas Operativos, «Symbolic link» corresponde a: Ficheiro especial que contém um caminho para outro objeto.",
+    "correct": "V",
+    "explanation": "A afirmação está correta: Symbolic link designa ficheiro especial que contém um caminho para outro objeto.",
+    "solution": "A afirmação está correta: Symbolic link designa ficheiro especial que contém um caminho para outro objeto.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "15 — Sistemas de Ficheiros"
+  },
+  {
+    "id": "V036",
+    "type": "tf",
+    "topic": "ORGANIZAÇÃO DOS SO",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "No tema «organização dos so», «Soft real-time» significa: Separação de operações permitidas em função do modo de execução.",
+    "correct": "F",
+    "explanation": "A afirmação é falsa: essa descrição refere-se a «Proteção por privilégios». «Soft real-time» significa: Modelo em que atrasos ocasionais são toleráveis, embora indesejáveis.",
+    "solution": "A afirmação é falsa: essa descrição refere-se a «Proteção por privilégios». «Soft real-time» significa: Modelo em que atrasos ocasionais são toleráveis, embora indesejáveis.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "03 — Organização dos SO"
+  },
+  {
+    "id": "V037",
+    "type": "tf",
+    "topic": "ESCALONAMENTO",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "Em Sistemas Operativos, «Escalonamento preemptivo» corresponde a: Modelo em que o sistema pode retirar o CPU a uma tarefa executável.",
+    "correct": "V",
+    "explanation": "A afirmação está correta: Escalonamento preemptivo designa modelo em que o sistema pode retirar o CPU a uma tarefa executável.",
+    "solution": "A afirmação está correta: Escalonamento preemptivo designa modelo em que o sistema pode retirar o CPU a uma tarefa executável.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "09 — Escalonamento"
+  },
+  {
+    "id": "V038",
+    "type": "tf",
+    "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "No tema «introdução aos sistemas operativos», «Kernel» significa: Interpretador de comandos que permite ao utilizador interagir com o sistema operativo.",
+    "correct": "F",
+    "explanation": "A afirmação é falsa: essa descrição refere-se a «Shell». «Kernel» significa: Componente central do sistema operativo que executa operações privilegiadas.",
+    "solution": "A afirmação é falsa: essa descrição refere-se a «Shell». «Kernel» significa: Componente central do sistema operativo que executa operações privilegiadas.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "01 — Introdução aos Sistemas Operativos"
+  },
+  {
+    "id": "V039",
+    "type": "tf",
+    "topic": "ESCALONAMENTO",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Em Sistemas Operativos, «Aging» corresponde a: Técnica que aumenta gradualmente a prioridade de tarefas à espera para reduzir starvation.",
+    "correct": "V",
+    "explanation": "A afirmação está correta: Aging designa técnica que aumenta gradualmente a prioridade de tarefas à espera para reduzir starvation.",
+    "solution": "A afirmação está correta: Aging designa técnica que aumenta gradualmente a prioridade de tarefas à espera para reduzir starvation.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "09 — Escalonamento"
+  },
+  {
+    "id": "V040",
+    "type": "tf",
+    "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "No tema «algoritmos de gestão de memória», «Second chance» significa: Variante de first fit que retoma a procura a partir da posição anterior.",
+    "correct": "F",
+    "explanation": "A afirmação é falsa: essa descrição refere-se a «Next fit». «Second chance» significa: Variação de FIFO que consulta o bit de referência antes de expulsar uma página.",
+    "solution": "A afirmação é falsa: essa descrição refere-se a «Next fit». «Second chance» significa: Variação de FIFO que consulta o bit de referência antes de expulsar uma página.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "13 — Algoritmos de Gestão de Memória"
+  },
+  {
+    "id": "V041",
+    "type": "tf",
+    "topic": "MEMÓRIA VIRTUAL",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Em Sistemas Operativos, «Working set» corresponde a: Conjunto de páginas utilizadas recentemente por um processo numa janela temporal.",
+    "correct": "V",
+    "explanation": "A afirmação está correta: Working set designa conjunto de páginas utilizadas recentemente por um processo numa janela temporal.",
+    "solution": "A afirmação está correta: Working set designa conjunto de páginas utilizadas recentemente por um processo numa janela temporal.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "12 — Memória Virtual"
+  },
+  {
+    "id": "V042",
+    "type": "tf",
+    "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "No tema «algoritmos de gestão de memória», «Pré-paginação» significa: Possibilidade de mais frames provocarem mais falhas de página em certos algoritmos como FIFO.",
+    "correct": "F",
+    "explanation": "A afirmação é falsa: essa descrição refere-se a «Anomalia de Belady». «Pré-paginação» significa: Carregamento antecipado de páginas que se prevê virem a ser utilizadas.",
+    "solution": "A afirmação é falsa: essa descrição refere-se a «Anomalia de Belady». «Pré-paginação» significa: Carregamento antecipado de páginas que se prevê virem a ser utilizadas.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "13 — Algoritmos de Gestão de Memória"
+  },
+  {
+    "id": "V043",
+    "type": "tf",
+    "topic": "INTRODUÇÃO A C/POSIX",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "Em Sistemas Operativos, «size_t» corresponde a: Tipo inteiro sem sinal adequado à representação de dimensões de objetos.",
+    "correct": "V",
+    "explanation": "A afirmação está correta: size_t designa tipo inteiro sem sinal adequado à representação de dimensões de objetos.",
+    "solution": "A afirmação está correta: size_t designa tipo inteiro sem sinal adequado à representação de dimensões de objetos.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "05.1 — Introdução à programação em C"
+  },
+  {
+    "id": "V044",
+    "type": "tf",
+    "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "No tema «introdução aos sistemas operativos», «Time sharing» significa: Capacidade de manter o funcionamento correto apesar de erros ou falhas.",
+    "correct": "F",
+    "explanation": "A afirmação é falsa: essa descrição refere-se a «Fiabilidade do SO». «Time sharing» significa: Distribuição do tempo de CPU entre várias tarefas para permitir uso interativo.",
+    "solution": "A afirmação é falsa: essa descrição refere-se a «Fiabilidade do SO». «Time sharing» significa: Distribuição do tempo de CPU entre várias tarefas para permitir uso interativo.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "01 — Introdução aos Sistemas Operativos"
+  },
+  {
+    "id": "V045",
+    "type": "tf",
+    "topic": "ESCALONAMENTO",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Em Sistemas Operativos, «Round Robin» corresponde a: Algoritmo que atribui um quantum de CPU e roda pelos processos prontos.",
+    "correct": "V",
+    "explanation": "A afirmação está correta: Round Robin designa algoritmo que atribui um quantum de CPU e roda pelos processos prontos.",
+    "solution": "A afirmação está correta: Round Robin designa algoritmo que atribui um quantum de CPU e roda pelos processos prontos.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "09 — Escalonamento"
+  },
+  {
+    "id": "V046",
+    "type": "tf",
+    "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
+    "difficulty": "dificil",
+    "priority": true,
+    "question": "No tema «introdução aos sistemas operativos», «Modo utilizador» significa: Representação lógica uniforme que oculta detalhes físicos dos dispositivos.",
+    "correct": "F",
+    "explanation": "A afirmação é falsa: essa descrição refere-se a «Abstração de hardware». «Modo utilizador» significa: Modo de execução com privilégios limitados para as aplicações.",
+    "solution": "A afirmação é falsa: essa descrição refere-se a «Abstração de hardware». «Modo utilizador» significa: Modo de execução com privilégios limitados para as aplicações.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "01 — Introdução aos Sistemas Operativos"
+  },
+  {
+    "id": "V047",
+    "type": "tf",
+    "topic": "MONITORES",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Em Sistemas Operativos, «Mesa dos filósofos» corresponde a: Problema clássico de sincronização que ilustra bloqueios na obtenção de recursos.",
+    "correct": "V",
+    "explanation": "A afirmação está correta: Mesa dos filósofos designa problema clássico de sincronização que ilustra bloqueios na obtenção de recursos.",
+    "solution": "A afirmação está correta: Mesa dos filósofos designa problema clássico de sincronização que ilustra bloqueios na obtenção de recursos.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "08 — Monitores"
+  },
+  {
+    "id": "V048",
+    "type": "tf",
+    "topic": "MEMÓRIA VIRTUAL",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "No tema «memória virtual», «MMU» significa: Estrutura que associa páginas virtuais a frames físicos e guarda metadados.",
+    "correct": "F",
+    "explanation": "A afirmação é falsa: essa descrição refere-se a «Tabela de páginas». «MMU» significa: Unidade de hardware que traduz endereços virtuais em endereços físicos.",
+    "solution": "A afirmação é falsa: essa descrição refere-se a «Tabela de páginas». «MMU» significa: Unidade de hardware que traduz endereços virtuais em endereços físicos.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "12 — Memória Virtual"
+  },
+  {
+    "id": "V049",
+    "type": "tf",
+    "topic": "MONITORES",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "Em Sistemas Operativos, «Monitor Java» corresponde a: Construção associada a synchronized e aos mecanismos wait/notify.",
+    "correct": "V",
+    "explanation": "A afirmação está correta: Monitor Java designa construção associada a synchronized e aos mecanismos wait/notify.",
+    "solution": "A afirmação está correta: Monitor Java designa construção associada a synchronized e aos mecanismos wait/notify.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "08 — Monitores"
+  },
+  {
+    "id": "V050",
+    "type": "tf",
+    "topic": "SISTEMAS DE FICHEIROS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "No tema «sistemas de ficheiros», «Hard link» significa: Chamada que tenta ler bytes de um descritor para um buffer de memória.",
+    "correct": "F",
+    "explanation": "A afirmação é falsa: essa descrição refere-se a «read()». «Hard link» significa: Outra entrada de diretoria que referencia o mesmo inode de um ficheiro.",
+    "solution": "A afirmação é falsa: essa descrição refere-se a «read()». «Hard link» significa: Outra entrada de diretoria que referencia o mesmo inode de um ficheiro.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "15 — Sistemas de Ficheiros"
+  },
+  {
+    "id": "V051",
+    "type": "tf",
+    "topic": "ENTRADAS/SAÍDAS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Em Sistemas Operativos, «Buffer» corresponde a: Área temporária usada para absorver diferenças de ritmo entre produtor e consumidor de dados.",
+    "correct": "V",
+    "explanation": "A afirmação está correta: Buffer designa área temporária usada para absorver diferenças de ritmo entre produtor e consumidor de dados.",
+    "solution": "A afirmação está correta: Buffer designa área temporária usada para absorver diferenças de ritmo entre produtor e consumidor de dados.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "14 — Entradas/Saídas"
+  },
+  {
+    "id": "V052",
+    "type": "tf",
+    "topic": "ENTRADAS/SAÍDAS",
+    "difficulty": "dificil",
+    "priority": true,
+    "question": "No tema «entradas/saídas», «Device driver de E/S» significa: Evento que informa o sistema de uma mudança de estado de um periférico.",
+    "correct": "F",
+    "explanation": "A afirmação é falsa: essa descrição refere-se a «Interrupção de E/S». «Device driver de E/S» significa: Camada de software que apresenta operações uniformes sobre um controlador.",
+    "solution": "A afirmação é falsa: essa descrição refere-se a «Interrupção de E/S». «Device driver de E/S» significa: Camada de software que apresenta operações uniformes sobre um controlador.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "14 — Entradas/Saídas"
+  },
+  {
+    "id": "V053",
+    "type": "tf",
+    "topic": "ESCALONAMENTO",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Em Sistemas Operativos, «Escalonamento não preemptivo» corresponde a: Modelo em que a tarefa mantém o CPU até terminar ou bloquear voluntariamente.",
+    "correct": "V",
+    "explanation": "A afirmação está correta: Escalonamento não preemptivo designa modelo em que a tarefa mantém o CPU até terminar ou bloquear voluntariamente.",
+    "solution": "A afirmação está correta: Escalonamento não preemptivo designa modelo em que a tarefa mantém o CPU até terminar ou bloquear voluntariamente.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "09 — Escalonamento"
+  },
+  {
+    "id": "V054",
+    "type": "tf",
+    "topic": "THREADS",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "No tema «threads», «pthread_exit()» significa: Thread gerida em espaço de utilizador, sem necessariamente ter escalonamento individual pelo núcleo.",
+    "correct": "F",
+    "explanation": "A afirmação é falsa: essa descrição refere-se a «User thread». «pthread_exit()» significa: Função que termina a thread que a invoca.",
+    "solution": "A afirmação é falsa: essa descrição refere-se a «User thread». «pthread_exit()» significa: Função que termina a thread que a invoca.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "05 — Threads"
+  },
+  {
+    "id": "V055",
+    "type": "tf",
+    "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "Em Sistemas Operativos, «Best fit» corresponde a: Algoritmo que procura o menor bloco livre onde o pedido caiba.",
+    "correct": "V",
+    "explanation": "A afirmação está correta: Best fit designa algoritmo que procura o menor bloco livre onde o pedido caiba.",
+    "solution": "A afirmação está correta: Best fit designa algoritmo que procura o menor bloco livre onde o pedido caiba.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "11 — Introdução à Gestão de Memória"
+  },
+  {
+    "id": "V056",
+    "type": "tf",
+    "topic": "SISTEMAS DE FICHEIROS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "No tema «sistemas de ficheiros», «Caminho relativo» significa: Chamada que abre um ficheiro e devolve um descritor ou um erro.",
+    "correct": "F",
+    "explanation": "A afirmação é falsa: essa descrição refere-se a «open()». «Caminho relativo» significa: Identificação de ficheiro interpretada a partir da diretoria de trabalho atual.",
+    "solution": "A afirmação é falsa: essa descrição refere-se a «open()». «Caminho relativo» significa: Identificação de ficheiro interpretada a partir da diretoria de trabalho atual.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "15 — Sistemas de Ficheiros"
+  },
+  {
+    "id": "V057",
+    "type": "tf",
+    "topic": "PROCESSOS UNIX/LINUX",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Em Sistemas Operativos, «getppid()» corresponde a: Função que devolve o identificador do processo pai.",
+    "correct": "V",
+    "explanation": "A afirmação está correta: getppid() designa função que devolve o identificador do processo pai.",
+    "solution": "A afirmação está correta: getppid() designa função que devolve o identificador do processo pai.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "10 — Gestão de Processos Unix/Linux"
+  },
+  {
+    "id": "V058",
+    "type": "tf",
+    "topic": "PROCESSOS UNIX/LINUX",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "No tema «processos unix/linux», «Copy-on-write no fork» significa: Operação do pai que espera por uma alteração do estado de um filho e recolhe a sua terminação.",
+    "correct": "F",
+    "explanation": "A afirmação é falsa: essa descrição refere-se a «wait()». «Copy-on-write no fork» significa: Técnica que adia a cópia de páginas partilhadas até uma escrita.",
+    "solution": "A afirmação é falsa: essa descrição refere-se a «wait()». «Copy-on-write no fork» significa: Técnica que adia a cópia de páginas partilhadas até uma escrita.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "10 — Gestão de Processos Unix/Linux"
+  },
+  {
+    "id": "V059",
+    "type": "tf",
+    "topic": "ENTRADAS/SAÍDAS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Em Sistemas Operativos, «Interrupção de E/S» corresponde a: Evento que informa o sistema de uma mudança de estado de um periférico.",
+    "correct": "V",
+    "explanation": "A afirmação está correta: Interrupção de E/S designa evento que informa o sistema de uma mudança de estado de um periférico.",
+    "solution": "A afirmação está correta: Interrupção de E/S designa evento que informa o sistema de uma mudança de estado de um periférico.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "14 — Entradas/Saídas"
+  },
+  {
+    "id": "V060",
+    "type": "tf",
+    "topic": "SISTEMA COMPUTACIONAL",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "No tema «sistema computacional», «Cache L1» significa: Notificação originada por um dispositivo ou controlador para chamar a atenção do CPU.",
+    "correct": "F",
+    "explanation": "A afirmação é falsa: essa descrição refere-se a «Interrupção de hardware». «Cache L1» significa: Nível de cache normalmente mais próximo do núcleo e com acesso mais rápido.",
+    "solution": "A afirmação é falsa: essa descrição refere-se a «Interrupção de hardware». «Cache L1» significa: Nível de cache normalmente mais próximo do núcleo e com acesso mais rápido.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "02 — Sistema Computacional"
+  },
+  {
+    "id": "V061",
+    "type": "tf",
+    "topic": "ORGANIZAÇÃO DOS SO",
+    "difficulty": "dificil",
+    "priority": true,
+    "question": "Em Sistemas Operativos, «Hard real-time» corresponde a: Modelo em que falhar um prazo temporal constitui falha do sistema.",
+    "correct": "V",
+    "explanation": "A afirmação está correta: Hard real-time designa modelo em que falhar um prazo temporal constitui falha do sistema.",
+    "solution": "A afirmação está correta: Hard real-time designa modelo em que falhar um prazo temporal constitui falha do sistema.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "03 — Organização dos SO"
+  },
+  {
+    "id": "V062",
+    "type": "tf",
+    "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "No tema «introdução à gestão de memória», «Partição fixa» significa: Transferência de processos ou regiões entre a memória principal e o armazenamento secundário.",
+    "correct": "F",
+    "explanation": "A afirmação é falsa: essa descrição refere-se a «Swapping». «Partição fixa» significa: Divisão da memória em regiões de dimensão previamente determinada.",
+    "solution": "A afirmação é falsa: essa descrição refere-se a «Swapping». «Partição fixa» significa: Divisão da memória em regiões de dimensão previamente determinada.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "11 — Introdução à Gestão de Memória"
+  },
+  {
+    "id": "V063",
+    "type": "tf",
+    "topic": "SISTEMA COMPUTACIONAL",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Em Sistemas Operativos, «Memória não volátil» corresponde a: Armazenamento que conserva os dados mesmo depois de deixar de receber energia.",
+    "correct": "V",
+    "explanation": "A afirmação está correta: Memória não volátil designa armazenamento que conserva os dados mesmo depois de deixar de receber energia.",
+    "solution": "A afirmação está correta: Memória não volátil designa armazenamento que conserva os dados mesmo depois de deixar de receber energia.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "02 — Sistema Computacional"
+  },
+  {
+    "id": "V064",
+    "type": "tf",
+    "topic": "THREADS",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "No tema «threads», «Contexto de thread» significa: Função que espera pela terminação de uma thread juntável.",
+    "correct": "F",
+    "explanation": "A afirmação é falsa: essa descrição refere-se a «pthread_join()». «Contexto de thread» significa: Estado privado que inclui registos, contador de programa e pilha.",
+    "solution": "A afirmação é falsa: essa descrição refere-se a «pthread_join()». «Contexto de thread» significa: Estado privado que inclui registos, contador de programa e pilha.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "05 — Threads"
+  },
+  {
+    "id": "V065",
+    "type": "tf",
+    "topic": "TRINCOS DE FICHEIROS",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Em Sistemas Operativos, «Descritor herdado após fork» corresponde a: Descritor que no filho referencia a mesma descrição de ficheiro aberta herdada do pai.",
+    "correct": "V",
+    "explanation": "A afirmação está correta: Descritor herdado após fork designa descritor que no filho referencia a mesma descrição de ficheiro aberta herdada do pai.",
+    "solution": "A afirmação está correta: Descritor herdado após fork designa descritor que no filho referencia a mesma descrição de ficheiro aberta herdada do pai.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "13.1 — File Locks"
+  },
+  {
+    "id": "V066",
+    "type": "tf",
+    "topic": "INTRODUÇÃO A C/POSIX",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "No tema «introdução a c/posix», «-Wall -Wextra» significa: Tipo inteiro sem sinal adequado à representação de dimensões de objetos.",
+    "correct": "F",
+    "explanation": "A afirmação é falsa: essa descrição refere-se a «size_t». «-Wall -Wextra» significa: Opções do compilador que ativam avisos úteis sobre possíveis problemas no código.",
+    "solution": "A afirmação é falsa: essa descrição refere-se a «size_t». «-Wall -Wextra» significa: Opções do compilador que ativam avisos úteis sobre possíveis problemas no código.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "05.1 — Introdução à programação em C"
+  },
+  {
+    "id": "V067",
+    "type": "tf",
+    "topic": "SISTEMA COMPUTACIONAL",
+    "difficulty": "dificil",
+    "priority": true,
+    "question": "Em Sistemas Operativos, «Localidade temporal» corresponde a: Tendência para voltar a aceder a dados utilizados recentemente.",
+    "correct": "V",
+    "explanation": "A afirmação está correta: Localidade temporal designa tendência para voltar a aceder a dados utilizados recentemente.",
+    "solution": "A afirmação está correta: Localidade temporal designa tendência para voltar a aceder a dados utilizados recentemente.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "02 — Sistema Computacional"
+  },
+  {
+    "id": "V068",
+    "type": "tf",
+    "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "No tema «algoritmos de gestão de memória», «Buddy system» significa: Substituição que escolhe páginas pertencentes ao mesmo processo.",
+    "correct": "F",
+    "explanation": "A afirmação é falsa: essa descrição refere-se a «Page replacement local». «Buddy system» significa: Alocador que divide e junta blocos em potências de dois.",
+    "solution": "A afirmação é falsa: essa descrição refere-se a «Page replacement local». «Buddy system» significa: Alocador que divide e junta blocos em potências de dois.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "13 — Algoritmos de Gestão de Memória"
+  },
+  {
+    "id": "V069",
+    "type": "tf",
+    "topic": "CONCORRÊNCIA",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Em Sistemas Operativos, «Exclusão mútua» corresponde a: Propriedade que impede entradas simultâneas incompatíveis numa secção crítica.",
+    "correct": "V",
+    "explanation": "A afirmação está correta: Exclusão mútua designa propriedade que impede entradas simultâneas incompatíveis numa secção crítica.",
+    "solution": "A afirmação está correta: Exclusão mútua designa propriedade que impede entradas simultâneas incompatíveis numa secção crítica.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "06 — Concorrência"
+  },
+  {
+    "id": "V070",
+    "type": "tf",
+    "topic": "SISTEMAS DE FICHEIROS",
+    "difficulty": "dificil",
+    "priority": true,
+    "question": "No tema «sistemas de ficheiros», «Journaling» significa: Identificação de ficheiro a partir da raiz do sistema de ficheiros.",
+    "correct": "F",
+    "explanation": "A afirmação é falsa: essa descrição refere-se a «Caminho absoluto». «Journaling» significa: Registo de alterações destinado a facilitar a recuperação de consistência após falhas.",
+    "solution": "A afirmação é falsa: essa descrição refere-se a «Caminho absoluto». «Journaling» significa: Registo de alterações destinado a facilitar a recuperação de consistência após falhas.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "15 — Sistemas de Ficheiros"
+  },
+  {
+    "id": "V071",
+    "type": "tf",
+    "topic": "SISTEMA COMPUTACIONAL",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Em Sistemas Operativos, «Program counter» corresponde a: Registo que identifica a próxima instrução a executar.",
+    "correct": "V",
+    "explanation": "A afirmação está correta: Program counter designa registo que identifica a próxima instrução a executar.",
+    "solution": "A afirmação está correta: Program counter designa registo que identifica a próxima instrução a executar.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "02 — Sistema Computacional"
+  },
+  {
+    "id": "V072",
+    "type": "tf",
+    "topic": "MONITORES",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "No tema «monitores», «Reverificar condição após wait» significa: Variante em que a tarefa acordada compete novamente pelo monitor antes de continuar.",
+    "correct": "F",
+    "explanation": "A afirmação é falsa: essa descrição refere-se a «Semântica Mesa». «Reverificar condição após wait» significa: Prática necessária porque a condição pode ter mudado quando a tarefa retoma.",
+    "solution": "A afirmação é falsa: essa descrição refere-se a «Semântica Mesa». «Reverificar condição após wait» significa: Prática necessária porque a condição pode ter mudado quando a tarefa retoma.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "08 — Monitores"
+  },
+  {
+    "id": "V073",
+    "type": "tf",
+    "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "Em Sistemas Operativos, «Proteção de memória» corresponde a: Mecanismo que impede acessos não autorizados a regiões de outros processos.",
+    "correct": "V",
+    "explanation": "A afirmação está correta: Proteção de memória designa mecanismo que impede acessos não autorizados a regiões de outros processos.",
+    "solution": "A afirmação está correta: Proteção de memória designa mecanismo que impede acessos não autorizados a regiões de outros processos.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "11 — Introdução à Gestão de Memória"
+  },
+  {
+    "id": "V074",
+    "type": "tf",
+    "topic": "SINCRONIZAÇÃO",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "No tema «sincronização», «Leitores-escritores» significa: Objeto de sincronização com contador e operações atómicas de espera e sinalização.",
+    "correct": "F",
+    "explanation": "A afirmação é falsa: essa descrição refere-se a «Semáforo». «Leitores-escritores» significa: Problema de coordenação entre leituras simultâneas e modificações exclusivas.",
+    "solution": "A afirmação é falsa: essa descrição refere-se a «Semáforo». «Leitores-escritores» significa: Problema de coordenação entre leituras simultâneas e modificações exclusivas.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "07 — Sincronização"
+  },
+  {
+    "id": "V075",
+    "type": "tf",
+    "topic": "SINCRONIZAÇÃO",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Em Sistemas Operativos, «Produtor-consumidor» corresponde a: Problema de sincronização entre quem acrescenta dados a um buffer e quem os retira.",
+    "correct": "V",
+    "explanation": "A afirmação está correta: Produtor-consumidor designa problema de sincronização entre quem acrescenta dados a um buffer e quem os retira.",
+    "solution": "A afirmação está correta: Produtor-consumidor designa problema de sincronização entre quem acrescenta dados a um buffer e quem os retira.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "07 — Sincronização"
+  },
+  {
+    "id": "V076",
+    "type": "tf",
+    "topic": "SINCRONIZAÇÃO",
+    "difficulty": "dificil",
+    "priority": true,
+    "question": "No tema «sincronização», «Mutex» significa: Problema de coordenação entre leituras simultâneas e modificações exclusivas.",
+    "correct": "F",
+    "explanation": "A afirmação é falsa: essa descrição refere-se a «Leitores-escritores». «Mutex» significa: Mecanismo de exclusão mútua para proteger uma região crítica.",
+    "solution": "A afirmação é falsa: essa descrição refere-se a «Leitores-escritores». «Mutex» significa: Mecanismo de exclusão mútua para proteger uma região crítica.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "07 — Sincronização"
+  },
+  {
+    "id": "V077",
+    "type": "tf",
+    "topic": "ORGANIZAÇÃO DOS SO",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Em Sistemas Operativos, «Hipervisor» corresponde a: Software responsável por criar e gerir máquinas virtuais.",
+    "correct": "V",
+    "explanation": "A afirmação está correta: Hipervisor designa software responsável por criar e gerir máquinas virtuais.",
+    "solution": "A afirmação está correta: Hipervisor designa software responsável por criar e gerir máquinas virtuais.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "03 — Organização dos SO"
+  },
+  {
+    "id": "V078",
+    "type": "tf",
+    "topic": "SINCRONIZAÇÃO",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "No tema «sincronização», «Semáforo contador» significa: Problema de sincronização entre quem acrescenta dados a um buffer e quem os retira.",
+    "correct": "F",
+    "explanation": "A afirmação é falsa: essa descrição refere-se a «Produtor-consumidor». «Semáforo contador» significa: Semáforo que permite representar várias unidades disponíveis de um recurso.",
+    "solution": "A afirmação é falsa: essa descrição refere-se a «Produtor-consumidor». «Semáforo contador» significa: Semáforo que permite representar várias unidades disponíveis de um recurso.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "07 — Sincronização"
+  },
+  {
+    "id": "V079",
+    "type": "tf",
+    "topic": "ESCALONAMENTO",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "Em Sistemas Operativos, «Tempo de resposta» corresponde a: Intervalo entre a chegada de um pedido e o primeiro atendimento da CPU.",
+    "correct": "V",
+    "explanation": "A afirmação está correta: Tempo de resposta designa intervalo entre a chegada de um pedido e o primeiro atendimento da CPU.",
+    "solution": "A afirmação está correta: Tempo de resposta designa intervalo entre a chegada de um pedido e o primeiro atendimento da CPU.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "09 — Escalonamento"
+  },
+  {
+    "id": "V080",
+    "type": "tf",
+    "topic": "SINCRONIZAÇÃO",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "No tema «sincronização», «Inicialização de semáforo a zero» significa: Semáforo cujo estado útil se limita habitualmente a zero ou um.",
+    "correct": "F",
+    "explanation": "A afirmação é falsa: essa descrição refere-se a «Semáforo binário». «Inicialização de semáforo a zero» significa: Configuração útil para sinalização quando uma tarefa deve esperar por um evento futuro.",
+    "solution": "A afirmação é falsa: essa descrição refere-se a «Semáforo binário». «Inicialização de semáforo a zero» significa: Configuração útil para sinalização quando uma tarefa deve esperar por um evento futuro.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "07 — Sincronização"
+  },
+  {
+    "id": "V081",
+    "type": "tf",
+    "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Em Sistemas Operativos, «Modo núcleo» corresponde a: Modo em que se podem executar instruções privilegiadas e controlar o hardware.",
+    "correct": "V",
+    "explanation": "A afirmação está correta: Modo núcleo designa modo em que se podem executar instruções privilegiadas e controlar o hardware.",
+    "solution": "A afirmação está correta: Modo núcleo designa modo em que se podem executar instruções privilegiadas e controlar o hardware.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "01 — Introdução aos Sistemas Operativos"
+  },
+  {
+    "id": "V082",
+    "type": "tf",
+    "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "No tema «algoritmos de gestão de memória», «FIFO de páginas» significa: Variação de FIFO que consulta o bit de referência antes de expulsar uma página.",
+    "correct": "F",
+    "explanation": "A afirmação é falsa: essa descrição refere-se a «Second chance». «FIFO de páginas» significa: Algoritmo que substitui a página há mais tempo residente segundo a fila de chegada.",
+    "solution": "A afirmação é falsa: essa descrição refere-se a «Second chance». «FIFO de páginas» significa: Algoritmo que substitui a página há mais tempo residente segundo a fila de chegada.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "13 — Algoritmos de Gestão de Memória"
+  },
+  {
+    "id": "V083",
+    "type": "tf",
+    "topic": "CONCORRÊNCIA",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Em Sistemas Operativos, «Troca de mensagens» corresponde a: Modelo de comunicação em que os participantes enviam e recebem mensagens.",
+    "correct": "V",
+    "explanation": "A afirmação está correta: Troca de mensagens designa modelo de comunicação em que os participantes enviam e recebem mensagens.",
+    "solution": "A afirmação está correta: Troca de mensagens designa modelo de comunicação em que os participantes enviam e recebem mensagens.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "06 — Concorrência"
+  },
+  {
+    "id": "V084",
+    "type": "tf",
+    "topic": "ENTRADAS/SAÍDAS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "No tema «entradas/saídas», «Spooling» significa: Técnica de acesso aos registos do dispositivo através do espaço de endereços de memória.",
+    "correct": "F",
+    "explanation": "A afirmação é falsa: essa descrição refere-se a «Memory-mapped I/O». «Spooling» significa: Colocação de trabalhos numa fila para processamento posterior por um dispositivo.",
+    "solution": "A afirmação é falsa: essa descrição refere-se a «Memory-mapped I/O». «Spooling» significa: Colocação de trabalhos numa fila para processamento posterior por um dispositivo.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "14 — Entradas/Saídas"
+  },
+  {
+    "id": "V085",
+    "type": "tf",
+    "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "Em Sistemas Operativos, «Next fit» corresponde a: Variante de first fit que retoma a procura a partir da posição anterior.",
+    "correct": "V",
+    "explanation": "A afirmação está correta: Next fit designa variante de first fit que retoma a procura a partir da posição anterior.",
+    "solution": "A afirmação está correta: Next fit designa variante de first fit que retoma a procura a partir da posição anterior.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "13 — Algoritmos de Gestão de Memória"
+  },
+  {
+    "id": "V086",
+    "type": "tf",
+    "topic": "CONCORRÊNCIA",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "No tema «concorrência», «Memória partilhada» significa: Propriedade que impede entradas simultâneas incompatíveis numa secção crítica.",
+    "correct": "F",
+    "explanation": "A afirmação é falsa: essa descrição refere-se a «Exclusão mútua». «Memória partilhada» significa: Região acessível por mais de um processo para comunicação de dados.",
+    "solution": "A afirmação é falsa: essa descrição refere-se a «Exclusão mútua». «Memória partilhada» significa: Região acessível por mais de um processo para comunicação de dados.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "06 — Concorrência"
+  },
+  {
+    "id": "V087",
+    "type": "tf",
+    "topic": "ESCALONAMENTO",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Em Sistemas Operativos, «Tempo de espera» corresponde a: Tempo total em que um processo permanece pronto sem executar.",
+    "correct": "V",
+    "explanation": "A afirmação está correta: Tempo de espera designa tempo total em que um processo permanece pronto sem executar.",
+    "solution": "A afirmação está correta: Tempo de espera designa tempo total em que um processo permanece pronto sem executar.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "09 — Escalonamento"
+  },
+  {
+    "id": "V088",
+    "type": "tf",
+    "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
+    "difficulty": "dificil",
+    "priority": true,
+    "question": "No tema «introdução aos sistemas operativos», «Shell» significa: Evento que desvia o fluxo de execução para uma rotina de tratamento apropriada.",
+    "correct": "F",
+    "explanation": "A afirmação é falsa: essa descrição refere-se a «Interrupção». «Shell» significa: Interpretador de comandos que permite ao utilizador interagir com o sistema operativo.",
+    "solution": "A afirmação é falsa: essa descrição refere-se a «Interrupção». «Shell» significa: Interpretador de comandos que permite ao utilizador interagir com o sistema operativo.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "01 — Introdução aos Sistemas Operativos"
+  },
+  {
+    "id": "V089",
+    "type": "tf",
+    "topic": "SINCRONIZAÇÃO",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Em Sistemas Operativos, «Espera circular» corresponde a: Condição de deadlock em que tarefas formam um ciclo de dependências por recursos.",
+    "correct": "V",
+    "explanation": "A afirmação está correta: Espera circular designa condição de deadlock em que tarefas formam um ciclo de dependências por recursos.",
+    "solution": "A afirmação está correta: Espera circular designa condição de deadlock em que tarefas formam um ciclo de dependências por recursos.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "07 — Sincronização"
+  },
+  {
+    "id": "V090",
+    "type": "tf",
+    "topic": "INTRODUÇÃO A C/POSIX",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "No tema «introdução a c/posix», «ssize_t» significa: Número de argumentos recebidos por main, incluindo o nome do programa.",
+    "correct": "F",
+    "explanation": "A afirmação é falsa: essa descrição refere-se a «argc». «ssize_t» significa: Tipo inteiro com sinal usado frequentemente para valores devolvidos por read e write.",
+    "solution": "A afirmação é falsa: essa descrição refere-se a «argc». «ssize_t» significa: Tipo inteiro com sinal usado frequentemente para valores devolvidos por read e write.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "05.1 — Introdução à programação em C"
+  },
+  {
+    "id": "V091",
+    "type": "tf",
+    "topic": "SISTEMA COMPUTACIONAL",
+    "difficulty": "dificil",
+    "priority": true,
+    "question": "Em Sistemas Operativos, «Localidade espacial» corresponde a: Tendência para aceder a endereços próximos dos utilizados recentemente.",
+    "correct": "V",
+    "explanation": "A afirmação está correta: Localidade espacial designa tendência para aceder a endereços próximos dos utilizados recentemente.",
+    "solution": "A afirmação está correta: Localidade espacial designa tendência para aceder a endereços próximos dos utilizados recentemente.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "02 — Sistema Computacional"
+  },
+  {
+    "id": "V092",
+    "type": "tf",
+    "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "No tema «introdução à gestão de memória», «Partição variável» significa: Algoritmo que coloca um pedido no primeiro bloco livre suficientemente grande.",
+    "correct": "F",
+    "explanation": "A afirmação é falsa: essa descrição refere-se a «First fit». «Partição variável» significa: Divisão da memória em regiões adaptadas ao tamanho dos pedidos.",
+    "solution": "A afirmação é falsa: essa descrição refere-se a «First fit». «Partição variável» significa: Divisão da memória em regiões adaptadas ao tamanho dos pedidos.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "11 — Introdução à Gestão de Memória"
+  },
+  {
+    "id": "V093",
+    "type": "tf",
+    "topic": "SISTEMA COMPUTACIONAL",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Em Sistemas Operativos, «Controlador de dispositivo» corresponde a: Hardware que comanda um periférico e fornece uma interface ao computador.",
+    "correct": "V",
+    "explanation": "A afirmação está correta: Controlador de dispositivo designa hardware que comanda um periférico e fornece uma interface ao computador.",
+    "solution": "A afirmação está correta: Controlador de dispositivo designa hardware que comanda um periférico e fornece uma interface ao computador.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "02 — Sistema Computacional"
+  },
+  {
+    "id": "V094",
+    "type": "tf",
+    "topic": "PROCESSOS UNIX/LINUX",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "No tema «processos unix/linux», «waitpid()» significa: Sinal cuja ação é terminar o processo e que não pode ser intercetado ou ignorado.",
+    "correct": "F",
+    "explanation": "A afirmação é falsa: essa descrição refere-se a «SIGKILL». «waitpid()» significa: Operação que permite esperar por um processo filho específico e recolher o estado.",
+    "solution": "A afirmação é falsa: essa descrição refere-se a «SIGKILL». «waitpid()» significa: Operação que permite esperar por um processo filho específico e recolher o estado.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "10 — Gestão de Processos Unix/Linux"
+  },
+  {
+    "id": "V095",
+    "type": "tf",
+    "topic": "PROCESSOS UNIX/LINUX",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Em Sistemas Operativos, «execve()» corresponde a: Chamada que substitui a imagem do processo atual por um novo programa.",
+    "correct": "V",
+    "explanation": "A afirmação está correta: execve() designa chamada que substitui a imagem do processo atual por um novo programa.",
+    "solution": "A afirmação está correta: execve() designa chamada que substitui a imagem do processo atual por um novo programa.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "10 — Gestão de Processos Unix/Linux"
+  },
+  {
+    "id": "V096",
+    "type": "tf",
+    "topic": "SISTEMAS DE FICHEIROS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "No tema «sistemas de ficheiros», «Caminho absoluto» significa: Número usado por um processo para referenciar a sua entrada de ficheiro aberta.",
+    "correct": "F",
+    "explanation": "A afirmação é falsa: essa descrição refere-se a «Descritor de ficheiro aberto». «Caminho absoluto» significa: Identificação de ficheiro a partir da raiz do sistema de ficheiros.",
+    "solution": "A afirmação é falsa: essa descrição refere-se a «Descritor de ficheiro aberto». «Caminho absoluto» significa: Identificação de ficheiro a partir da raiz do sistema de ficheiros.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "15 — Sistemas de Ficheiros"
+  },
+  {
+    "id": "V097",
+    "type": "tf",
+    "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "Em Sistemas Operativos, «Memória principal» corresponde a: RAM na qual residem as instruções e os dados em utilização.",
+    "correct": "V",
+    "explanation": "A afirmação está correta: Memória principal designa rAM na qual residem as instruções e os dados em utilização.",
+    "solution": "A afirmação está correta: Memória principal designa rAM na qual residem as instruções e os dados em utilização.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "11 — Introdução à Gestão de Memória"
+  },
+  {
+    "id": "V098",
+    "type": "tf",
+    "topic": "ENTRADAS/SAÍDAS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "No tema «entradas/saídas», «E/S síncrona» significa: Quantidade de dados transferidos por unidade de tempo.",
+    "correct": "F",
+    "explanation": "A afirmação é falsa: essa descrição refere-se a «Throughput de E/S». «E/S síncrona» significa: Operação em que a execução aguarda a conclusão antes de prosseguir no ponto de chamada.",
+    "solution": "A afirmação é falsa: essa descrição refere-se a «Throughput de E/S». «E/S síncrona» significa: Operação em que a execução aguarda a conclusão antes de prosseguir no ponto de chamada.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "14 — Entradas/Saídas"
+  },
+  {
+    "id": "V099",
+    "type": "tf",
+    "topic": "PROCESSOS UNIX/LINUX",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Em Sistemas Operativos, «Órfão» corresponde a: Processo cujo pai terminou antes dele, ficando sujeito a adoção por outro processo.",
+    "correct": "V",
+    "explanation": "A afirmação está correta: Órfão designa processo cujo pai terminou antes dele, ficando sujeito a adoção por outro processo.",
+    "solution": "A afirmação está correta: Órfão designa processo cujo pai terminou antes dele, ficando sujeito a adoção por outro processo.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "10 — Gestão de Processos Unix/Linux"
+  },
+  {
+    "id": "V100",
+    "type": "tf",
+    "topic": "CONCORRÊNCIA",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "No tema «concorrência», «IPC» significa: Trecho de código que manipula recursos partilhados e requer coordenação.",
+    "correct": "F",
+    "explanation": "A afirmação é falsa: essa descrição refere-se a «Secção crítica». «IPC» significa: Mecanismos que permitem aos processos trocar dados e coordenar ações.",
+    "solution": "A afirmação é falsa: essa descrição refere-se a «Secção crítica». «IPC» significa: Mecanismos que permitem aos processos trocar dados e coordenar ações.",
+    "rubric": "A escolha V/F correta vale metade; para a cotação completa, justificar a definição ou identificar o erro e corrigi-lo.",
+    "source": "06 — Concorrência"
+  },
+  {
+    "id": "D001",
+    "type": "open",
+    "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
+    "difficulty": "dificil",
+    "priority": true,
+    "question": "Distingue modo utilizador de modo núcleo e explica a vantagem desta separação.",
+    "solution": "No modo utilizador, aplicações executam com privilégios limitados; no modo núcleo, o SO pode realizar instruções privilegiadas. A separação protege o hardware e os recursos contra acessos indevidos.",
+    "rubric": "Identificar os dois modos e justificar a proteção.",
+    "source": "01 — Introdução aos Sistemas Operativos"
+  },
+  {
+    "id": "D002",
+    "type": "open",
+    "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Explica por que motivo as chamadas ao sistema são necessárias mesmo quando existe uma biblioteca de funções.",
+    "solution": "As aplicações não podem executar diretamente operações privilegiadas. Uma biblioteca pode expor uma API, mas o pedido ao núcleo é feito através de uma chamada ao sistema, sob controlo de permissões e argumentos.",
+    "rubric": "Distinguir API de system call e referir proteção.",
+    "source": "01 — Introdução aos Sistemas Operativos"
+  },
+  {
+    "id": "D003",
+    "type": "open",
+    "topic": "INTRODUÇÃO AOS SISTEMAS OPERATIVOS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Explica a diferença entre multiprogramação e time sharing.",
+    "solution": "A multiprogramação mantém vários programas disponíveis para ocupar o CPU quando um fica bloqueado. O time sharing reparte o tempo do CPU por tarefas, promovendo interatividade e resposta rápida.",
+    "rubric": "Definir ambos e explicitar a finalidade.",
+    "source": "01 — Introdução aos Sistemas Operativos"
+  },
+  {
+    "id": "D004",
+    "type": "open",
+    "topic": "SISTEMA COMPUTACIONAL",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Compara polling e interrupções na comunicação com um periférico.",
+    "solution": "No polling o CPU consulta repetidamente o estado do dispositivo; com interrupções o controlador avisa quando ocorre um evento. Polling pode ser eficiente para esperas muito curtas; interrupções evitam consultas contínuas.",
+    "rubric": "Definições, diferença e pelo menos uma vantagem/limitação.",
+    "source": "02 — Sistema Computacional"
+  },
+  {
+    "id": "D005",
+    "type": "open",
+    "topic": "SISTEMA COMPUTACIONAL",
+    "difficulty": "dificil",
+    "priority": true,
+    "question": "Explica como o DMA reduz o trabalho do CPU numa transferência de E/S.",
+    "solution": "O CPU prepara a operação, indicando origem, destino e dimensão, e o controlador DMA transfere os dados entre dispositivo e memória. O CPU não precisa copiar cada byte, sendo informado da conclusão.",
+    "rubric": "Descrever preparação, transferência e conclusão.",
+    "source": "02 — Sistema Computacional"
+  },
+  {
+    "id": "D006",
+    "type": "open",
+    "topic": "SISTEMA COMPUTACIONAL",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Distingue localidade temporal de localidade espacial e relaciona-as com a cache.",
+    "solution": "Localidade temporal: dados usados recentemente tendem a voltar a ser usados. Localidade espacial: endereços próximos tendem a ser acedidos. A cache explora ambas para reduzir acessos à RAM.",
+    "rubric": "Definir ambas e explicar a cache.",
+    "source": "02 — Sistema Computacional"
+  },
+  {
+    "id": "D007",
+    "type": "open",
+    "topic": "ORGANIZAÇÃO DOS SO",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Compara uma arquitetura monolítica com um microkernel.",
+    "solution": "Núcleo monolítico: muitos serviços executam no espaço privilegiado. Microkernel: mantém mecanismos essenciais no núcleo e desloca mais serviços para processos externos. Há diferenças de isolamento, desempenho e complexidade de comunicação.",
+    "rubric": "Identificar localização dos serviços e uma consequência.",
+    "source": "03 — Organização dos SO"
+  },
+  {
+    "id": "D008",
+    "type": "open",
+    "topic": "ORGANIZAÇÃO DOS SO",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Distingue hard real-time e soft real-time e dá um exemplo de impacto de falha de prazo.",
+    "solution": "Em hard real-time, falhar um prazo constitui falha do sistema; em soft real-time, atrasos ocasionais degradam o serviço mas podem ser tolerados. Ex.: controlo industrial versus multimédia.",
+    "rubric": "Definição e consequência do prazo.",
+    "source": "03 — Organização dos SO"
+  },
+  {
+    "id": "D009",
+    "type": "open",
+    "topic": "ORGANIZAÇÃO DOS SO",
+    "difficulty": "dificil",
+    "priority": true,
+    "question": "Explica a função de um hipervisor e distingue anfitrião e convidado.",
+    "solution": "O hipervisor virtualiza recursos para executar máquinas virtuais. O sistema anfitrião fornece a infraestrutura e o convidado é o sistema operativo que corre no ambiente virtualizado.",
+    "rubric": "Explicar virtualização e papéis.",
+    "source": "03 — Organização dos SO"
+  },
+  {
+    "id": "D010",
+    "type": "open",
+    "topic": "PROCESSOS",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Explica os estados ready, running e blocked de um processo e exemplifica transições.",
+    "solution": "Ready: pronto para receber CPU; running: a executar; blocked: à espera de evento. O escalonador passa de ready para running; uma E/S pode levar de running para blocked; concluída a E/S, regressa a ready.",
+    "rubric": "Três estados e duas transições corretas.",
+    "source": "04 — Processos"
+  },
+  {
+    "id": "D011",
+    "type": "open",
+    "topic": "PROCESSOS",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Explica o que guarda um PCB e porque é necessário durante uma mudança de contexto.",
+    "solution": "O PCB guarda identificador, estado, registos e contexto do processo. O SO salva o estado da tarefa que sai do CPU e recupera o de outra, permitindo retomar a execução corretamente.",
+    "rubric": "PCB, guardar e restaurar.",
+    "source": "04 — Processos"
+  },
+  {
+    "id": "D012",
+    "type": "open",
+    "topic": "PROCESSOS",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Distingue processo e programa e explica a razão de poder haver vários processos do mesmo programa.",
+    "solution": "Programa é ficheiro/instruções passivas; processo é instância em execução com estado e recursos. Várias instâncias podem correr o mesmo código, tendo PIDs e estados próprios.",
+    "rubric": "Definições e instâncias.",
+    "source": "04 — Processos"
+  },
+  {
+    "id": "D013",
+    "type": "open",
+    "topic": "THREADS",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "Compara processos e threads quanto à memória, robustez e custo de criação.",
+    "solution": "Processos têm espaços de endereçamento isolados; threads do mesmo processo partilham memória e recursos, mas têm pilhas e registos próprios. Threads tendem a ser mais leves; uma falha fatal numa thread pode terminar o processo.",
+    "rubric": "Memória, custo e robustez.",
+    "source": "05 — Threads"
+  },
+  {
+    "id": "D014",
+    "type": "open",
+    "topic": "THREADS",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Qual é a função de pthread_create e pthread_join numa aplicação com duas threads?",
+    "solution": "pthread_create inicia a nova thread com função de entrada e argumento; pthread_join espera pela sua terminação e pode recolher o resultado. O join evita que a thread principal prossiga antes da conclusão exigida.",
+    "rubric": "Indicar criação e sincronização.",
+    "source": "05 — Threads"
+  },
+  {
+    "id": "D015",
+    "type": "open",
+    "topic": "THREADS",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Explica a diferença entre concorrência e paralelismo, considerando um computador com um e dois núcleos.",
+    "solution": "Concorrência permite progresso de várias tarefas por alternância; paralelismo executa tarefas simultaneamente em núcleos diferentes. Um único núcleo pode oferecer concorrência sem paralelismo real.",
+    "rubric": "Definições e exemplo de núcleos.",
+    "source": "05 — Threads"
+  },
+  {
+    "id": "D016",
+    "type": "open",
+    "topic": "CONCORRÊNCIA",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Define race condition e apresenta uma situação em que pode ocorrer.",
+    "solution": "Uma race condition surge quando o resultado depende da ordem de acessos concorrentes a dados partilhados. Ex.: duas threads incrementam o mesmo contador sem sincronização e perdem atualizações.",
+    "rubric": "Definição e exemplo.",
+    "source": "06 — Concorrência"
+  },
+  {
+    "id": "D017",
+    "type": "open",
+    "topic": "CONCORRÊNCIA",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "Indica as três propriedades clássicas de uma solução de secção crítica e explica cada uma.",
+    "solution": "Exclusão mútua: só um fluxo incompatível entra; progresso: não se adia indevidamente a decisão de entrada quando está livre; espera limitada: não ocorre ultrapassagem sem limite para quem espera.",
+    "rubric": "Mencionar e explicar as três.",
+    "source": "06 — Concorrência"
+  },
+  {
+    "id": "D018",
+    "type": "open",
+    "topic": "CONCORRÊNCIA",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Distingue deadlock de starvation e indica uma medida de mitigação.",
+    "solution": "Deadlock: conjunto de tarefas bloqueado por dependências de espera; starvation: uma tarefa permanece indefinidamente preterida. Ordenar a aquisição de recursos reduz deadlocks; aging pode atenuar starvation.",
+    "rubric": "Definições e mitigação adequada.",
+    "source": "06 — Concorrência"
+  },
+  {
+    "id": "D019",
+    "type": "open",
+    "topic": "SINCRONIZAÇÃO",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Explica as operações sem_wait e sem_post num semáforo inicializado a zero.",
+    "solution": "sem_wait aguarda até existir unidade disponível e decrementa atomicamente; sem_post acrescenta disponibilidade e pode desbloquear quem espera. Inicialização a zero permite sinalizar a ocorrência futura de um evento.",
+    "rubric": "Operações e efeito do zero.",
+    "source": "07 — Sincronização"
+  },
+  {
+    "id": "D020",
+    "type": "open",
+    "topic": "SINCRONIZAÇÃO",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Descreve uma solução com semáforos para evitar que um consumidor retire dados de um buffer vazio.",
+    "solution": "Usa semáforo itens iniciado a zero: produtor coloca dados e faz sem_post(itens); consumidor executa sem_wait(itens) antes de retirar. É necessário proteger separadamente o acesso concorrente ao buffer.",
+    "rubric": "Ordem de operações e referência ao mutex.",
+    "source": "07 — Sincronização"
+  },
+  {
+    "id": "D021",
+    "type": "open",
+    "topic": "SINCRONIZAÇÃO",
+    "difficulty": "dificil",
+    "priority": true,
+    "question": "Explica como uma ordem fixa de aquisição de dois mutexes ajuda a prevenir deadlock.",
+    "solution": "Se todas as threads pedem os mutexes sempre pela mesma ordem, evita-se uma espera circular em que cada uma detém um mutex e espera pelo outro.",
+    "rubric": "Ordem fixa e ausência de espera circular.",
+    "source": "07 — Sincronização"
+  },
+  {
+    "id": "D022",
+    "type": "open",
+    "topic": "SINCRONIZAÇÃO",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Distingue semáforo contador, semáforo binário e mutex.",
+    "solution": "Semáforo contador gere várias unidades; binário representa disponibilidade 0/1; mutex expressa posse exclusiva com disciplina de bloquear/desbloquear pelo detentor.",
+    "rubric": "Três mecanismos e casos de uso.",
+    "source": "07 — Sincronização"
+  },
+  {
+    "id": "D023",
+    "type": "open",
+    "topic": "SINCRONIZAÇÃO",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "O que é rendezvous entre duas threads e como se implementa sem criar deadlock?",
+    "solution": "Cada thread assinala a sua chegada num semáforo próprio e depois espera no semáforo da outra. Sinalizar antes de esperar evita que ambas bloqueiem sem produzir sinalização.",
+    "rubric": "Coordenação e ordem signal antes de wait.",
+    "source": "07 — Sincronização"
+  },
+  {
+    "id": "D024",
+    "type": "open",
+    "topic": "MONITORES",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Define monitor e explica o papel das variáveis de condição.",
+    "solution": "Monitor encapsula dados e operações com exclusão mútua. Variáveis de condição permitem suspender uma thread até haver alteração relevante do estado, evitando espera ocupada.",
+    "rubric": "Definição e condição.",
+    "source": "08 — Monitores"
+  },
+  {
+    "id": "D025",
+    "type": "open",
+    "topic": "MONITORES",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "Por que deve uma condition.wait aparecer num ciclo while e não apenas num if?",
+    "solution": "Ao acordar, uma thread pode não encontrar a condição verdadeira: outra thread pode ter alterado o estado ou pode ocorrer despertar espúrio. O while volta a verificar a condição antes de prosseguir.",
+    "rubric": "Condição alterada e reverificação.",
+    "source": "08 — Monitores"
+  },
+  {
+    "id": "D026",
+    "type": "open",
+    "topic": "MONITORES",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Explica o problema dos leitores-escritores e qual o acesso que pode ocorrer em simultâneo.",
+    "solution": "Vários leitores podem ler dados coerentes simultaneamente; um escritor necessita de acesso exclusivo para atualizar os dados. A coordenação impede a leitura de estados parciais.",
+    "rubric": "Leitores simultâneos e escritor exclusivo.",
+    "source": "08 — Monitores"
+  },
+  {
+    "id": "D027",
+    "type": "open",
+    "topic": "ESCALONAMENTO",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Compara FCFS com Round Robin, referindo o quantum.",
+    "solution": "FCFS atende por ordem de chegada e pode atrasar tarefas curtas atrás de uma longa. Round Robin dá a cada tarefa uma fatia de tempo e preempta ao esgotar o quantum, melhorando a resposta interativa.",
+    "rubric": "Definições e quantum.",
+    "source": "09 — Escalonamento"
+  },
+  {
+    "id": "D028",
+    "type": "open",
+    "topic": "ESCALONAMENTO",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Distingue tempo de resposta, turnaround time e tempo de espera.",
+    "solution": "Resposta: intervalo até ao primeiro atendimento; turnaround: intervalo desde a chegada até terminar; espera: tempo acumulado na fila de prontos sem CPU.",
+    "rubric": "Definir as três métricas.",
+    "source": "09 — Escalonamento"
+  },
+  {
+    "id": "D029",
+    "type": "open",
+    "topic": "ESCALONAMENTO",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "Explica como o escalonamento preemptivo difere do não preemptivo.",
+    "solution": "No preemptivo o SO pode retirar o CPU a uma tarefa executável, por exemplo no fim do quantum. No não preemptivo a tarefa só larga o CPU ao terminar ou bloquear voluntariamente.",
+    "rubric": "Distinção e exemplo.",
+    "source": "09 — Escalonamento"
+  },
+  {
+    "id": "D030",
+    "type": "open",
+    "topic": "PROCESSOS UNIX/LINUX",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Descreve o que acontece depois de fork e antes de exec num esquema pai-filho.",
+    "solution": "fork cria o filho com espaço de endereçamento lógico separado (normalmente por copy-on-write); os dois seguem caminhos distintos segundo o retorno. exec substitui a imagem do processo que a invoca sem criar outro processo.",
+    "rubric": "fork, retorno e exec.",
+    "source": "10 — Gestão de Processos Unix/Linux"
+  },
+  {
+    "id": "D031",
+    "type": "open",
+    "topic": "PROCESSOS UNIX/LINUX",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Para que serve waitpid e o que acontece se um pai nunca recolher o estado de um filho terminado?",
+    "solution": "waitpid permite aguardar e recolher o estado de terminação de um filho. Antes da recolha, um filho terminado pode permanecer como zombie.",
+    "rubric": "Definição e zombie.",
+    "source": "10 — Gestão de Processos Unix/Linux"
+  },
+  {
+    "id": "D032",
+    "type": "open",
+    "topic": "PROCESSOS UNIX/LINUX",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Por que é enganador o nome da chamada kill e que restrições tem um utilizador comum?",
+    "solution": "kill envia sinais, não significando necessariamente terminar o processo. Um utilizador comum normalmente só pode enviar sinais a processos para os quais tem permissão, em geral com o mesmo UID.",
+    "rubric": "Sinais e permissões.",
+    "source": "10 — Gestão de Processos Unix/Linux"
+  },
+  {
+    "id": "D033",
+    "type": "open",
+    "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "Distingue fragmentação interna e externa com exemplos.",
+    "solution": "Interna: espaço desperdiçado dentro de bloco atribuído maior do que o pedido. Externa: blocos livres dispersos que impedem uma alocação contígua apesar de espaço total suficiente.",
+    "rubric": "Definições e exemplos.",
+    "source": "11 — Introdução à Gestão de Memória"
+  },
+  {
+    "id": "D034",
+    "type": "open",
+    "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Compara first fit e best fit para alocar 15 KB numa lista de blocos livres.",
+    "solution": "First fit escolhe o primeiro bloco livre suficientemente grande; best fit escolhe o menor bloco livre que ainda comporte 15 KB. A escolha depende da ordem e dos tamanhos reais dos blocos.",
+    "rubric": "Definir a regra de cada algoritmo.",
+    "source": "11 — Introdução à Gestão de Memória"
+  },
+  {
+    "id": "D035",
+    "type": "open",
+    "topic": "INTRODUÇÃO À GESTÃO DE MEMÓRIA",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Por que é necessária proteção de memória num sistema multiprogramado?",
+    "solution": "Vários processos coexistem na RAM, mas não devem poder alterar livremente dados uns dos outros. A proteção por espaços de endereços e permissões evita interferências e melhora isolamento.",
+    "rubric": "Coexistência e proteção.",
+    "source": "11 — Introdução à Gestão de Memória"
+  },
+  {
+    "id": "D036",
+    "type": "open",
+    "topic": "MEMÓRIA VIRTUAL",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Distingue página e frame numa arquitetura com paginação.",
+    "solution": "Página é bloco do endereço virtual; frame (moldura) é bloco físico na RAM. A tabela de páginas e a MMU associam páginas a frames.",
+    "rubric": "Definições e tradução.",
+    "source": "12 — Memória Virtual"
+  },
+  {
+    "id": "D037",
+    "type": "open",
+    "topic": "MEMÓRIA VIRTUAL",
+    "difficulty": "dificil",
+    "priority": true,
+    "question": "Explica passo a passo como pode ser tratada uma page fault legítima.",
+    "solution": "O CPU referencia página ausente, ocorre exceção, o SO valida acesso, obtém frame (eventualmente substitui outra página), carrega a página, atualiza tabela e retoma instrução.",
+    "rubric": "Exceção, carregar e retomar.",
+    "source": "12 — Memória Virtual"
+  },
+  {
+    "id": "D038",
+    "type": "open",
+    "topic": "MEMÓRIA VIRTUAL",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Explica copy-on-write e as suas vantagens na criação de processos com fork.",
+    "solution": "Pai e filho partilham inicialmente páginas de leitura. Só quando um escreve numa página surge uma cópia privada. Poupa memória e evita copiar todas as páginas no momento do fork.",
+    "rubric": "Partilha, cópia após escrita, vantagem.",
+    "source": "12 — Memória Virtual"
+  },
+  {
+    "id": "D039",
+    "type": "open",
+    "topic": "MEMÓRIA VIRTUAL",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Qual é a função da TLB e o que acontece num TLB miss?",
+    "solution": "TLB guarda traduções recentes de páginas virtuais para frames, acelerando referências. Num miss procura-se tradução nas tabelas de páginas; miss na TLB não significa necessariamente page fault.",
+    "rubric": "Função, miss e distinção de page fault.",
+    "source": "12 — Memória Virtual"
+  },
+  {
+    "id": "D040",
+    "type": "open",
+    "topic": "MEMÓRIA VIRTUAL",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "O que é thrashing e como se relaciona com o working set?",
+    "solution": "Thrashing é atividade excessiva de faltas de páginas e transferências que prejudica trabalho útil. Se os frames disponíveis são insuficientes para o working set, as páginas necessárias são expulsas e recarregadas repetidamente.",
+    "rubric": "Conceito, causa e efeito.",
+    "source": "12 — Memória Virtual"
+  },
+  {
+    "id": "D041",
+    "type": "open",
+    "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "Compara FIFO, LRU e algoritmo ótimo para substituição de páginas.",
+    "solution": "FIFO retira a página mais antiga; LRU a menos recentemente utilizada; ótimo a cujo próximo uso está mais distante no futuro. O ótimo serve de referência teórica, pois requer conhecer o futuro.",
+    "rubric": "Três escolhas e impossibilidade prática do ótimo.",
+    "source": "13 — Algoritmos de Gestão de Memória"
+  },
+  {
+    "id": "D042",
+    "type": "open",
+    "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Explica a anomalia de Belady e identifica um algoritmo onde pode ocorrer.",
+    "solution": "A anomalia ocorre quando adicionar frames faz aumentar o número de faltas de página para a mesma sequência de referências. Pode ocorrer com FIFO.",
+    "rubric": "Conceito e exemplo FIFO.",
+    "source": "13 — Algoritmos de Gestão de Memória"
+  },
+  {
+    "id": "D043",
+    "type": "open",
+    "topic": "ALGORITMOS DE GESTÃO DE MEMÓRIA",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Como funciona a divisão e reunião de blocos no buddy system?",
+    "solution": "Os pedidos são arredondados a potências de dois; um bloco maior divide-se sucessivamente em dois buddies até caber o pedido; ao libertar, buddies livres podem ser reunidos.",
+    "rubric": "Divisão, arredondamento e merge.",
+    "source": "13 — Algoritmos de Gestão de Memória"
+  },
+  {
+    "id": "D044",
+    "type": "open",
+    "topic": "ENTRADAS/SAÍDAS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Distingue E/S programada por polling, E/S por interrupções e DMA.",
+    "solution": "Polling faz o CPU consultar o estado; interrupções avisam o CPU do evento; DMA transfere blocos de dados entre periférico e memória sem cópia byte a byte pelo CPU.",
+    "rubric": "Diferenciar os três mecanismos.",
+    "source": "14 — Entradas/Saídas"
+  },
+  {
+    "id": "D045",
+    "type": "open",
+    "topic": "ENTRADAS/SAÍDAS",
+    "difficulty": "dificil",
+    "priority": true,
+    "question": "Compara dispositivos de bloco com dispositivos de carácter.",
+    "solution": "Bloco: acesso por unidades endereçáveis, como disco; carácter: fluxo sequencial de dados, como teclado e impressora, tipicamente sem seek.",
+    "rubric": "Unidade de transferência e exemplos.",
+    "source": "14 — Entradas/Saídas"
+  },
+  {
+    "id": "D046",
+    "type": "open",
+    "topic": "ENTRADAS/SAÍDAS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Para que servem buffers e spooling na gestão de E/S?",
+    "solution": "Buffer absorve diferenças de ritmo e permite sobrepor transferências; spooling mantém trabalhos numa fila para processamento posterior por um dispositivo, como uma impressora.",
+    "rubric": "Explicar ambas as técnicas.",
+    "source": "14 — Entradas/Saídas"
+  },
+  {
+    "id": "D047",
+    "type": "open",
+    "topic": "ENTRADAS/SAÍDAS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Por que motivo o SO usa device drivers em vez de controlar todos os dispositivos diretamente da mesma forma?",
+    "solution": "Controladores têm características específicas. Os drivers conhecem esse hardware e oferecem ao sistema uma interface relativamente uniforme para operações de E/S.",
+    "rubric": "Hardware específico e abstração.",
+    "source": "14 — Entradas/Saídas"
+  },
+  {
+    "id": "D048",
+    "type": "open",
+    "topic": "SISTEMAS DE FICHEIROS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Distingue nome de ficheiro, inode e conteúdo dos blocos de dados num sistema Unix.",
+    "solution": "Uma entrada de diretoria associa nome ao inode; o inode guarda metadados e referências aos blocos; os blocos guardam os bytes do ficheiro.",
+    "rubric": "Os três componentes e ligação.",
+    "source": "15 — Sistemas de Ficheiros"
+  },
+  {
+    "id": "D049",
+    "type": "open",
+    "topic": "SISTEMAS DE FICHEIROS",
+    "difficulty": "dificil",
+    "priority": true,
+    "question": "Compara hard link com symbolic link.",
+    "solution": "Hard link é outro nome para o mesmo inode; symbolic link é um objeto separado que guarda caminho. Um symbolic link pode ficar pendente se o destino desaparecer; um hard link mantém referência ao inode.",
+    "rubric": "Distinção estrutural e remoção do destino.",
+    "source": "15 — Sistemas de Ficheiros"
+  },
+  {
+    "id": "D050",
+    "type": "open",
+    "topic": "SISTEMAS DE FICHEIROS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Descreve o ciclo open, read ou write, lseek e close.",
+    "solution": "open devolve descritor; read/write transferem bytes; lseek altera a posição para ficheiros que suportam seek; close liberta a referência aberta. É necessário verificar retornos.",
+    "rubric": "Funções e sequência.",
+    "source": "15 — Sistemas de Ficheiros"
+  },
+  {
+    "id": "D051",
+    "type": "open",
+    "topic": "SISTEMAS DE FICHEIROS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Explica o objetivo do journaling num sistema de ficheiros.",
+    "solution": "O journaling regista operações relevantes antes de as aplicar definitivamente, para facilitar recuperação de consistência após falha. Não substitui backups nem garante impedir perda de todos os dados recentes.",
+    "rubric": "Objetivo e limite.",
+    "source": "15 — Sistemas de Ficheiros"
+  },
+  {
+    "id": "D052",
+    "type": "open",
+    "topic": "TRINCOS DE FICHEIROS",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Compara LOCK_SH, LOCK_EX e LOCK_UN no flock.",
+    "solution": "LOCK_SH concede leitura partilhada; LOCK_EX exige exclusividade; LOCK_UN liberta um trinco. Vários leitores partilhados coexistem, escritor exclusivo não.",
+    "rubric": "Significado de cada operação.",
+    "source": "13.1 — File Locks"
+  },
+  {
+    "id": "D053",
+    "type": "open",
+    "topic": "TRINCOS DE FICHEIROS",
+    "difficulty": "dificil",
+    "priority": false,
+    "question": "Por que o escritor não deve usar O_TRUNC antes de obter LOCK_EX?",
+    "solution": "O_TRUNC pode apagar o conteúdo assim que open termina, antes de o escritor adquirir exclusividade; um leitor pode observar ficheiro vazio ou parcial. Truncar só após o trinco evita essa janela.",
+    "rubric": "Momento do truncamento e race.",
+    "source": "13.1 — File Locks"
+  },
+  {
+    "id": "D054",
+    "type": "open",
+    "topic": "TRINCOS DE FICHEIROS",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "Explica por que flock em Linux é advisory e indica uma consequência.",
+    "solution": "O trinco é cooperativo: só protege leitores e escritores que também pedem o trinco. Um programa que ignore flock pode ler/escrever enquanto outro detém um trinco.",
+    "rubric": "Definição e consequência.",
+    "source": "13.1 — File Locks"
+  },
+  {
+    "id": "D055",
+    "type": "open",
+    "topic": "TRINCOS DE FICHEIROS",
+    "difficulty": "medio",
+    "priority": false,
+    "question": "O que faz LOCK_NB e como deve um programa reagir a EWOULDBLOCK?",
+    "solution": "LOCK_NB evita ficar bloqueado na obtenção de um trinco. EWOULDBLOCK indica que já existe incompatibilidade; o programa pode tratar a espera, tentar depois ou usar chamada bloqueante.",
+    "rubric": "Tentativa não bloqueante e tratamento.",
+    "source": "13.1 — File Locks"
+  },
+  {
+    "id": "D056",
+    "type": "open",
+    "topic": "MEMÓRIA VIRTUAL",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Um processo tem 4 KiB por página. Qual o número da página e deslocamento do endereço virtual 12345? Justifica.",
+    "solution": "12345 = 3 × 4096 + 57. O número da página é 3 (indexação a partir de zero) e o deslocamento é 57 bytes.",
+    "rubric": "Divisão inteira, resto e unidade.",
+    "source": "12 — Memória Virtual"
+  },
+  {
+    "id": "D057",
+    "type": "open",
+    "topic": "MEMÓRIA VIRTUAL",
+    "difficulty": "dificil",
+    "priority": true,
+    "question": "Explica porque um TLB miss não obriga a consultar o disco.",
+    "solution": "Uma tradução ausente da TLB pode estar disponível na tabela de páginas, com a página presente na RAM. É uma consulta de tradução, não necessariamente um page fault nem uma operação de disco.",
+    "rubric": "Distinguir TLB de presença de página.",
+    "source": "12 — Memória Virtual"
+  },
+  {
+    "id": "D058",
+    "type": "open",
+    "topic": "ENTRADAS/SAÍDAS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Um disco transfere grandes blocos de dados. Justifica por que DMA pode ser vantajoso.",
+    "solution": "O DMA evita que o CPU copie individualmente as unidades; o CPU configura a transferência e pode executar outras tarefas enquanto o controlador transfere dados.",
+    "rubric": "Explicar papel do controlador e do CPU.",
+    "source": "14 — Entradas/Saídas"
+  },
+  {
+    "id": "D059",
+    "type": "open",
+    "topic": "SISTEMAS DE FICHEIROS",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Porque é que apagar o nome de um ficheiro não implica necessariamente libertar imediatamente os seus dados?",
+    "solution": "Um ficheiro pode ter vários hard links ou estar aberto por processos. Só quando deixam de existir referências relevantes é que o sistema pode libertar o inode e os blocos.",
+    "rubric": "Referências do ficheiro e recuperação dos blocos.",
+    "source": "15 — Sistemas de Ficheiros"
+  },
+  {
+    "id": "D060",
+    "type": "open",
+    "topic": "SINCRONIZAÇÃO",
+    "difficulty": "medio",
+    "priority": true,
+    "question": "Explica a diferença entre proteger uma secção crítica com mutex e ordenar tarefas com semáforo inicializado a zero.",
+    "solution": "Mutex assegura exclusão mútua no acesso a dados; semáforo a zero permite que uma tarefa espere por uma sinalização de outra, estabelecendo uma ordem de execução.",
+    "rubric": "Distinguir exclusão de sinalização.",
+    "source": "07 — Sincronização"
+  },
+  {
+    "topic": "PROCESSOS UNIX/LINUX",
+    "question": "Completa a condição para que apenas o processo filho execute printf.",
+    "code": "pid_t pid = fork();\nif ( /* COMPLETAR */ ) {\n    printf(\"filho\\n\");\n}",
+    "solution": "pid == 0",
+    "rubric": "No filho fork() devolve 0; no pai devolve o PID do filho; -1 indica erro.",
+    "id": "C001",
+    "type": "code",
+    "difficulty": "facil",
+    "priority": false,
+    "source": "10 — Gestão de Processos Unix/Linux"
+  },
+  {
+    "topic": "PROCESSOS UNIX/LINUX",
+    "question": "Indica a chamada POSIX que deve substituir /* ESPERAR */ para o pai aguardar pelo filho.",
+    "code": "pid_t pid = fork();\nif (pid == 0) { _exit(0); }\nif (pid > 0) {\n    /* ESPERAR */\n}",
+    "solution": "waitpid(pid, NULL, 0);",
+    "rubric": "Aguardar pelo PID específico usando waitpid com opções 0.",
+    "id": "C002",
+    "type": "code",
+    "difficulty": "medio",
+    "priority": false,
+    "source": "10 — Gestão de Processos Unix/Linux"
+  },
+  {
+    "topic": "PROCESSOS UNIX/LINUX",
+    "question": "Qual a saída deste programa e porquê? Assume que fork tem sucesso.",
+    "code": "int x = 1;\npid_t p = fork();\nif (p == 0) { ++x; printf(\"%d\", x); _exit(0); }\nwaitpid(p, NULL, 0);\nprintf(\"%d\", x);",
+    "solution": "21. O filho altera a sua cópia para 2; o pai continua com x=1. waitpid fixa a ordem.",
+    "rubric": "1 ponto pela saída, 1 pela independência dos espaços de memória, 1 pela espera.",
+    "id": "C003",
+    "type": "code",
+    "difficulty": "medio",
+    "priority": false,
+    "source": "10 — Gestão de Processos Unix/Linux"
+  },
+  {
+    "topic": "PROCESSOS UNIX/LINUX",
+    "question": "Completa a linha para obter o PID do processo que está a executar.",
+    "code": "#include <unistd.h>\nint main(void) {\n    pid_t pid = /* COMPLETAR */;\n    return pid < 0;\n}",
+    "solution": "getpid()",
+    "rubric": "Usar getpid sem argumentos.",
+    "id": "C004",
+    "type": "code",
+    "difficulty": "facil",
+    "priority": false,
+    "source": "10 — Gestão de Processos Unix/Linux"
+  },
+  {
+    "topic": "THREADS",
+    "question": "Completa a criação de uma thread que executa trabalhador e recebe o ponteiro para valor.",
+    "code": "pthread_t tid;\nint valor = 5;\n/* COMPLETAR */\npthread_join(tid, NULL);",
+    "solution": "pthread_create(&tid, NULL, trabalhador, &valor);",
+    "rubric": "Passar endereço do identificador, atributos NULL, função e argumento.",
+    "id": "C005",
+    "type": "code",
+    "difficulty": "medio",
+    "priority": false,
+    "source": "05 — Threads"
+  },
+  {
+    "topic": "THREADS",
+    "question": "Completa a instrução que aguarda pela terminação da thread.",
+    "code": "pthread_t tid;\npthread_create(&tid, NULL, tarefa, NULL);\n/* COMPLETAR */",
+    "solution": "pthread_join(tid, NULL);",
+    "rubric": "Usar pthread_join sobre tid.",
+    "id": "C006",
+    "type": "code",
+    "difficulty": "medio",
+    "priority": false,
+    "source": "05 — Threads"
+  },
+  {
+    "topic": "THREADS",
+    "question": "Duas threads incrementam contador. Acrescenta as duas operações de mutex nos locais indicados.",
+    "code": "pthread_mutex_t m = PTHREAD_MUTEX_INITIALIZER;\n/* LOCK */\ncontador++;\n/* UNLOCK */",
+    "solution": "pthread_mutex_lock(&m);\ncontador++;\npthread_mutex_unlock(&m);",
+    "rubric": "Bloquear antes do acesso e desbloquear depois; usar o mesmo mutex.",
+    "id": "C007",
+    "type": "code",
+    "difficulty": "facil",
+    "priority": false,
+    "source": "05 — Threads"
+  },
+  {
+    "topic": "THREADS",
+    "question": "Que declaração permite iniciar um mutex POSIX estático, sem chamar pthread_mutex_init?",
+    "code": "pthread_mutex_t mutex = /* COMPLETAR */;",
+    "solution": "PTHREAD_MUTEX_INITIALIZER",
+    "rubric": "Usar a macro de inicialização estática.",
+    "id": "C008",
+    "type": "code",
+    "difficulty": "medio",
+    "priority": false,
+    "source": "05 — Threads"
+  },
+  {
+    "topic": "SINCRONIZAÇÃO",
+    "question": "Completa a operação que faz o consumidor esperar até haver pelo menos um item.",
+    "code": "sem_t itens;\nsem_init(&itens, 0, 0);\n/* CONSUMIDOR: COMPLETAR */\nretirar_item();",
+    "solution": "sem_wait(&itens);",
+    "rubric": "sem_wait deve aparecer antes da retirada de dados.",
+    "id": "C009",
+    "type": "code",
+    "difficulty": "medio",
+    "priority": true,
+    "source": "07 — Sincronização"
+  },
+  {
+    "topic": "SINCRONIZAÇÃO",
+    "question": "O produtor colocou um elemento num buffer. Que instrução assinala a disponibilidade ao consumidor?",
+    "code": "adicionar_item();\n/* COMPLETAR */",
+    "solution": "sem_post(&itens);",
+    "rubric": "Assinalar o semáforo que contabiliza itens disponíveis.",
+    "id": "C010",
+    "type": "code",
+    "difficulty": "facil",
+    "priority": true,
+    "source": "07 — Sincronização"
+  },
+  {
+    "topic": "SINCRONIZAÇÃO",
+    "question": "Completa o valor inicial de semáforo para o padrão de sinalização A antes de B.",
+    "code": "sem_t pronto;\nsem_init(&pronto, 0, /* VALOR */);\n/* B: sem_wait(&pronto); */\n/* A: sem_post(&pronto); */",
+    "solution": "0",
+    "rubric": "O valor 0 faz B aguardar pelo sinal de A.",
+    "id": "C011",
+    "type": "code",
+    "difficulty": "medio",
+    "priority": true,
+    "source": "07 — Sincronização"
+  },
+  {
+    "topic": "SINCRONIZAÇÃO",
+    "question": "Duas tarefas precisam dos mutexes A e B. Que alteração impede a espera circular básica?",
+    "code": "/* T1 */ lock(A); lock(B); ...\n/* T2 */ lock(B); lock(A); ...",
+    "solution": "Fazer ambas adquirir na mesma ordem, por exemplo lock(A) e depois lock(B). Libertar no fim.",
+    "rubric": "Identificar a inversão de ordem como causa do deadlock e impor ordem global.",
+    "id": "C012",
+    "type": "code",
+    "difficulty": "medio",
+    "priority": true,
+    "source": "07 — Sincronização"
+  },
+  {
+    "topic": "TRINCOS DE FICHEIROS",
+    "question": "Completa a chamada para obter um trinco partilhado no descritor fd.",
+    "code": "int fd = open(\"dados.txt\", O_RDONLY);\n/* COMPLETAR */\nread(fd, buf, sizeof buf);",
+    "solution": "flock(fd, LOCK_SH);",
+    "rubric": "Obter LOCK_SH antes de ler; tratar erros numa solução completa.",
+    "id": "C013",
+    "type": "code",
+    "difficulty": "facil",
+    "priority": false,
+    "source": "13.1 — File Locks"
+  },
+  {
+    "topic": "TRINCOS DE FICHEIROS",
+    "question": "Completa o trinco necessário para escrever de forma exclusiva.",
+    "code": "int fd = open(\"dados.txt\", O_WRONLY);\nflock(fd, /* COMPLETAR */);\nwrite(fd, buf, n);",
+    "solution": "LOCK_EX",
+    "rubric": "É necessário LOCK_EX para impedir trincos partilhados simultâneos.",
+    "id": "C014",
+    "type": "code",
+    "difficulty": "medio",
+    "priority": false,
+    "source": "13.1 — File Locks"
+  },
+  {
+    "topic": "TRINCOS DE FICHEIROS",
+    "question": "Que chamada liberta o trinco do descritor antes de close?",
+    "code": "flock(fd, LOCK_SH);\n/* leitura */\n/* COMPLETAR */\nclose(fd);",
+    "solution": "flock(fd, LOCK_UN);",
+    "rubric": "Usar LOCK_UN para libertar o trinco.",
+    "id": "C015",
+    "type": "code",
+    "difficulty": "medio",
+    "priority": false,
+    "source": "13.1 — File Locks"
+  },
+  {
+    "topic": "SISTEMAS DE FICHEIROS",
+    "question": "Completa a chamada que abre ficheiro.txt apenas para leitura.",
+    "code": "int fd = open(\"ficheiro.txt\", /* COMPLETAR */);",
+    "solution": "O_RDONLY",
+    "rubric": "O_RDONLY especifica abertura só para leitura.",
+    "id": "C016",
+    "type": "code",
+    "difficulty": "facil",
+    "priority": true,
+    "source": "15 — Sistemas de Ficheiros"
+  },
+  {
+    "topic": "SISTEMAS DE FICHEIROS",
+    "question": "Completa lseek para posicionar o descritor no byte 16 a partir do início.",
+    "code": "off_t pos = lseek(fd, /* offset */, /* whence */);",
+    "solution": "lseek(fd, 16, SEEK_SET);",
+    "rubric": "Offset 16, referência SEEK_SET.",
+    "id": "C017",
+    "type": "code",
+    "difficulty": "medio",
+    "priority": true,
+    "source": "15 — Sistemas de Ficheiros"
+  },
+  {
+    "topic": "SISTEMAS DE FICHEIROS",
+    "question": "Um read devolve zero. Explica o significado e corrige a condição de paragem.",
+    "code": "ssize_t n = read(fd, buf, 8);\nif (/* COMPLETAR */) break;",
+    "solution": "if (n == 0) break; // EOF. Para n < 0, tratar erro separadamente.",
+    "rubric": "Distinguir EOF de erro (n < 0).",
+    "id": "C018",
+    "type": "code",
+    "difficulty": "medio",
+    "priority": true,
+    "source": "15 — Sistemas de Ficheiros"
+  },
+  {
+    "topic": "INTRODUÇÃO A C/POSIX",
+    "question": "Completa a expressão que testa se o utilizador passou exatamente um argumento além do nome do programa.",
+    "code": "int main(int argc, char **argv) {\n  if (/* COMPLETAR */) return 2;\n  return 0;\n}",
+    "solution": "argc != 2",
+    "rubric": "O nome do programa conta como argumento em argc.",
+    "id": "C019",
+    "type": "code",
+    "difficulty": "facil",
+    "priority": false,
+    "source": "05.1 — Introdução à programação em C"
+  },
+  {
+    "topic": "MEMÓRIA VIRTUAL",
+    "question": "Uma página tem 4096 bytes. Calcula o número da página e o deslocamento do endereço virtual 8197.",
+    "code": "/* página = endereco / 4096; deslocamento = endereco % 4096 */",
+    "solution": "Página 2; deslocamento 5 bytes, porque 8197 = 2 × 4096 + 5.",
+    "rubric": "Divisão inteira por 4096 e resto corretos.",
+    "id": "C020",
+    "type": "code",
+    "difficulty": "medio",
+    "priority": true,
+    "source": "12 — Memória Virtual"
+  }
 ];
 const TOPIC_SUMMARIES = {
  "INTRODUÇÃO AOS SISTEMAS OPERATIVOS": "Esta é uma área destacada pelo professor para a frequência.\n\nCONCEITOS-CHAVE\n• Sistema operativo: Software que gere os recursos do computador e disponibiliza serviços às aplicações.\n• Kernel: Componente central do sistema operativo que executa operações privilegiadas.\n• Modo utilizador: Modo de execução com privilégios limitados para as aplicações.\n• Modo núcleo: Modo em que se podem executar instruções privilegiadas e controlar o hardware.\n• System call: Mecanismo controlado pelo qual uma aplicação solicita um serviço ao sistema operativo.\n• Shell: Interpretador de comandos que permite ao utilizador interagir com o sistema operativo.\n• Abstração de hardware: Representação lógica uniforme que oculta detalhes físicos dos dispositivos.\n• Multiprogramação: Manutenção de vários programas em memória para aproveitar o CPU quando algum bloqueia.\n• Time sharing: Distribuição do tempo de CPU entre várias tarefas para permitir uso interativo.\n• Interrupção: Evento que desvia o fluxo de execução para uma rotina de tratamento apropriada.\n• Trap: Transferência síncrona de controlo para o núcleo, frequentemente causada por uma chamada ao sistema.\n• Virtualização de recursos: Apresentação de recursos lógicos, como processos e ficheiros, sobre recursos físicos.\n• Fiabilidade do SO: Capacidade de manter o funcionamento correto apesar de erros ou falhas.\n\nFonte: 01 — Introdução aos Sistemas Operativos (material das aulas, 2026/27).",
